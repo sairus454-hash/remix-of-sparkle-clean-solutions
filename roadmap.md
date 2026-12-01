@@ -32,3 +32,4 @@
 
 - [x] Remove both VIP car-cleaning services from all localized pages, calculators and chatbot; regenerated 132 affected crawler snapshots, verified 20 localized pages and focused tests.
 - [x] Fabric sofas +15% only in Wrocław/Smolec (190/220/280/340 zł); other cities and leather sofas unchanged — pages, calculators, stored prices, chatbot (4 languages) and Google copy updated. Visitors see it after publication.
+- [ ] Expand blog articles 1–9 and 12 into 600–900-word guides in PL/RU/EN/UK with existing photos, localized SEO, FAQ, links and refreshed crawler content; verify all 40 pages.
