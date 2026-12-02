@@ -2,40 +2,40 @@
 export const BLOG_META = {
   "ru": {
     "1": {
-      "title": "Как часто нужно делать химчистку дивана? | MasterClean Blog",
-      "description": "Специалисты рекомендуют проводить профессиональную химчистку мягкой мебели минимум 1–2 раза в год. Это помогает избавиться от пылевых клещей, аллергенов и бактерий, которые накапливаются в обивке."
+      "title": "Как часто чистить диван | MasterClean",
+      "description": "Когда дивану нужна профессиональная чистка: признаки загрязнения, влияние домашних привычек, уход за обивкой и подготовка к визиту мастера."
     },
     "2": {
-      "title": "5 секретов идеальной уборки квартиры | MasterClean Blog",
-      "description": "Профессиональная уборка — это не просто наведение порядка, а целая система. Делимся секретами наших мастеров: от правильной последовательности действий до выбора средств."
+      "title": "5 привычек для уборки квартиры | MasterClean",
+      "description": "Пять привычек для порядка в квартире: последовательность уборки, отдельный инвентарь, уход за поверхностями и понятное распределение домашних задач."
     },
     "3": {
-      "title": "Химчистка салона авто: когда и зачем? | MasterClean Blog",
-      "description": "Салон автомобиля накапливает пыль, грязь и бактерии не меньше домашней мебели. Профессиональная химчистка возвращает салону первозданный вид и устраняет неприятные запахи."
+      "title": "Когда нужна химчистка салона авто | MasterClean",
+      "description": "Как понять, что салону автомобиля нужна химчистка: пятна, запахи, состояние сидений, выбор зон обработки и подготовка машины к работе мастера."
     },
     "4": {
-      "title": "Почему важно чистить матрас? | MasterClean Blog",
-      "description": "В матрасе за год накапливается до 2 литров пота, миллионы пылевых клещей и бактерии. Регулярная чистка матраса — залог здорового сна и хорошего самочувствия."
+      "title": "Почему важно чистить матрас | MasterClean",
+      "description": "Как ухаживать за матрасом: осмотр, защита от влаги, действия при пятнах, возможности профессиональной чистки и подготовка к полному высыханию."
     },
     "5": {
-      "title": "Уход за кожаной мебелью: советы экспертов | MasterClean Blog",
-      "description": "Кожаная мебель требует особого ухода. Неправильная чистка может повредить материал. Рассказываем, как сохранить кожу в идеальном состоянии на долгие годы."
+      "title": "Уход за кожаной мебелью | MasterClean",
+      "description": "Бережный уход за кожаным диваном: определение покрытия, удаление пыли, проба средств, действия при пятнах и отличия чистки от восстановления."
     },
     "6": {
-      "title": "Детейлинг авто: что это и зачем нужно? | MasterClean Blog",
-      "description": "Детейлинг — это комплексная глубокая чистка автомобиля, которая выходит за рамки обычной мойки. Узнайте, что включает профессиональный детейлинг салона."
+      "title": "Что входит в детейлинг салона | MasterClean",
+      "description": "Детейлинг интерьера автомобиля: сиденья, пол, кожа, пластик и внутренние стёкла. Как согласовать объём работ, ограничения и сушку после очистки."
     },
     "7": {
-      "title": "Топ исполнитель 2025 | MasterClean Blog",
-      "description": "🏆 MasterClean — признанный лидер среди компаний по уборке и химчистке на Fixly.pl в 2025"
+      "title": "Как выбрать клининговую компанию | MasterClean",
+      "description": "Как оценивать отзывы о клининге, сравнивать состав работ и уточнять условия заказа: материалы, ограничения, дополнительные услуги и приёмка."
     },
     "8": {
-      "title": "Как считать посадочные места на диване? | MasterClean Blog",
-      "description": "Ширина одного посадочного места — примерно 50–60 см. Количество подушек подскажет число мест, а подлокотники уменьшают полезную площадь."
+      "title": "Как считать места на диване | MasterClean",
+      "description": "Как описать посадочные места прямого и углового дивана: оттоманка, угол, подушки, спальное место и размеры для предварительной оценки чистки."
     },
     "9": {
-      "title": "Зачем сушить мебель после химчистки? | MasterClean Blog",
-      "description": "После химчистки в обивке остаётся влага, которая может привести к плесени и неприятному запаху. Профессиональная сушка — обязательный этап качественной химчистки."
+      "title": "Сушка мебели после химчистки | MasterClean",
+      "description": "Зачем полностью высушивать диван после влажной чистки, что влияет на срок, как организовать воздухообмен и почему не стоит накрывать обивку."
     },
     "10": {
       "title": "Как правильно мыть окна в квартире 🪟✨ | MasterClean Blog",
@@ -46,8 +46,8 @@ export const BLOG_META = {
       "description": "Матрас ежедневно впитывает влагу, пыль и микрочастицы кожи. Профессиональная химчистка матрасов на дому позволяет устранить загрязнения на глубоком уровне."
     },
     "12": {
-      "title": "Цена химчистки обивки: 100 vs 300 zł | MasterClean",
-      "description": "Не каждая услуга означает одно и то же. Разница в оборудовании определяет качество и долговечность результата."
+      "title": "Почему различается оценка чистки | MasterClean",
+      "description": "Почему предложения по чистке обивки отличаются: площадь, материал, пятна, включённые зоны и условия выезда. Как сравнить одинаковый объём работ."
     },
     "13": {
       "title": "Фискальный чек за химчистку | MasterClean",
@@ -132,40 +132,40 @@ export const BLOG_META = {
   },
   "en": {
     "1": {
-      "title": "How Often Should You Clean Your Sofa? | MasterClean Blog",
-      "description": "Experts recommend professional upholstery cleaning at least 1-2 times a year to remove dust mites, allergens, and bacteria."
+      "title": "Sofa Cleaning Frequency | MasterClean",
+      "description": "Learn when your sofa needs cleaning, how daily use changes its care needs, and which signs suggest it is time for a professional assessment."
     },
     "2": {
-      "title": "5 Secrets to a Perfect Home Cleaning | MasterClean Blog",
-      "description": "Professional cleaning is a system. We share our experts' secrets for the best results."
+      "title": "5 Apartment Cleaning Habits | MasterClean",
+      "description": "Build a practical apartment cleaning routine with five habits covering preparation, cleaning order, suitable products and realistic planning."
     },
     "3": {
-      "title": "Car Interior Cleaning: When and Why? | MasterClean Blog",
-      "description": "Your car interior accumulates dust and bacteria. Professional cleaning restores it to like-new condition."
+      "title": "When to Clean Car Upholstery | MasterClean",
+      "description": "Spot the signs your car upholstery needs cleaning, from embedded dirt to recurring odours, and learn what to discuss before booking a visit."
     },
     "4": {
-      "title": "Why Mattress Cleaning Matters | MasterClean Blog",
-      "description": "A mattress accumulates sweat, dust mites and bacteria. Regular cleaning ensures healthy sleep."
+      "title": "Why Mattress Hygiene Matters | MasterClean",
+      "description": "Explore practical mattress hygiene, including care labels, spill handling, surface upkeep and drying, with realistic expectations for cleaning."
     },
     "5": {
-      "title": "Leather Furniture Care Tips | MasterClean Blog",
-      "description": "Leather requires special care. Improper cleaning can damage the material."
+      "title": "Leather Furniture Care Tips | MasterClean",
+      "description": "Learn how to care for leather furniture with finish checks, gentle upkeep and hidden-spot tests, while avoiding unsuitable household remedies."
     },
     "6": {
-      "title": "Car Detailing: What Is It? | MasterClean Blog",
-      "description": "Detailing is comprehensive deep cleaning that goes beyond regular washing."
+      "title": "Car Interior Detailing Scope | MasterClean",
+      "description": "Understand car interior detailing, from upholstery and carpets to trim and glass, plus the scope, exclusions and drying questions to confirm."
     },
     "7": {
-      "title": "Top Executor 2025 | MasterClean Blog",
-      "description": "🏆 MasterClean — a recognized leader in cleaning and dry cleaning on Fixly.pl in 2025"
+      "title": "Choosing a Cleaning Company | MasterClean",
+      "description": "Compare cleaning companies using relevant reviews, clear service scope and practical questions about methods, preparation, access and limitations."
     },
     "8": {
-      "title": "How to Count Sofa Seats? | MasterClean Blog",
-      "description": "One seat is approximately 50–60 cm wide. The number of cushions hints at the number of seats, and armrests reduce usable space."
+      "title": "How to Count Sofa Seats | MasterClean",
+      "description": "Learn how to describe sofa seats, corners, chaise sections and loose cushions so your cleaning enquiry reflects the furniture you actually have."
     },
     "9": {
-      "title": "Why Dry Furniture After Cleaning? | MasterClean Blog",
-      "description": "After cleaning, residual moisture can lead to mold and bad odors. Professional drying is an essential step for quality upholstery care."
+      "title": "Why Furniture Needs Drying | MasterClean",
+      "description": "Understand why upholstery needs drying after washing, how room conditions affect moisture, and what to check before using furniture again."
     },
     "10": {
       "title": "How to Properly Wash Windows at Home 🪟✨ | MasterClean Blog",
@@ -176,8 +176,8 @@ export const BLOG_META = {
       "description": "A mattress absorbs moisture, dust and skin particles daily. Professional home mattress cleaning eliminates deep-seated contaminants."
     },
     "12": {
-      "title": "Upholstery Cleaning Price: 100 vs 300 zł | MasterClean",
-      "description": "Not every service means the same thing. The difference in equipment determines the quality and durability of results."
+      "title": "Why Upholstery Quotes Differ | MasterClean",
+      "description": "Compare upholstery cleaning quotes fairly by checking sofa size, materials, included surfaces, methods, drying arrangements and access needs."
     },
     "13": {
       "title": "Fiscal Receipt for Cleaning | MasterClean",
@@ -262,40 +262,40 @@ export const BLOG_META = {
   },
   "pl": {
     "1": {
-      "title": "Jak często czyścić sofę? | MasterClean Blog",
-      "description": "Specjaliści zalecają profesjonalne czyszczenie tapicerki minimum 1-2 razy w roku, aby pozbyć się roztoczy, alergenów i bakterii."
+      "title": "Jak często czyścić sofę? | MasterClean",
+      "description": "Jak ustalić częstotliwość czyszczenia sofy? Poznaj oznaki zabrudzenia, zasady odkurzania i wskazówki dotyczące pielęgnacji tapicerki w domu."
     },
     "2": {
-      "title": "5 sekretów idealnego sprzątania | MasterClean Blog",
-      "description": "Profesjonalne sprzątanie to cały system. Dzielimy się sekretami naszych ekspertów."
+      "title": "5 nawyków sprzątania mieszkania | MasterClean",
+      "description": "Poznaj pięć nawyków, które ułatwiają sprzątanie mieszkania. Sprawdź kolejność prac, dobór środków i sposób planowania codziennych porządków."
     },
     "3": {
-      "title": "Czyszczenie wnętrza samochodu | MasterClean Blog",
-      "description": "Wnętrze samochodu gromadzi kurz i bakterie. Profesjonalne czyszczenie przywraca je do stanu nowego."
+      "title": "Kiedy czyścić tapicerkę auta? | MasterClean",
+      "description": "Sprawdź, kiedy tapicerka auta wymaga prania, jak ocenić plamy i zapach oraz co ustalić przed zamówieniem czyszczenia wnętrza samochodu."
     },
     "4": {
-      "title": "Dlaczego warto czyścić materac? | MasterClean Blog",
-      "description": "Materac gromadzi pot, roztocza i bakterie. Regularne czyszczenie zapewnia zdrowy sen."
+      "title": "Dlaczego warto czyścić materac? | MasterClean",
+      "description": "Dowiedz się, jak dbać o higienę materaca, reagować na plamy i kontrolować wilgoć. Poznaj zasady czyszczenia zgodne z instrukcją producenta."
     },
     "5": {
-      "title": "Pielęgnacja mebli skórzanych | MasterClean Blog",
-      "description": "Skóra wymaga specjalnej pielęgnacji. Niewłaściwe czyszczenie może uszkodzić materiał."
+      "title": "Pielęgnacja mebli skórzanych | MasterClean",
+      "description": "Jak pielęgnować skórzaną sofę bez przypadkowych eksperymentów? Poznaj zasady doboru preparatów, próbnego czyszczenia i oceny uszkodzeń obicia."
     },
     "6": {
-      "title": "Detailing samochodowy: co to jest? | MasterClean Blog",
-      "description": "Detailing to kompleksowe głębokie czyszczenie wykraczające poza zwykłe mycie."
+      "title": "Detailing wnętrza auta: zakres | MasterClean",
+      "description": "Co obejmuje detailing wnętrza auta? Poznaj zakres czyszczenia foteli, tworzyw, szyb i bagażnika oraz pytania, które warto zadać przed usługą."
     },
     "7": {
-      "title": "Top Wykonawca 2025 | MasterClean Blog",
-      "description": "🏆 MasterClean — uznany lider wśród firm sprzątających i czyszczących na Fixly.pl w 2025"
+      "title": "Jak wybrać firmę sprzątającą? | MasterClean",
+      "description": "Sprawdź, jak czytać opinie o firmie sprzątającej i porównać zakres usług. Poznaj pytania o wycenę, materiały oraz organizację wizyty w domu."
     },
     "8": {
-      "title": "Jak liczyć miejsca siedzące na sofie? | MasterClean Blog",
-      "description": "Szerokość jednego miejsca to około 50–60 cm. Liczba poduszek podpowiada liczbę miejsc, a podłokietniki zmniejszają użyteczną przestrzeń."
+      "title": "Jak liczyć miejsca na sofie? | MasterClean",
+      "description": "Jak policzyć miejsca na sofie, narożniku i szezlongu? Sprawdź, jakie wymiary i zdjęcia przygotować, aby ustalić zakres czyszczenia mebla."
     },
     "9": {
       "title": "Suszenie mebli po czyszczeniu | MasterClean",
-      "description": "Po czyszczeniu w tapicerce pozostaje wilgoć, która może prowadzić do pleśni i nieprzyjemnego zapachu. Profesjonalne suszenie to niezbędny etap."
+      "description": "Dlaczego tapicerka musi wyschnąć po praniu? Sprawdź, co wpływa na schnięcie, jak zadbać o przewiew i kiedy wrócić do korzystania z mebla."
     },
     "10": {
       "title": "Jak prawidłowo myć okna w mieszkaniu? 🪟✨ | MasterClean Blog",
@@ -306,8 +306,8 @@ export const BLOG_META = {
       "description": "Materac codziennie wchłania wilgoć, kurz i cząstki skóry. Profesjonalne czyszczenie materacy w domu eliminuje zanieczyszczenia na głębokim poziomie."
     },
     "12": {
-      "title": "Cena prania tapicerki: 100 vs 300 zł | MasterClean",
-      "description": "Nie każda usługa oznacza to samo. Różnica w sprzęcie decyduje o jakości i trwałości efektu."
+      "title": "Dlaczego wyceny prania są różne? | MasterClean",
+      "description": "Dlaczego wyceny prania tapicerki się różnią? Sprawdź wpływ zakresu, wielkości mebla i zabrudzeń oraz sposób porównania ofert bez pochopnych ocen."
     },
     "13": {
       "title": "Paragon fiskalny za czyszczenie | MasterClean",
@@ -392,40 +392,40 @@ export const BLOG_META = {
   },
   "uk": {
     "1": {
-      "title": "Як часто потрібно чистити диван? | MasterClean Blog",
-      "description": "Спеціалісти рекомендують професійну хімчистку м'яких меблів мінімум 1–2 рази на рік для видалення кліщів та алергенів."
+      "title": "Як часто чистити диван | MasterClean",
+      "description": "Як визначити частоту чищення дивана: врахувати тканину, дітей, тварин і щоденне користування та підготувати меблі до професійного догляду."
     },
     "2": {
-      "title": "5 секретів ідеального прибирання | MasterClean Blog",
-      "description": "Професійне прибирання — це ціла система. Ділимося секретами наших майстрів."
+      "title": "П’ять звичок для чистої квартири | MasterClean",
+      "description": "П’ять звичок для прибирання квартири: порядок дій, догляд за інвентарем, робота з плямами та простий розподіл домашніх справ без зайвого клопоту."
     },
     "3": {
-      "title": "Хімчистка салону авто: коли і навіщо? | MasterClean Blog",
-      "description": "Салон авто накопичує пил та бактерії. Професійне чищення повертає йому первісний вигляд."
+      "title": "Коли потрібна хімчистка салону авто | MasterClean",
+      "description": "Коли потрібне чищення автомобільної оббивки: плями, запахи, сліди зимових поїздок і підготовка салону з урахуванням матеріалів та висихання."
     },
     "4": {
-      "title": "Чому важливо чистити матрац? | MasterClean Blog",
-      "description": "Матрац накопичує піт, кліщів і бактерії. Регулярне чищення — запорука здорового сну."
+      "title": "Чому важливо доглядати за матрацом | MasterClean",
+      "description": "Догляд за матрацом без зайвих обіцянок: як прибирати пил, реагувати на плями, враховувати маркування та організувати висихання після чищення."
     },
     "5": {
-      "title": "Догляд за шкіряними меблями | MasterClean Blog",
-      "description": "Шкіра потребує особливого догляду. Неправильне чищення може пошкодити матеріал."
+      "title": "Догляд за шкіряними меблями | MasterClean",
+      "description": "Як доглядати за шкіряним диваном: визначати тип покриття, перевіряти засоби, прибирати свіжі сліди та відрізняти чищення від реставрації меблів."
     },
     "6": {
-      "title": "Детейлінг авто: що це і навіщо? | MasterClean Blog",
-      "description": "Детейлінг — це комплексне глибоке чищення, що виходить за рамки звичайної мийки."
+      "title": "Детейлінг салону: що входить у догляд | MasterClean",
+      "description": "Що може входити в детейлінг салону: сидіння, пластик, скло, підлога й багажник. Як узгодити роботи та врахувати обмеження матеріалів автомобіля."
     },
     "7": {
-      "title": "Топ виконавець 2025 | MasterClean Blog",
-      "description": "🏆 MasterClean — визнаний лідер серед компаній з прибирання та хімчистки на Fixly.pl у 2025"
+      "title": "Як вибрати клінінгову компанію | MasterClean",
+      "description": "Як читати відгуки про клінінг, порівнювати обсяг робіт і перевіряти умови замовлення, оплату та порядок погодження додаткових послуг до візиту."
     },
     "8": {
-      "title": "Як рахувати посадочні місця на дивані? | MasterClean Blog",
-      "description": "Ширина одного місця — приблизно 50–60 см. Кількість подушок підкаже число місць, а підлокітники зменшують корисну площу."
+      "title": "Як рахувати місця на дивані | MasterClean",
+      "description": "Як описати місця на прямому та кутовому дивані, врахувати шезлонг, подушки й розкладну частину та погодити обсяг чищення без подвійного підрахунку."
     },
     "9": {
-      "title": "Навіщо сушити меблі після хімчистки? | MasterClean Blog",
-      "description": "Після хімчистки в оббивці залишається волога, яка може призвести до цвілі та неприємного запаху. Професійне сушіння — обов'язковий етап."
+      "title": "Навіщо сушити диван після чищення | MasterClean",
+      "description": "Чому меблі мають висохнути після вологого чищення, як допомагає повітрообмін і чого уникати, щоб не затримувати вологу всередині оббивки та швів."
     },
     "10": {
       "title": "Як правильно мити вікна в квартирі 🪟✨ | MasterClean Blog",
@@ -436,8 +436,8 @@ export const BLOG_META = {
       "description": "Матрац щодня вбирає вологу, пил та мікрочастинки шкіри. Професійна хімчистка матраців вдома усуває забруднення на глибокому рівні."
     },
     "12": {
-      "title": "Ціна прання оббивки: 100 vs 300 zł | MasterClean",
-      "description": "Не кожна послуга означає одне й те саме. Різниця в обладнанні визначає якість і тривалість результату."
+      "title": "Чому відрізняється вартість чищення оббивки | MasterClean",
+      "description": "Чому різняться пропозиції на чищення оббивки: обсяг, тканина, стан меблів і умови виїзду. Як порівняти послуги без припущень про інших виконавців."
     },
     "13": {
       "title": "Чому майстер з хімчистки зобов'язаний видавати фіскальний чек | MasterClean Blog",
