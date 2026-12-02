@@ -22,6 +22,7 @@ export type Database = {
           name: string
           text: string
         }
+        ComputedFields: never
         Insert: {
           article_id: number
           created_at?: string
@@ -47,6 +48,7 @@ export type Database = {
           note: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           date: string
@@ -78,6 +80,7 @@ export type Database = {
           page_path: string | null
           price: number | null
         }
+        ComputedFields: never
         Insert: {
           action?: string
           created_at?: string
@@ -123,6 +126,7 @@ export type Database = {
           source: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           address?: string | null
           city?: string | null
@@ -176,6 +180,7 @@ export type Database = {
           utm_medium: string | null
           utm_source: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           device?: string | null
@@ -214,6 +219,7 @@ export type Database = {
           service_key: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -239,6 +245,7 @@ export type Database = {
           window_end: string
           window_start: string
         }
+        ComputedFields: never
         Insert: {
           client_ip: string
           function_name: string
@@ -265,6 +272,7 @@ export type Database = {
           rating: number
           text: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -290,6 +298,7 @@ export type Database = {
           language: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           content_key: string
           content_value: string
@@ -315,6 +324,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -339,6 +349,7 @@ export type Database = {
           is_busy: boolean | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           date?: string | null
@@ -366,7 +377,10 @@ export type Database = {
         }
         Returns: boolean
       }
-      cleanup_expired_rate_limits: { Args: never; Returns: undefined }
+      cleanup_expired_rate_limits: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
       get_blog_comments: {
         Args: { p_article_id: number }
         Returns: {
