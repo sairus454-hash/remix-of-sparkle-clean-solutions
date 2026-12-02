@@ -631,8 +631,8 @@ staticPages['/floor-cleaning'] = {
   image: `${SITE_URL}/og-services.jpg`,
 };
 staticPages['/pranie-materacy'] = {
-  title: 'Pranie materacy — ekstrakcja, roztocza i plamy',
-  description: 'Głębokie pranie materacy metodą ekstrakcyjną: usuwamy roztocza, plamy i zapachy. Sprzęt Santoemma i Kärcher, dojazd do klienta. Rabat −10% przez formularz.',
+  title: 'Pranie materacy Wrocław z dojazdem | MasterClean',
+  description: 'Pranie materacy we Wrocławiu i okolicach u Ciebie w domu: plamy, zapachy i kurz. Sprzęt Santoemma. Sprawdź ceny i zamów z rabatem −10% przez formularz.',
   keywords: 'pranie materacy, czyszczenie materaca, usuwanie roztoczy, pranie materaca cena',
   image: `${SITE_URL}/og-services.jpg`,
 };
@@ -651,8 +651,8 @@ staticPagesI18n.ru['/floor-cleaning'] = {
   image: `${SITE_URL}/og-services.jpg`,
 };
 staticPagesI18n.ru['/pranie-materacy'] = {
-  title: 'Химчистка матрасов — экстракция, клещи и пятна',
-  description: 'Глубокая экстракторная химчистка матрасов: удаляем пылевых клещей, пятна и запахи. Оборудование Santoemma и Kärcher, выезд. Скидка −10% через форму.',
+  title: 'Химчистка матрасов во Вроцлаве на дому | MasterClean',
+  description: 'Химчистка матрасов во Вроцлаве и окрестностях у вас дома: пятна, запахи и пыль. Оборудование Santoemma. Смотрите цены и заказывайте со скидкой −10%.',
   keywords: 'химчистка матрасов, чистка матраса, удаление клещей, чистка матраса цена',
   image: `${SITE_URL}/og-services.jpg`,
 };
@@ -671,8 +671,8 @@ staticPagesI18n.en['/floor-cleaning'] = {
   image: `${SITE_URL}/og-services.jpg`,
 };
 staticPagesI18n.en['/pranie-materacy'] = {
-  title: 'Mattress cleaning — extraction, mites and stains',
-  description: 'Deep hot-water extraction mattress cleaning: removes dust mites, stains and odours. Santoemma and Kärcher equipment, on-site. −10% discount via the form.',
+  title: 'Mattress Cleaning in Wrocław at Your Home | MasterClean',
+  description: 'Mattress cleaning in Wrocław and nearby, done at your home: stains, odours and dust. Santoemma equipment. Check prices and book with a 10% online discount.',
   keywords: 'mattress cleaning, mattress washing, dust mite removal, mattress cleaning price',
   image: `${SITE_URL}/og-services.jpg`,
 };
@@ -691,8 +691,8 @@ staticPagesI18n.uk['/floor-cleaning'] = {
   image: `${SITE_URL}/og-services.jpg`,
 };
 staticPagesI18n.uk['/pranie-materacy'] = {
-  title: 'Хімчистка матраців — екстракція, кліщі та плями',
-  description: 'Глибока екстракторна хімчистка матраців: прибираємо пилових кліщів, плями та запахи. Обладнання Santoemma і Kärcher, виїзд. Знижка −10% через форму.',
+  title: 'Хімчистка матраців у Вроцлаві вдома | MasterClean',
+  description: 'Хімчистка матраців у Вроцлаві та околицях у вас удома: плями, запахи й пил. Обладнання Santoemma. Перегляньте ціни та замовте зі знижкою −10%.',
   keywords: 'хімчистка матраців, чищення матраца, видалення кліщів, чищення матраца ціна',
   image: `${SITE_URL}/og-services.jpg`,
 };

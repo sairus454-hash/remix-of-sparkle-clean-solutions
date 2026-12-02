@@ -88,8 +88,8 @@ const COPY: Record<Lang, {
       { q: 'Jak często prać materac?', a: 'Zalecamy pranie materaca minimum raz w roku — a dla alergików i rodzin z dziećmi lub zwierzętami co 6 miesięcy. Regularne pranie znacząco wydłuża żywotność materaca.' },
       { q: 'Czy usuwacie materac przed praniem?', a: 'Nie ma takiej potrzeby — pierzemy materac na miejscu, w Twojej sypialni. Wystarczy zdjąć pościel i zapewnić dostęp do gniazdka elektrycznego.' },
     ],
-    seoTitle: 'Pranie materacy Wrocław — usuwanie roztoczy | MasterClean',
-    seoDesc: 'Profesjonalne pranie materacy we Wrocławiu i na Dolnym Śląsku. Ekstrakcyjne usuwanie roztoczy, plam i zapachów. Suszenie GRATIS. Rabat −10% przez formularz.',
+    seoTitle: 'Pranie materacy Wrocław z dojazdem | MasterClean',
+    seoDesc: 'Pranie materacy we Wrocławiu i okolicach u Ciebie w domu: plamy, zapachy i kurz. Sprzęt Santoemma. Sprawdź ceny i zamów z rabatem −10% przez formularz.',
     seoKw: 'pranie materacy wrocław, pranie materaca, czyszczenie materaca, usuwanie roztoczy z materaca, pranie materacy dolnośląskie, pranie materaca z dojazdem, hipoalergiczne pranie materacy, pranie materaca dziecięcego, ekstrakcyjne pranie materaca, cena prania materaca wrocław',
   },
   ru: {
@@ -138,8 +138,8 @@ const COPY: Record<Lang, {
       { q: 'Как часто чистить матрас?', a: 'Рекомендуем чистить матрас минимум раз в год, а для аллергиков и семей с детьми или животными — каждые 6 месяцев. Регулярная чистка значительно продлевает срок службы матраса.' },
       { q: 'Нужно ли выносить матрас перед чисткой?', a: 'Нет — чистим матрас на месте, в вашей спальне. Достаточно снять постельное бельё и обеспечить доступ к розетке.' },
     ],
-    seoTitle: 'Химчистка матрасов Вроцлав — удаление клещей | MasterClean',
-    seoDesc: 'Профессиональная химчистка матрасов во Вроцлаве и Нижней Силезии. Экстракторное удаление клещей, пятен и запахов. Сушка БЕСПЛАТНО. Скидка −10% через форму.',
+    seoTitle: 'Химчистка матрасов во Вроцлаве на дому | MasterClean',
+    seoDesc: 'Химчистка матрасов во Вроцлаве и окрестностях у вас дома: пятна, запахи и пыль. Оборудование Santoemma. Смотрите цены и заказывайте со скидкой −10%.',
     seoKw: 'химчистка матрасов вроцлав, чистка матраса, удаление клещей из матраса, чистка матраса на дому, стирка матрасов вроцлав, экстракторная чистка матраса, гипоаллергенная чистка матраса, цена химчистки матраса вроцлав, чистка детского матраса',
   },
   en: {
@@ -188,8 +188,8 @@ const COPY: Record<Lang, {
       { q: 'How often should a mattress be cleaned?', a: 'We recommend cleaning at least once a year — and every 6 months for allergy sufferers and families with children or pets. Regular cleaning significantly extends mattress life.' },
       { q: 'Do you need to move the mattress out for cleaning?', a: 'No — we clean the mattress on-site in your bedroom. Just remove the bedding and provide access to a power socket.' },
     ],
-    seoTitle: 'Mattress cleaning Wrocław — mite removal | MasterClean',
-    seoDesc: 'Professional mattress cleaning in Wrocław and Lower Silesia. Extraction removal of mites, stains and odors. Drying FREE. 10% discount via the form.',
+    seoTitle: 'Mattress Cleaning in Wrocław at Your Home | MasterClean',
+    seoDesc: 'Mattress cleaning in Wrocław and nearby, done at your home: stains, odours and dust. Santoemma equipment. Check prices and book with a 10% online discount.',
     seoKw: 'mattress cleaning wroclaw, mattress washing, dust mite removal mattress, home mattress cleaning, extraction mattress cleaning, hypoallergenic mattress cleaning, baby mattress cleaning wroclaw, mattress cleaning price wroclaw',
   },
   uk: {
@@ -238,8 +238,8 @@ const COPY: Record<Lang, {
       { q: 'Як часто чистити матрац?', a: 'Рекомендуємо чистити матрац щонайменше раз на рік, а для алергіків і сімей з дітьми чи тваринами — кожні 6 місяців. Регулярна чистка значно продовжує термін служби матраца.' },
       { q: 'Чи треба виносити матрац перед чисткою?', a: 'Ні — чистимо матрац на місці, у вашій спальні. Достатньо зняти постільну білизну та забезпечити доступ до розетки.' },
     ],
-    seoTitle: 'Хімчистка матраців Вроцлав — усунення кліщів | MasterClean',
-    seoDesc: 'Професійна хімчистка матраців у Вроцлаві та Нижній Сілезії. Екстракторне усунення кліщів, плям і запахів. Сушіння БЕЗКОШТОВНО. Знижка −10% через форму.',
+    seoTitle: 'Хімчистка матраців у Вроцлаві вдома | MasterClean',
+    seoDesc: 'Хімчистка матраців у Вроцлаві та околицях у вас удома: плями, запахи й пил. Обладнання Santoemma. Перегляньте ціни та замовте зі знижкою −10%.',
     seoKw: 'хімчистка матраців вроцлав, чистка матраца, усунення кліщів з матраца, чистка матраца вдома, прання матраців вроцлав, екстракторна чистка матраца, гіпоалергенна чистка матраца, ціна хімчистки матраца вроцлав, чистка дитячого матраца',
   },
 };
