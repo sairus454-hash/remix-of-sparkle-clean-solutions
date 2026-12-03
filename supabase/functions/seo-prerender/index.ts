@@ -631,9 +631,9 @@ staticPages['/floor-cleaning'] = {
   image: `${SITE_URL}/og-services.jpg`,
 };
 staticPages['/pranie-kanap'] = {
-  title: 'Pranie kanap i narożników Wrocław | MasterClean',
-  description: 'Pranie kanap, sof, narożników i foteli we Wrocławiu u Ciebie w domu. Pranie ekstrakcyjne Santoemma, usuwanie plam i zapachów. Cennik i rabat −10% online.',
-  keywords: 'pranie kanapy wrocław, pranie narożnika, pranie sofy, pranie foteli',
+  title: 'Pranie kanap Wrocław z dojazdem – cennik | MasterClean',
+  description: 'Pranie kanap Wrocław u Ciebie w domu: kanapy, narożniki, sofy i fotele. Pranie ekstrakcyjne Santoemma, plamy i zapachy. Kanapa 190 zł, rabat −10% online.',
+  keywords: 'pranie kanap wrocław, pranie kanapy wrocław, pranie narożnika, pranie sofy, pranie foteli',
   image: `${SITE_URL}/og-services.jpg`,
 };
 staticPages['/pranie-materacy'] = {

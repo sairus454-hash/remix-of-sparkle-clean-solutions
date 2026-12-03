@@ -36,3 +36,4 @@
 
 - [x] After publishing, switch the "Pranie kanap i narożników – Wrocław" ad (Google Ads ad 831022909894) final URL to https://masterclean1885.com/pranie-kanap — waits on publish
 - [x] Track /pranie-kanap leads and calls for "Pranie tapicerki": each lead stores page and traffic source; admin leads get a "Стал клиентом" mark and ad/page filters. Cost per client is read from Google Ads spend on request.
+- [x] Rewrite "Pranie kanap" ad for "pranie kanap wrocław" (pinned keyword headline, new descriptions, /pranie-kanap/wroclaw path) and strengthen /pranie-kanap SEO: keyword title/H1, hero order/call buttons, Wrocław service-area section, Offer JSON-LD; crawler snapshots and seo-prerender deployed. Visitors see page changes after publication.

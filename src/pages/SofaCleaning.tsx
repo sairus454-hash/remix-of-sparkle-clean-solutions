@@ -8,7 +8,8 @@ import CircularRevealCard from '@/components/CircularRevealCard';
 import CardServiceCalculator from '@/components/CardServiceCalculator';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { CalculatorItem } from '@/types/calculator';
-import { Sofa, ShieldCheck, Sparkles, Truck, CheckCircle2, Wind, Droplets, HelpCircle } from 'lucide-react';
+import { Sofa, ShieldCheck, Sparkles, Truck, CheckCircle2, Wind, Droplets, HelpCircle, Phone, MapPin } from 'lucide-react';
+import { Button } from '@/components/ui/button';
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/components/ui/accordion';
 import { useSeoSelfCheck } from '@/hooks/useSeoSelfCheck';
 import { servicePrice } from '@/data/servicePrices';
@@ -40,12 +41,18 @@ interface Copy {
   seoTitle: string;
   seoDesc: string;
   seoKw: string;
+  heroAlt: string;
+  ctaOrder: string;
+  ctaCall: string;
+  areaTitle: string;
+  area: string[];
+  areaList: string;
 }
 
 const COPY: Record<Lang, Copy> = {
   pl: {
     label: 'Pranie kanap',
-    h1: 'Pranie kanap i narożników Wrocław — u Ciebie w domu',
+    h1: 'Pranie kanap Wrocław — u Ciebie w domu',
     subtitle: 'Głębokie pranie ekstrakcyjne kanap, sof, narożników i foteli sprzętem Santoemma i Kärcher. Usuwamy plamy, zapachy i kurz z tapicerki — przyjeżdżamy do Ciebie we Wrocławiu i okolicach.',
     chip: 'Wrocław · Smolec · Dolny Śląsk',
     introTitle: 'Dlaczego warto oddać kanapę do profesjonalnego prania?',
@@ -88,9 +95,18 @@ const COPY: Record<Lang, Copy> = {
       { q: 'Czy środki są bezpieczne dla dzieci i zwierząt?', a: 'Tak. Używamy hipoalergicznych preparatów. Po wyschnięciu kanapa jest gotowa do normalnego użytku.' },
       { q: 'Czy muszę coś przygotować?', a: 'Wystarczy zdjąć z kanapy koce i drobne przedmioty oraz zapewnić dostęp do miejsca pracy. Mamy własną stację zasilania, więc możemy pracować także bez Twojego prądu.' },
     ],
-    seoTitle: 'Pranie kanap i narożników Wrocław | MasterClean',
-    seoDesc: 'Pranie kanap, sof, narożników i foteli we Wrocławiu u Ciebie w domu. Pranie ekstrakcyjne Santoemma, usuwanie plam i zapachów. Cennik i rabat −10% online.',
+    seoTitle: 'Pranie kanap Wrocław z dojazdem – cennik | MasterClean',
+    seoDesc: 'Pranie kanap Wrocław u Ciebie w domu: kanapy, narożniki, sofy i fotele. Pranie ekstrakcyjne Santoemma, plamy i zapachy. Kanapa 190 zł, rabat −10% online.',
     seoKw: 'pranie kanapy wrocław, pranie kanap, pranie narożnika wrocław, pranie sofy, czyszczenie kanapy wrocław, pranie tapicerki meblowej, pranie foteli wrocław, pranie kanapy cena',
+    heroAlt: 'Pranie kanapy w domu klienta we Wrocławiu — MasterClean',
+    ctaOrder: 'Zamów pranie kanapy',
+    ctaCall: 'Zadzwoń: 575 211 401',
+    areaTitle: 'Pranie kanap we Wrocławiu i okolicach',
+    area: [
+      'Pranie kanap wykonujemy we wszystkich dzielnicach Wrocławia: na Krzykach, Fabrycznej, Psim Polu, Śródmieściu i Starym Mieście. Przyjeżdżamy z własnym sprzętem i własną stacją zasilania, więc wystarczy nam dostęp do mebla — kanapy nie trzeba nigdzie wywozić.',
+      'Dojeżdżamy też do miejscowości pod Wrocławiem. Ceny prania kanap podane w cenniku obowiązują we Wrocławiu i Smolcu; dla innych miast cennik przelicza się automatycznie po wyborze miasta.',
+    ],
+    areaList: 'Smolec · Bielany Wrocławskie · Kąty Wrocławskie · Siechnice · Tyniec Mały · Oława · Środa Śląska',
   },
   ru: {
     label: 'Химчистка диванов',
@@ -140,6 +156,15 @@ const COPY: Record<Lang, Copy> = {
     seoTitle: 'Химчистка диванов во Вроцлаве на дому | MasterClean',
     seoDesc: 'Химчистка диванов, угловых диванов и кресел во Вроцлаве у вас дома. Экстракторная чистка Santoemma, удаление пятен и запахов. Цены и скидка −10% онлайн.',
     seoKw: 'химчистка дивана вроцлав, чистка дивана на дому, химчистка углового дивана, чистка мягкой мебели вроцлав, химчистка кресел, цена химчистки дивана',
+    heroAlt: 'Химчистка дивана на дому во Вроцлаве — MasterClean',
+    ctaOrder: 'Заказать химчистку дивана',
+    ctaCall: 'Позвонить: 575 211 401',
+    areaTitle: 'Химчистка диванов во Вроцлаве и окрестностях',
+    area: [
+      'Чистим диваны во всех районах Вроцлава: Кшики, Фабрычна, Псе Поле, Сьрудместье и Старе Място. Приезжаем со своим оборудованием и собственной электростанцией — нужен только доступ к мебели, вывозить диван никуда не нужно.',
+      'Выезжаем и в населённые пункты под Вроцлавом. Цены в прайсе действуют во Вроцлаве и Смольце; для других городов прайс пересчитывается автоматически после выбора города.',
+    ],
+    areaList: 'Smolec · Bielany Wrocławskie · Kąty Wrocławskie · Siechnice · Tyniec Mały · Oława · Środa Śląska',
   },
   en: {
     label: 'Sofa cleaning',
@@ -189,6 +214,15 @@ const COPY: Record<Lang, Copy> = {
     seoTitle: 'Sofa Cleaning in Wrocław at Your Home | MasterClean',
     seoDesc: 'Sofa, corner sofa and armchair cleaning in Wrocław at your home. Santoemma extraction cleaning, stain and odour removal. Check prices and get 10% off online.',
     seoKw: 'sofa cleaning wroclaw, couch cleaning wroclaw, corner sofa cleaning, upholstery cleaning wroclaw, armchair cleaning, sofa cleaning price',
+    heroAlt: 'Sofa cleaning at a customer\'s home in Wrocław — MasterClean',
+    ctaOrder: 'Book sofa cleaning',
+    ctaCall: 'Call: 575 211 401',
+    areaTitle: 'Sofa cleaning in Wrocław and nearby towns',
+    area: [
+      'We clean sofas in every district of Wrocław: Krzyki, Fabryczna, Psie Pole, Śródmieście and Stare Miasto. We bring our own equipment and our own power station, so all we need is access to the furniture — the sofa never leaves your home.',
+      'We also travel to towns around Wrocław. The prices in the price list apply in Wrocław and Smolec; for other towns the price list recalculates automatically once you choose your city.',
+    ],
+    areaList: 'Smolec · Bielany Wrocławskie · Kąty Wrocławskie · Siechnice · Tyniec Mały · Oława · Środa Śląska',
   },
   uk: {
     label: 'Хімчистка диванів',
@@ -238,6 +272,15 @@ const COPY: Record<Lang, Copy> = {
     seoTitle: 'Хімчистка диванів у Вроцлаві вдома | MasterClean',
     seoDesc: 'Хімчистка диванів, кутових диванів і крісел у Вроцлаві у вас удома. Екстракторна чистка Santoemma, видалення плям і запахів. Ціни та знижка −10% онлайн.',
     seoKw: 'хімчистка дивана вроцлав, чистка дивана вдома, хімчистка кутового дивана, чистка м’яких меблів вроцлав, хімчистка крісел, ціна хімчистки дивана',
+    heroAlt: 'Хімчистка дивана вдома у Вроцлаві — MasterClean',
+    ctaOrder: 'Замовити хімчистку дивана',
+    ctaCall: 'Зателефонувати: 575 211 401',
+    areaTitle: 'Хімчистка диванів у Вроцлаві та околицях',
+    area: [
+      'Чистимо дивани в усіх районах Вроцлава: Кшики, Фабрична, Псе Поле, Сьрудмістя та Старе Місто. Приїжджаємо зі своїм обладнанням і власною електростанцією — потрібен лише доступ до меблів, вивозити диван нікуди не треба.',
+      'Виїжджаємо й до населених пунктів під Вроцлавом. Ціни в прайсі діють у Вроцлаві та Смольці; для інших міст прайс перераховується автоматично після вибору міста.',
+    ],
+    areaList: 'Smolec · Bielany Wrocławskie · Kąty Wrocławskie · Siechnice · Tyniec Mały · Oława · Środa Śląska',
   },
 };
 
@@ -284,6 +327,13 @@ const SofaCleaning = () => {
             name: c.h1,
             description: c.seoDesc,
             url: 'https://masterclean1885.com/pranie-kanap',
+            offers: items.slice(0, 6).map((i) => ({
+              '@type': 'Offer',
+              name: i.name,
+              price: i.price,
+              priceCurrency: 'PLN',
+              areaServed: 'Wrocław',
+            })),
             areaServed: [
               { '@type': 'City', name: 'Wrocław' },
               { '@type': 'AdministrativeArea', name: 'Dolnośląskie' },
@@ -324,6 +374,14 @@ const SofaCleaning = () => {
                   {c.h1}
                 </h1>
                 <p className="text-lg text-muted-foreground leading-relaxed mb-6">{c.subtitle}</p>
+                <div className="flex flex-wrap gap-3 mb-6">
+                  <Button size="lg" className="bg-gradient-hero text-primary-foreground shadow-glow" onClick={() => formSectionRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })}>
+                    {c.ctaOrder}
+                  </Button>
+                  <Button size="lg" variant="outline" asChild>
+                    <a href="tel:+48575211401"><Phone className="w-4 h-4 mr-2" />{c.ctaCall}</a>
+                  </Button>
+                </div>
                 <div className="flex flex-wrap gap-3">
                   <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary/10 text-primary text-sm font-medium"><Truck className="w-4 h-4" /> {c.chip}</span>
                   <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-fresh/10 text-fresh text-sm font-medium"><ShieldCheck className="w-4 h-4" /> Santoemma · Kärcher</span>
@@ -332,7 +390,7 @@ const SofaCleaning = () => {
               </div>
               <CircularRevealCard index={0}>
                 <div className="rounded-2xl overflow-hidden shadow-card border border-border bg-gradient-hero p-1">
-                  <AnimatedImage src={heroImage} alt={c.h1} className="w-full h-[24rem] md:h-[30rem] object-cover object-center rounded-xl bg-card" duration={800} />
+                  <AnimatedImage src={heroImage} alt={c.heroAlt} className="w-full h-[24rem] md:h-[30rem] object-cover object-center rounded-xl bg-card" duration={800} />
                 </div>
               </CircularRevealCard>
             </div>
@@ -391,7 +449,17 @@ const SofaCleaning = () => {
           </div>
         </section>
 
-        <section className="py-16 bg-gradient-section">
+        <section className="py-12 bg-gradient-section">
+          <div className="container mx-auto px-4 max-w-3xl">
+            <h2 className="font-serif text-2xl md:text-3xl font-bold mb-5 text-center text-primary">{c.areaTitle}</h2>
+            <div className="space-y-4 text-base md:text-lg text-foreground/80 leading-relaxed">
+              {c.area.map((p, i) => <p key={i}>{p}</p>)}
+              <p className="flex items-start gap-2 text-primary font-medium"><MapPin className="w-5 h-5 shrink-0 mt-1" />{c.areaList}</p>
+            </div>
+          </div>
+        </section>
+
+        <section className="py-16 bg-card">
           <div className="container mx-auto px-4 max-w-5xl">
             <h2 className="font-serif text-2xl md:text-3xl font-bold text-center mb-10 text-primary">{c.processTitle}</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
