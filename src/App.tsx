@@ -51,6 +51,7 @@ const Cookies = lazy(() => import("./pages/Cookies"));
 const Sitemap = lazy(() => import("./pages/Sitemap"));
 const CityPage = lazy(() => import("./pages/CityPage"));
 const MattressCleaning = lazy(() => import("./pages/MattressCleaning"));
+const SofaCleaning = lazy(() => import("./pages/SofaCleaning"));
 const CarUpholsteryGuide = lazy(() => import("./pages/CarUpholsteryGuide"));
 
 const queryClient = new QueryClient({
@@ -129,6 +130,7 @@ const App = () => {
                       { path: '/sitemap', element: <Sitemap /> },
                       { path: '/city/:slug', element: <CityPage /> },
                       { path: '/pranie-materacy', element: <MattressCleaning /> },
+                      { path: '/pranie-kanap', element: <SofaCleaning /> },
                       { path: '/poradnik-prania-tapicerki-samochodowej', element: <CarUpholsteryGuide /> },
                     ];
                     const PREFIXES = ['', '/ru', '/en', '/uk'];
@@ -162,6 +164,10 @@ const App = () => {
                         <Route path="/ru/pranie-materacy" element={<MattressCleaning />} />
                         <Route path="/en/pranie-materacy" element={<MattressCleaning />} />
                         <Route path="/uk/pranie-materacy" element={<MattressCleaning />} />
+                        <Route path="/pranie-kanap" element={<SofaCleaning />} />
+                        <Route path="/ru/pranie-kanap" element={<SofaCleaning />} />
+                        <Route path="/en/pranie-kanap" element={<SofaCleaning />} />
+                        <Route path="/uk/pranie-kanap" element={<SofaCleaning />} />
                         <Route path="/poradnik-prania-tapicerki-samochodowej" element={<CarUpholsteryGuide />} />
                         <Route path="/ru/poradnik-prania-tapicerki-samochodowej" element={<CarUpholsteryGuide />} />
                         <Route path="/en/poradnik-prania-tapicerki-samochodowej" element={<CarUpholsteryGuide />} />

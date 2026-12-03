@@ -23,6 +23,7 @@ export function getPageSnapshot(path: string, lang: NavLang): string | undefined
 
 const SERVICE_LINKS: Array<[string, Record<NavLang, string>]> = [
   ['/services', { pl: 'Pranie tapicerki meblowej', ru: 'Химчистка мебели', en: 'Upholstery cleaning', uk: 'Хімчистка меблів' }],
+  ['/pranie-kanap', { pl: 'Pranie kanap', ru: 'Химчистка диванов', en: 'Sofa cleaning', uk: 'Хімчистка диванів' }],
   ['/pranie-materacy', { pl: 'Pranie materacy', ru: 'Химчистка матрасов', en: 'Mattress cleaning', uk: 'Хімчистка матраців' }],
   ['/auto', { pl: 'Czyszczenie auta', ru: 'Химчистка авто', en: 'Car interior cleaning', uk: 'Хімчистка авто' }],
   ['/ozone', { pl: 'Ozonowanie', ru: 'Озонирование', en: 'Ozone treatment', uk: 'Озонування' }],

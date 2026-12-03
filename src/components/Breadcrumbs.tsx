@@ -61,6 +61,12 @@ const Breadcrumbs = () => {
     }[language] as string,
     cookies: 'Cookies',
     sitemap: 'Sitemap',
+    'pranie-kanap': {
+      pl: 'Pranie kanap',
+      ru: 'Химчистка диванов',
+      uk: 'Хімчистка диванів',
+      en: 'Sofa cleaning',
+    }[language] as string,
     'pranie-materacy': {
       pl: 'Pranie materacy',
       ru: 'Химчистка матрасов',

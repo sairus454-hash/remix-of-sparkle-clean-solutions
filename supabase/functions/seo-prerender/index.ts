@@ -630,6 +630,12 @@ staticPages['/floor-cleaning'] = {
   keywords: 'pranie wykładzin, czyszczenie płytek, pranie dywanów, czyszczenie podłogi drewnianej',
   image: `${SITE_URL}/og-services.jpg`,
 };
+staticPages['/pranie-kanap'] = {
+  title: 'Pranie kanap i narożników Wrocław | MasterClean',
+  description: 'Pranie kanap, sof, narożników i foteli we Wrocławiu u Ciebie w domu. Pranie ekstrakcyjne Santoemma, usuwanie plam i zapachów. Cennik i rabat −10% online.',
+  keywords: 'pranie kanapy wrocław, pranie narożnika, pranie sofy, pranie foteli',
+  image: `${SITE_URL}/og-services.jpg`,
+};
 staticPages['/pranie-materacy'] = {
   title: 'Pranie materacy Wrocław z dojazdem | MasterClean',
   description: 'Pranie materacy we Wrocławiu i okolicach u Ciebie w domu: plamy, zapachy i kurz. Sprzęt Santoemma. Sprawdź ceny i zamów z rabatem −10% przez formularz.',
@@ -648,6 +654,12 @@ staticPagesI18n.ru['/floor-cleaning'] = {
   title: 'Химчистка ковролина и чистка плитки — 15 zł/м²',
   description: 'Профессиональная экстракторная чистка ковров, ковролина и керамической плитки. 15 зł/м². Выезд по Нижней Силезии и другим регионам Польши.',
   keywords: 'химчистка ковролина, чистка плитки, чистка ковров, чистка деревянного пола',
+  image: `${SITE_URL}/og-services.jpg`,
+};
+staticPagesI18n.ru['/pranie-kanap'] = {
+  title: 'Химчистка диванов во Вроцлаве на дому | MasterClean',
+  description: 'Химчистка диванов, угловых диванов и кресел во Вроцлаве у вас дома. Экстракторная чистка Santoemma, удаление пятен и запахов. Цены и скидка −10% онлайн.',
+  keywords: 'pranie kanapy wrocław, pranie narożnika, pranie sofy, pranie foteli',
   image: `${SITE_URL}/og-services.jpg`,
 };
 staticPagesI18n.ru['/pranie-materacy'] = {
@@ -670,6 +682,12 @@ staticPagesI18n.en['/floor-cleaning'] = {
   keywords: 'carpet cleaning, tile cleaning, fitted carpet cleaning, wooden floor cleaning',
   image: `${SITE_URL}/og-services.jpg`,
 };
+staticPagesI18n.en['/pranie-kanap'] = {
+  title: 'Sofa Cleaning in Wrocław at Your Home | MasterClean',
+  description: 'Sofa, corner sofa and armchair cleaning in Wrocław at your home. Santoemma extraction cleaning, stain and odour removal. Check prices and get 10% off online.',
+  keywords: 'pranie kanapy wrocław, pranie narożnika, pranie sofy, pranie foteli',
+  image: `${SITE_URL}/og-services.jpg`,
+};
 staticPagesI18n.en['/pranie-materacy'] = {
   title: 'Mattress Cleaning in Wrocław at Your Home | MasterClean',
   description: 'Mattress cleaning in Wrocław and nearby, done at your home: stains, odours and dust. Santoemma equipment. Check prices and book with a 10% online discount.',
@@ -688,6 +706,12 @@ staticPagesI18n.uk['/floor-cleaning'] = {
   title: 'Хімчистка ковроліну та чищення плитки — 15 zł/м²',
   description: 'Професійна екстракторна хімчистка килимів, ковроліну та керамічної плитки. 15 zł/м². Виїзд по Нижній Силезії та інших регіонах Польщі.',
   keywords: 'хімчистка ковроліну, чищення плитки, чищення килимів, чищення дерев’яної підлоги',
+  image: `${SITE_URL}/og-services.jpg`,
+};
+staticPagesI18n.uk['/pranie-kanap'] = {
+  title: 'Хімчистка диванів у Вроцлаві вдома | MasterClean',
+  description: 'Хімчистка диванів, кутових диванів і крісел у Вроцлаві у вас удома. Екстракторна чистка Santoemma, видалення плям і запахів. Ціни та знижка −10% онлайн.',
+  keywords: 'pranie kanapy wrocław, pranie narożnika, pranie sofy, pranie foteli',
   image: `${SITE_URL}/og-services.jpg`,
 };
 staticPagesI18n.uk['/pranie-materacy'] = {
