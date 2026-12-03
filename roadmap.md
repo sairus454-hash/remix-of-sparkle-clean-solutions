@@ -35,3 +35,4 @@
 - [x] Expanded blog articles 1–9 and 12 to ~600-word guides with FAQ in PL/RU/EN/UK; crawler copies, meta and sitemap dates refreshed. Visitors see it after publication.
 
 - [x] After publishing, switch the "Pranie kanap i narożników – Wrocław" ad (Google Ads ad 831022909894) final URL to https://masterclean1885.com/pranie-kanap — waits on publish
+- [x] Track /pranie-kanap leads and calls for "Pranie tapicerki": each lead stores page and traffic source; admin leads get a "Стал клиентом" mark and ad/page filters. Cost per client is read from Google Ads spend on request.

@@ -7,6 +7,7 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { supabase } from '@/integrations/supabase/client';
+import { getLeadContext } from '@/lib/visitLog';
 import { useLanguage } from '@/i18n/LanguageContext';
 import { useIsMobile } from '@/hooks/use-mobile';
 import ReactMarkdown from 'react-markdown';
@@ -415,7 +416,7 @@ const ChatBot = () => {
       if (chatSummary) detailsParts.push(`\n📝 История чата:\n${chatSummary}`);
 
       const { error } = await supabase.functions.invoke('send-telegram', {
-        body: { source: 'chat',
+        body: { ...getLeadContext(), source: 'chat',
           name: order.name,
           phone: order.phone,
           service: `🤖 Заявка из чат-бота: ${order.serviceLabel}`,

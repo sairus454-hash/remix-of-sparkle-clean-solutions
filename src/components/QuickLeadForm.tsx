@@ -5,6 +5,7 @@ import { useLanguage } from '@/i18n/LanguageContext';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { supabase } from '@/integrations/supabase/client';
+import { getLeadContext } from '@/lib/visitLog';
 
 type Lang = 'pl' | 'ru' | 'en' | 'uk';
 export type QuickLeadService = 'auto' | 'ozone';
@@ -88,7 +89,7 @@ const QuickLeadForm = ({ service }: { service: QuickLeadService }) => {
     try {
       const [y, m, d] = parsed.data.date.split('-');
       const { error } = await supabase.functions.invoke('send-telegram', {
-        body: {
+        body: { ...getLeadContext(),
           source: service === 'auto' ? 'quick_auto' : 'quick_ozone',
           name: parsed.data.name,
           phone: parsed.data.phone,

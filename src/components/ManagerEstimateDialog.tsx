@@ -5,6 +5,7 @@ import { Label } from '@/components/ui/label';
 import { Button } from '@/components/ui/button';
 import { useToast } from '@/hooks/use-toast';
 import { supabase } from '@/integrations/supabase/client';
+import { getLeadContext } from '@/lib/visitLog';
 
 type Lang = 'pl' | 'en' | 'ru' | 'uk';
 
@@ -83,7 +84,7 @@ const ManagerEstimateDialog = ({ open, onOpenChange, language, service }: Props)
     setLoading(true);
     try {
       const { error } = await supabase.functions.invoke('send-telegram', {
-        body: {
+        body: { ...getLeadContext(),
           source: 'manager_estimate',
           name: name.trim(),
           phone: phone.trim(),

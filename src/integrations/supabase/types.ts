@@ -110,6 +110,7 @@ export type Database = {
       leads: {
         Row: {
           address: string | null
+          became_client: boolean
           city: string | null
           created_at: string
           email: string | null
@@ -117,6 +118,7 @@ export type Database = {
           is_processed: boolean
           message: string | null
           name: string
+          page_path: string | null
           payment_type: string | null
           phone: string
           preferred_date: string | null
@@ -124,11 +126,14 @@ export type Database = {
           processed_at: string | null
           service: string | null
           source: string
+          traffic_source: string | null
           updated_at: string
+          utm_campaign: string | null
         }
         ComputedFields: never
         Insert: {
           address?: string | null
+          became_client?: boolean
           city?: string | null
           created_at?: string
           email?: string | null
@@ -136,6 +141,7 @@ export type Database = {
           is_processed?: boolean
           message?: string | null
           name: string
+          page_path?: string | null
           payment_type?: string | null
           phone: string
           preferred_date?: string | null
@@ -143,10 +149,13 @@ export type Database = {
           processed_at?: string | null
           service?: string | null
           source?: string
+          traffic_source?: string | null
           updated_at?: string
+          utm_campaign?: string | null
         }
         Update: {
           address?: string | null
+          became_client?: boolean
           city?: string | null
           created_at?: string
           email?: string | null
@@ -154,6 +163,7 @@ export type Database = {
           is_processed?: boolean
           message?: string | null
           name?: string
+          page_path?: string | null
           payment_type?: string | null
           phone?: string
           preferred_date?: string | null
@@ -161,7 +171,9 @@ export type Database = {
           processed_at?: string | null
           service?: string | null
           source?: string
+          traffic_source?: string | null
           updated_at?: string
+          utm_campaign?: string | null
         }
         Relationships: []
       }

@@ -171,6 +171,12 @@ serve(async (req) => {
     // Save lead to DB first so it is never lost
     const ALLOWED_SOURCES = ['contact', 'quick_order', 'manager_estimate', 'chat', 'carpet', ...EMAIL_SOURCES];
     const source = ALLOWED_SOURCES.includes(raw.source) ? raw.source : 'contact';
+    // Lead origin, so the admin can count real clients from Google Ads per page.
+    const TRAFFIC_SOURCES = ['google_ads', 'google_organic', 'other_search', 'other_ads', 'utm', 'social', 'referral', 'direct'];
+    const trafficSource = TRAFFIC_SOURCES.includes(raw.traffic_source) ? raw.traffic_source : null;
+    const rawPath = sanitize(raw.page_path, 200);
+    const pagePath = /^\/[A-Za-z0-9\-_/]*$/.test(rawPath) ? rawPath : null;
+    const utmCampaign = sanitize(raw.utm_campaign, 150) || null;
     try {
       const db = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!);
       const { error: dbErr } = await db.from('leads').insert({
@@ -185,6 +191,9 @@ serve(async (req) => {
         preferred_date: formData.date || null,
         preferred_time: formData.time || null,
         payment_type: formData.paymentType || null,
+        page_path: pagePath,
+        traffic_source: trafficSource,
+        utm_campaign: utmCampaign,
       });
       if (dbErr) console.error('Lead insert error:', dbErr.message);
     } catch (e) {
@@ -221,6 +230,10 @@ serve(async (req) => {
     if (formData.time) lines.push(`🕐 <b>Время:</b> ${esc(formData.time)}`);
     if (paymentTypeLabel) lines.push(`💳 <b>Оплата:</b> ${esc(paymentTypeLabel)}`);
     if (formData.message) lines.push(`💬 <b>Сообщение:</b> ${esc(formData.message)}`);
+    if (trafficSource || pagePath) {
+      const label = trafficSource === 'google_ads' ? '📣 Реклама Google' : trafficSource === 'google_organic' ? '🔎 Поиск Google' : trafficSource || '';
+      lines.push(`🧭 <b>Откуда:</b> ${esc([label, pagePath].filter(Boolean).join(' · '))}`);
+    }
 
     const message = lines.join('\n');
 

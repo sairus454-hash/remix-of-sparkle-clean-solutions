@@ -8,6 +8,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@
 import { Send, Loader2, Phone, User, CalendarIcon, Ruler, Sparkles, Clock, Check, Zap } from 'lucide-react';
 import { toast } from '@/hooks/use-toast';
 import { supabase } from '@/integrations/supabase/client';
+import { getLeadContext } from '@/lib/visitLog';
 import { cn } from '@/lib/utils';
 import { format } from 'date-fns';
 import { ru, pl, uk, enUS } from 'date-fns/locale';
@@ -138,7 +139,7 @@ const CarpetCtaBlock = () => {
       ].filter(Boolean).join('\n');
 
       const { error } = await supabase.functions.invoke('send-telegram', {
-        body: { source: 'carpet',
+        body: { ...getLeadContext(), source: 'carpet',
           name: name.trim(),
           phone: phone.trim(),
           message: lines,

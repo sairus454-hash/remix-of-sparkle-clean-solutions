@@ -10,6 +10,7 @@ import { Send, Loader2, Phone, User, CalendarIcon, MapPin, Mail, Gift } from 'lu
 import { useDiscountCalculator } from '@/hooks/useDiscountCalculator';
 import { toast } from '@/hooks/use-toast';
 import { supabase } from '@/integrations/supabase/client';
+import { getLeadContext } from '@/lib/visitLog';
 import { cn } from '@/lib/utils';
 import { format } from 'date-fns';
 import { ru, pl, uk, enUS } from 'date-fns/locale';
@@ -68,7 +69,7 @@ const QuickOrderDialog = ({ open, onOpenChange, items, total }: QuickOrderDialog
       message += `\n\n${totalLabel}: ${discountInfo.finalTotal} zł`;
 
       const { error } = await supabase.functions.invoke('send-telegram', {
-        body: { source: 'quick_order',
+        body: { ...getLeadContext(), source: 'quick_order',
           name: name.trim(),
           phone: phone.trim(),
           message,

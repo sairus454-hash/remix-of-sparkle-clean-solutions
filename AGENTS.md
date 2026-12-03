@@ -11,6 +11,7 @@
 - Keep the existing sitemap plugin; never derive lastmod from build time or publication-date fallbacks, because it must reflect significant page-specific content changes.
 - Build the auto-seat ozone-gift quick order through `createAutoSeatPromoOrder` so its stored total and seat price cannot diverge; automatic discounts remain exclusively in `useDiscountCalculator`.
 - Route every site lead through the `send-telegram` edge function: it stores the row in `leads` first, then notifies (Telegram; Gmail email for sources listed in `EMAIL_SOURCES`), so no request is lost when one channel fails.
+- Every `send-telegram` call spreads `getLeadContext()` (page, traffic source, campaign) so ad-driven leads and clients can be counted per page; the edge function allowlists these values.
 - Share contact-page title/description between React and the crawler renderer through `seo-prerender/contactsMeta`, so the search snippet cannot diverge from what visitors see.
 - Keep apartment/house cleaning and cleaning add-on prices in `supabase/functions/_shared/cleaningPrices`; website price lists, calculators, FAQ and the chat-bot read it so cleaning prices cannot diverge.
 - Outside the Wrocław group, sofa items take their pre-markup base from `REGIONAL_SOFA_BASE_PRICES` via `useCity().itemBase`, so Wrocław-only price changes cannot leak into other cities' prices.

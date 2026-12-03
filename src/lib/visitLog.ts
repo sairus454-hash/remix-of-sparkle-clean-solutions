@@ -81,3 +81,17 @@ export const logPageVisit = async (path: string) => {
     // analytics must never break the app
   }
 };
+
+/** Where the visitor came from and which page sent the lead — stored with every lead. */
+export const getLeadContext = (): { page_path: string; traffic_source: string; utm_campaign: string | null } => {
+  try {
+    const s = detectSession();
+    return {
+      page_path: window.location.pathname.slice(0, 200),
+      traffic_source: s.source,
+      utm_campaign: s.utm_campaign,
+    };
+  } catch {
+    return { page_path: '/', traffic_source: 'direct', utm_campaign: null };
+  }
+};

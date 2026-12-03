@@ -13,6 +13,7 @@ import { ru, pl, uk, enUS } from 'date-fns/locale';
 
 import SuccessAnimation from './SuccessAnimation';
 import { supabase } from '@/integrations/supabase/client';
+import { getLeadContext } from '@/lib/visitLog';
 import { CalculatorItem } from '@/types/calculator';
 import { useDiscountCalculator } from '@/hooks/useDiscountCalculator';
 import { carpetPickupFormNote } from '@/lib/carpetPickupMinimum';
@@ -357,7 +358,7 @@ const ContactForm = forwardRef<ContactFormRef, ContactFormProps>(({
       const paymentLabel = formData.paymentMethod ? `\n💳 ${t.form.paymentType}: ${formData.paymentMethod}` : '';
       const promotionLabel = formData.promotion ? `\n🎁 ${language === 'ru' ? 'Акция' : language === 'pl' ? 'Promocja' : language === 'uk' ? 'Акція' : 'Promotion'}: ${formData.promotion}` : '';
       const { data, error } = await supabase.functions.invoke('send-telegram', {
-        body: {
+        body: { ...getLeadContext(),
           name: formData.name,
           phone: formData.phone,
           time: formData.time,
