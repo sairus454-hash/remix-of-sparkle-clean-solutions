@@ -3,7 +3,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, Navigate, useLocation } from "react-router-dom";
 import { LanguageProvider } from "@/i18n/LanguageContext";
 import { AuthProvider } from "@/hooks/useAuth";
 import ProtectedRoute from "@/components/ProtectedRoute";
@@ -64,6 +64,12 @@ const queryClient = new QueryClient({
 });
 
 const ADMIN_ROOT = '/admin';
+
+// Admin has no language versions: drop a /ru, /en or /uk prefix and keep the rest of the address.
+const LocalizedAdminRedirect = () => {
+  const { pathname, search, hash } = useLocation();
+  return <Navigate to={pathname.replace(/^\/(ru|en|uk)(?=\/admin)/, '') + search + hash} replace />;
+};
 const ADMIN_LOGIN = `${ADMIN_ROOT}/login`;
 
 // Subtle loading fallback — no jarring spinner
@@ -278,6 +284,10 @@ const App = () => {
                             </ProtectedRoute>
                           }
                         />
+                        {['/ru', '/en', '/uk'].flatMap((lp) => [
+                          <Route key={`${lp}-admin`} path={`${lp}${ADMIN_ROOT}`} element={<LocalizedAdminRedirect />} />,
+                          <Route key={`${lp}-admin-sub`} path={`${lp}${ADMIN_ROOT}/*`} element={<LocalizedAdminRedirect />} />,
+                        ])}
                         <Route path="*" element={<NotFound />} />
                       </Routes>
                     );
