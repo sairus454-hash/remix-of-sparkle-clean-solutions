@@ -47,6 +47,8 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
         setUser(currentSession?.user ?? null);
 
         if (currentSession?.user) {
+          // Hold protected pages until the admin check finishes, so a fresh sign-in is not sent to the homepage.
+          if (event === 'SIGNED_IN') setIsLoading(true);
           // Use setTimeout to avoid potential deadlock with Supabase
           setTimeout(async () => {
             const adminStatus = await checkAdminRole(currentSession.user.id);
