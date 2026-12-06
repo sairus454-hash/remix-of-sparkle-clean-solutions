@@ -238,7 +238,7 @@ const CityPage = () => {
       items: [
         { id: 'stroller', name: t.prices.items.stroller, price: servicePrice('stroller'), image: img('calc-stroller.jpg') },
         { id: 'carseat', name: t.prices.items.carseat, price: servicePrice('carseat'), image: img('calc-carseat.jpg') },
-        { id: 'drying', name: t.prices.items.drying, price: 0, image: img('calc-drying.jpg'), promoBadge: t.promotions.dryingFreeSpring },
+        { id: 'drying', name: t.prices.items.drying, price: 60, image: img('calc-drying.jpg') },
         { id: 'impregnation', name: t.prices.items.impregnation, price: 80, image: img('calc-impregnation.jpg') },
       ],
     },

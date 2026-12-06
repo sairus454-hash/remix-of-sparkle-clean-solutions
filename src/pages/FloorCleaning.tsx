@@ -447,10 +447,10 @@ const FloorCleaning = () => {
                   {language === 'en' && 'Upholstery cleaning — sofas and armchairs'}
                 </h2>
                 <p className="text-foreground/80 leading-relaxed text-sm md:text-base">
-                  {language === 'pl' && 'Pranie sof, narożników, foteli i materacy metodą ekstrakcyjną. Bezpieczne dla tkanin naturalnych, mikrofibry i alcantary. Usuwamy ślady potu, tłuszczu, sierści zwierząt i zapachy z głębi pianki. Suszenie tapicerki w prezencie. Sprawdź dedykowaną stronę „Химчистка мебели" po pełen cennik.'}
-                  {language === 'ru' && 'Химчистка диванов, угловых моделей, кресел и матрасов экстракторным методом. Безопасно для натуральных тканей, микрофибры и алькантары. Убираем следы пота, жир, шерсть животных и запахи из глубины поролона. Сушка обивки в подарок. Полный прайс — на странице «Химчистка мебели».'}
-                  {language === 'uk' && 'Хімчистка диванів, кутових моделей, крісел та матраців екстракторним методом. Безпечно для натуральних тканин, мікрофібри та алькантари. Прибираємо сліди поту, жир, шерсть тварин і запахи з глибини поролону. Сушіння оббивки в подарунок. Повний прайс — на сторінці «Хімчистка меблів».'}
-                  {language === 'en' && 'Extraction cleaning of sofas, corner units, armchairs and mattresses. Safe for natural fabrics, microfibre and alcantara. We remove sweat marks, grease, pet hair and deep-set odors from the foam. Upholstery drying included. See the dedicated upholstery page for the full price list.'}
+                  {language === 'pl' && 'Pranie sof, narożników, foteli i materacy metodą ekstrakcyjną. Bezpieczne dla tkanin naturalnych, mikrofibry i alcantary. Usuwamy ślady potu, tłuszczu, sierści zwierząt i zapachy z głębi pianki. Suszenie tapicerki — 60 zł. Sprawdź dedykowaną stronę „Химчистка мебели" po pełen cennik.'}
+                  {language === 'ru' && 'Химчистка диванов, угловых моделей, кресел и матрасов экстракторным методом. Безопасно для натуральных тканей, микрофибры и алькантары. Убираем следы пота, жир, шерсть животных и запахи из глубины поролона. Сушка обивки — 60 zł. Полный прайс — на странице «Химчистка мебели».'}
+                  {language === 'uk' && 'Хімчистка диванів, кутових моделей, крісел та матраців екстракторним методом. Безпечно для натуральних тканин, мікрофібри та алькантари. Прибираємо сліди поту, жир, шерсть тварин і запахи з глибини поролону. Сушіння оббивки — 60 zł. Повний прайс — на сторінці «Хімчистка меблів».'}
+                  {language === 'en' && 'Extraction cleaning of sofas, corner units, armchairs and mattresses. Safe for natural fabrics, microfibre and alcantara. We remove sweat marks, grease, pet hair and deep-set odors from the foam. Upholstery drying — 60 zł. See the dedicated upholstery page for the full price list.'}
                 </p>
               </article>
 

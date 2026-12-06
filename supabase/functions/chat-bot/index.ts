@@ -112,7 +112,7 @@ const PRICE_LIST = {
 ✨ ДОПОЛНИТЕЛЬНО:
 • Детская коляска — 100 PLN
 • Автокресло (детское) — 80 PLN
-• Сушка мебели — 🌿 БЕСПЛАТНО
+• Сушка мебели — 60 PLN
 • Импрегнация (защита на 1 год) — 80 PLN
 • Чистка плитки — 20 PLN/м²
 • Импрегнация ковра — 5 PLN/м²
@@ -240,7 +240,6 @@ const PRICE_LIST = {
 • 🛋 НОВАЯ АКЦИЯ: Заказ ХИМЧИСТКИ МЕБЕЛИ через формуляр → −10% на химчистку мебели/матрасов/кожи (действует во всех городах, применяется автоматически в калькуляторе и форме заказа; НЕ суммируется с другими акциями)
 • 👥 Приведи соседа — оба получаете −20% на весь заказ
 • 🏘 Соседская акция — заказ вместе с соседом по одному адресу → −15%
-• 🌿 Сушение мебели и матрасов — БЕСПЛАТНО
 
 ⚠️ Скидки 10%/15% за «4+ категории» БОЛЬШЕ НЕ ДЕЙСТВУЮТ — не упоминай их.
 Если клиент интересуется только химчисткой мебели — напомни про новую акцию −10% при заказе через форму.`,
@@ -350,7 +349,7 @@ Deep cleaning:
 ✨ ADDITIONAL:
 • Baby stroller — 100 PLN
 • Child car seat — 80 PLN
-• Furniture drying — 60 PLN (🌿 FREE until end of spring!)
+• Furniture drying — 60 PLN
 • Impregnation (1 year protection) — 80 PLN
 • Tile cleaning — 20 PLN/m²
 • Carpet impregnation — 5 PLN/m²
@@ -479,7 +478,6 @@ Formula (if item not in table, except car cleaning): FULL_price (no promo) × 1.
 • 🛋 NEW PROMO: FURNITURE CLEANING order via form → −10% off furniture/mattress/leather cleaning (active in all cities, applied automatically in the calculator & order form; does NOT stack with other promos)
 • 👥 Bring a neighbor — both get −20% off the whole order
 • 🏘 Neighbor promo — joint order with a neighbor at the same address → −15%
-• 🌿 Furniture & mattress drying — FREE
 
 ⚠️ The old 10%/15% "4+ categories" discounts are NO LONGER ACTIVE — do not mention them.
 If a customer asks only about furniture cleaning — remind them about the new −10% promo for orders placed via the form.`,
@@ -591,7 +589,7 @@ Sprzątanie generalne:
 ✨ DODATKOWO:
 • Wózek dziecięcy — 100 PLN
 • Fotelik samochodowy (dziecięcy) — 80 PLN
-• Suszenie mebli — 🌿 GRATIS
+• Suszenie mebli — 60 PLN
 • Impregnacja (ochrona na 1 rok) — 80 PLN
 • Czyszczenie płytek — 20 PLN/m²
 • Impregnacja dywanu — 5 PLN/m²
@@ -720,7 +718,6 @@ Formuła (jeśli pozycji nie ma w tabeli, oprócz auta): PEŁNA_cena (bez promoc
 • 🛋 NOWA PROMOCJA: Zamówienie PRANIA MEBLI przez formularz → −10% na pranie mebli/materacy/skóry (działa we wszystkich miastach, naliczane automatycznie w kalkulatorze i formularzu; NIE łączy się z innymi promocjami)
 • 👥 Przyprowadź sąsiada — oboje dostajecie −20% na całe zamówienie
 • 🏘 Promocja sąsiedzka — wspólne zamówienie z sąsiadem pod tym samym adresem → −15%
-• 🌿 Suszenie mebli i materacy — GRATIS
 
 ⚠️ Stare rabaty 10%/15% za "4+ kategorie" JUŻ NIE OBOWIĄZUJĄ — nie wspominaj o nich.
 Jeśli klient pyta tylko o pranie mebli — przypomnij o nowej promocji −10% przy zamówieniu przez formularz.`,
@@ -830,7 +827,7 @@ Jeśli klient pyta tylko o pranie mebli — przypomnij o nowej promocji −10% p
 ✨ ДОДАТКОВО:
 • Дитячий візок — 100 PLN
 • Автокрісло (дитяче) — 80 PLN
-• Сушіння меблів — 🌿 БЕЗКОШТОВНО
+• Сушіння меблів — 60 PLN
 • Імпрегнація (захист на 1 рік) — 80 PLN
 • Чистка плитки — 20 PLN/м²
 • Імпрегнація килима — 5 PLN/м²
@@ -959,7 +956,6 @@ Jeśli klient pyta tylko o pranie mebli — przypomnij o nowej promocji −10% p
 • 🛋 НОВА АКЦІЯ: Замовлення ХІМЧИСТКИ МЕБЛІВ через формуляр → −10% на хімчистку меблів/матраців/шкіри (діє в усіх містах, нараховується автоматично в калькуляторі та формі; НЕ сумується з іншими акціями)
 • 👥 Приведи сусіда — обоє отримуєте −20% на все замовлення
 • 🏘 Сусідська акція — спільне замовлення з сусідом за однією адресою → −15%
-• 🌿 Сушіння меблів та матраців — БЕЗКОШТОВНО
 
 ⚠️ Старі знижки 10%/15% за «4+ категорії» БІЛЬШЕ НЕ ДІЮТЬ — не згадуй про них.
 Якщо клієнт цікавиться лише хімчисткою меблів — нагадай про нову акцію −10% при замовленні через форму.`
@@ -1168,7 +1164,7 @@ ${SERVICE_PAGES_RU}
 
 ВАЖНО:
 — ВСЕГДА называй точные цены
-— Также упоминай: «Приведи соседа — оба −20%», «Соседская акция (один адрес) — −15%», «Сушение мебели/матрасов БЕСПЛАТНО»
+— Также упоминай: «Приведи соседа — оба −20%», «Соседская акция (один адрес) — −15%»; сушка мебели/матрасов стоит 60 PLN (больше НЕ бесплатно)
 — Старые скидки 10%/15% за «4+ категории» больше не действуют — НЕ упоминай их
 — При расчёте стоимости применяй только скидку 10% к мебели/матрасам/коже через форму, без суммирования скидок.
 
@@ -1334,7 +1330,7 @@ Ozonation is a process of treating spaces or objects with ozone, which effective
 
 IMPORTANT:
 — ALWAYS give exact prices
-— Also mention: "Bring a neighbor — both get −20%", "Neighbor promo (same address) — −15%", "Furniture/mattress drying FREE until end of spring"
+— Also mention: "Bring a neighbor — both get −20%", "Neighbor promo (same address) — −15%"; furniture/mattress drying costs 60 PLN (NOT free anymore)
 — Old 10%/15% "4+ categories" discounts are no longer active — DO NOT mention them
 — Only apply the 10% furniture/mattress/leather form discount when calculating totals; do not stack discounts.
 — ALWAYS mention minimum order: 160 PLN (Wrocław), 220 PLN (other cities); for carpet washing with pickup — 100 PLN
@@ -1472,7 +1468,7 @@ Ozonowanie to proces obróbki pomieszczeń lub przedmiotów ozonem, który skute
 
 WAŻNE:
 — ZAWSZE podawaj dokładne ceny
-— Wspominaj też: "Przyprowadź sąsiada — oboje −20%", "Promocja sąsiedzka (ten sam adres) — −15%", "Suszenie mebli/materacy GRATIS"
+— Wspominaj też: "Przyprowadź sąsiada — oboje −20%", "Promocja sąsiedzka (ten sam adres) — −15%"; suszenie mebli/materacy kosztuje 60 PLN (już NIE gratis)
 — Stare rabaty 10%/15% za "4+ kategorie" już NIE obowiązują — NIE wspominaj o nich
 — Przy obliczaniu ceny stosuj tylko rabat 10% na meble/materace/skórę przez formularz; nie łącz rabatów.
 

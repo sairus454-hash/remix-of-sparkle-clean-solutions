@@ -188,7 +188,7 @@ const PriceCalculatorContent = React.forwardRef<HTMLDivElement, PriceCalculatorC
         { id: 'carpetPickup', name: t.prices.items.carpetPickup, price: 30, unit: 'm²' },
         { id: 'stroller', name: t.prices.items.stroller, price: servicePrice('stroller') },
         { id: 'carseat', name: t.prices.items.carseat, price: servicePrice('carseat') },
-        { id: 'drying', name: t.prices.items.drying, price: 0 },
+        { id: 'drying', name: t.prices.items.drying, price: 60 },
         { id: 'impregnation', name: t.prices.items.impregnation, price: 80 },
         { id: 'carpetImpregnation', name: t.prices.items.carpetImpregnation, price: 5, unit: 'm²' },
         { id: 'carpetCoveringImpregnation', name: t.prices.items.carpetCoveringImpregnation, price: 3, unit: 'm²' },
