@@ -39,3 +39,4 @@
 - [x] Rewrite "Pranie kanap" ad for "pranie kanap wrocław" (pinned keyword headline, new descriptions, /pranie-kanap/wroclaw path) and strengthen /pranie-kanap SEO: keyword title/H1, hero order/call buttons, Wrocław service-area section, Offer JSON-LD; crawler snapshots and seo-prerender deployed. Visitors see page changes after publication.
 - [x] New Google Search campaign "Pranie wykładzin" (wall-to-wall carpet only, 50 zł/day, /floor-cleaning) created and enabled with call button.
 - [x] Paused "pranie wykladzin" in "Pranie tapicerki" after the wykładziny campaign launched (keyword moved, user 2026-12-03).
+- [ ] Fabric furniture and mattress cleaning −15% in Wrocław/Smolec only (leather and other cities unchanged): prices, pages, chat-bot, Google Ads updated; Google page copies being refreshed.
