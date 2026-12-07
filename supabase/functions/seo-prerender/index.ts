@@ -632,7 +632,7 @@ staticPages['/floor-cleaning'] = {
 };
 staticPages['/pranie-kanap'] = {
   title: 'Pranie kanap Wrocław z dojazdem – cennik | MasterClean',
-  description: 'Pranie kanap Wrocław u Ciebie w domu: kanapy, narożniki, sofy i fotele. Pranie ekstrakcyjne Santoemma, plamy i zapachy. Kanapa 190 zł, rabat −10% online.',
+  description: 'Pranie kanap Wrocław u Ciebie w domu: kanapy, narożniki, sofy i fotele. Pranie ekstrakcyjne Santoemma, plamy i zapachy. Kanapa 160 zł, rabat −10% online.',
   keywords: 'pranie kanap wrocław, pranie kanapy wrocław, pranie narożnika, pranie sofy, pranie foteli',
   image: `${SITE_URL}/og-services.jpg`,
 };
@@ -1051,13 +1051,13 @@ ${path === '/auto' ? renderAutoBody(htmlLang as Lang, escapeHtml) : localCityBod
   <section>
     <h2>Cennik</h2>
     <ul>
-      <li>Pranie kanapy 2-osobowej — od 130 PLN</li>
-      <li>Pranie kanapy 3-osobowej — od 150 PLN</li>
-      <li>Pranie narożnika — od 180 PLN</li>
-      <li>Pranie materaca jednoosobowego — od 115 PLN</li>
-      <li>Pranie materaca dwuosobowego — od 175 PLN</li>
-      <li>Pranie fotela — od 65 PLN</li>
-      <li>Pranie krzesła — od 25 PLN</li>
+      <li>Pranie kanapy 2-osobowej — 160 PLN</li>
+      <li>Pranie kanapy 3-osobowej — 185 PLN</li>
+      <li>Pranie narożnika — 240 PLN</li>
+      <li>Pranie materaca jednoosobowego — 130 PLN</li>
+      <li>Pranie materaca dwuosobowego — 195 PLN</li>
+      <li>Pranie fotela — 70 PLN</li>
+      <li>Pranie krzesła — 25 PLN</li>
       <li>Czyszczenie dywanu u klienta — 15 PLN/m²</li>
       <li>Pranie dywanów z odbiorem i dostawą — 30 PLN/m² (minimalne zamówienie 100 PLN)</li>
       <li>Czyszczenie wykładziny dywanowej (20–50 m²) — 10 PLN/m²</li>

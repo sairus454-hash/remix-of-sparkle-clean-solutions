@@ -165,8 +165,8 @@ const Services = () => {
             ],
             offers: [
               { '@type': 'Offer', name: 'Pranie kanapy 2-osobowej', price: '160', priceCurrency: 'PLN' },
-              { '@type': 'Offer', name: 'Pranie kanapy 3-osobowej', price: '180', priceCurrency: 'PLN' },
-              { '@type': 'Offer', name: 'Pranie narożnika', price: '230', priceCurrency: 'PLN' },
+              { '@type': 'Offer', name: 'Pranie kanapy 3-osobowej', price: '185', priceCurrency: 'PLN' },
+              { '@type': 'Offer', name: 'Pranie narożnika', price: '240', priceCurrency: 'PLN' },
               { '@type': 'Offer', name: 'Pranie materaca', price: '130', priceCurrency: 'PLN' },
             ],
           },

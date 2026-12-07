@@ -10,35 +10,34 @@ import { useEffect, useState } from 'react';
 import { supabase } from '@/integrations/supabase/client';
 
 export const BASE_SERVICE_PRICES: Record<string, number> = {
-  // Мебель (Вроцлав: снижено на 10%, округлено до 5)
-  pouf: 45,
-  chair: 30,
-  chairSeat: 25,
-  chairWithBack: 30,
-  chairConference: 45,
-  chairSwivel: 55,
-  armchair: 85,
+  // Мебель (Вроцлав/Смолец: −15% с 07.12.2026, округлено до 5)
+  pouf: 40,
+  chair: 25,
+  chairSeat: 20,
+  chairWithBack: 25,
+  chairConference: 40,
+  chairSwivel: 45,
+  armchair: 70,
   pillow: 15,
-  // Диваны (Вроцлав/Смолец: +15% с 23.11.2026, округлено вверх до 5)
-  sofa2: 190,
-  sofa3: 220,
-  sofaCorner: 280,
-  sofaCornerLarge: 340,
-  kitchenCorner: 190,
-  carseat: 70,
-  stroller: 90,
-  // Матрасы и кровати
-  mattressSingle: 150,
-  mattressDouble: 230,
-  mattressSingleDry: 150,
-  mattressDoubleDry: 230,
-  mattressSingleDry2: 230,
-  mattressDoubleDry2: 345,
-  bedHeadboard: 115,
-  bedFrame: 115,
-  bedHeadboardM: 115,
-  bedFrameM: 115,
-  // Кожаная мебель
+  sofa2: 160,
+  sofa3: 185,
+  sofaCorner: 240,
+  sofaCornerLarge: 290,
+  kitchenCorner: 160,
+  carseat: 60,
+  stroller: 75,
+  // Матрасы и кровати (Вроцлав/Смолец: −15% с 07.12.2026)
+  mattressSingle: 130,
+  mattressDouble: 195,
+  mattressSingleDry: 130,
+  mattressDoubleDry: 195,
+  mattressSingleDry2: 195,
+  mattressDoubleDry2: 295,
+  bedHeadboard: 95,
+  bedFrame: 95,
+  bedHeadboardM: 95,
+  bedFrameM: 95,
+  // Кожаная мебель (без изменений)
   leatherPouf: 60,
   leatherChair: 60,
   leatherChairSwivel: 85,
@@ -50,20 +49,42 @@ export const BASE_SERVICE_PRICES: Record<string, number> = {
 };
 
 /**
- * Базовые цены тканевых диванов для городов вне группы Вроцлава (до городской
- * наценки). Повышение 2026-11-23 действует только во Вроцлаве и Смольце —
- * в остальных городах диваны считаются от прежней базы.
+ * Базовые цены тканевой мебели и матрасов для городов вне группы Вроцлава
+ * (до городской наценки). Снижение 2026-12-07 (−15%) и повышение диванов
+ * 2026-11-23 действуют только во Вроцлаве/Смольце — остальные города
+ * считаются от прежней базы.
  */
-export const REGIONAL_SOFA_BASE_PRICES: Record<string, number> = {
+export const REGIONAL_BASE_PRICES: Record<string, number> = {
+  pouf: 45,
+  chair: 30,
+  chairSeat: 25,
+  chairWithBack: 30,
+  chairConference: 45,
+  chairSwivel: 55,
+  armchair: 85,
+  pillow: 15,
   sofa2: 165,
   sofa3: 190,
   sofaCorner: 240,
   sofaCornerLarge: 295,
+  kitchenCorner: 190,
+  carseat: 70,
+  stroller: 90,
+  mattressSingle: 150,
+  mattressDouble: 230,
+  mattressSingleDry: 150,
+  mattressDoubleDry: 230,
+  mattressSingleDry2: 230,
+  mattressDoubleDry2: 345,
+  bedHeadboard: 110,
+  bedFrame: 110,
+  bedHeadboardM: 110,
+  bedFrameM: 110,
 };
 
-/** База позиции для города: вне группы Вроцлава диваны берут прежнюю базу. */
+/** База позиции для города: вне группы Вроцлава мебель и матрасы берут прежнюю базу. */
 export const cityBasePrice = (id: string, price: number, isWroclawGroup: boolean): number =>
-  isWroclawGroup ? price : REGIONAL_SOFA_BASE_PRICES[id] ?? price;
+  isWroclawGroup ? price : REGIONAL_BASE_PRICES[id] ?? price;
 
 export type ServicePriceKey = keyof typeof BASE_SERVICE_PRICES;
 

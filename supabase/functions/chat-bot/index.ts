@@ -46,18 +46,18 @@ const PRICE_LIST = {
 • Убрать лоток для животных — ${CXP.petLitter.general} PLN
 
 🛋 МЕБЕЛЬ:
-• Пуф — 45 PLN
-• Стул (сиденье) — 25 PLN
-• Стул с спинкой — 30 PLN
-• Стул конференционный — 45 PLN
-• Стул вращающийся — 55 PLN
-• Стул — 30 PLN
-• Кресло — 85 PLN
+• Пуф — 40 PLN
+• Стул (сиденье) — 20 PLN
+• Стул с спинкой — 25 PLN
+• Стул конференционный — 40 PLN
+• Стул вращающийся — 45 PLN
+• Стул — 25 PLN
+• Кресло — 70 PLN
 • Подушка — 15 PLN
-• Диван двухместный — 190 PLN
-• Диван трёхместный — 220 PLN
-• Диван угловой — 280 PLN
-• Большой угловой диван — 340 PLN
+• Диван двухместный — 160 PLN
+• Диван трёхместный — 185 PLN
+• Диван угловой — 240 PLN
+• Большой угловой диван — 290 PLN
 • Ковровое покрытие — 20 PLN/м²
 • Мебель из флока — +50% к обычной цене
 
@@ -84,12 +84,12 @@ const PRICE_LIST = {
 • Химчистка кабины буса — от 400 PLN
 
 🛏 МАТРАСЫ:
-• Матрас двухспальный — 230 PLN
-• Матрас односпальный — 150 PLN
-• Чистка изголовья кровати — 115 PLN
-• Чистка каркаса кровати — 115 PLN
-• Матрас односпальный (2 стороны) — 230 PLN
-• Матрас двухспальный (2 стороны) — 345 PLN
+• Матрас двухспальный — 195 PLN
+• Матрас односпальный — 130 PLN
+• Чистка изголовья кровати — 95 PLN
+• Чистка каркаса кровати — 95 PLN
+• Матрас односпальный (2 стороны) — 195 PLN
+• Матрас двухспальный (2 стороны) — 295 PLN
 
 
 💨 ОЗОНИРОВАНИЕ:
@@ -110,8 +110,8 @@ const PRICE_LIST = {
 • Балюстрада — 40 PLN
 
 ✨ ДОПОЛНИТЕЛЬНО:
-• Детская коляска — 100 PLN
-• Автокресло (детское) — 80 PLN
+• Детская коляска — 75 PLN
+• Автокресло (детское) — 60 PLN
 • Сушка мебели — 60 PLN
 • Импрегнация (защита на 1 год) — 80 PLN
 • Чистка плитки — 20 PLN/м²
@@ -234,7 +234,7 @@ const PRICE_LIST = {
 • «Уборка помещений» и «Мастер на час» доступны ТОЛЬКО во Вроцлаве!
 • В остальных городах: химчистка мебели, матрасов, ковров, авто, озонирование, мойка окон, импрегнация
 
-🏙 ИСКЛЮЧЕНИЕ ПО ГОРОДАМ (важно!): В городах Świdnica, Legnica, Sobótka, Lubin, Oleśnica, Oława, Środa Śląska, Tyniec Mały — цены на ХИМЧИСТКУ МЕБЕЛИ, МАТРАСОВ и КОЖАНОЙ МЕБЕЛИ такие же, как во Вроцлаве (БЕЗ наценки 10%). Для остальных категорий (окна, озон и т.д.) наценка 10% сохраняется. ⚠️ Кроме ТКАНЕВЫХ ДИВАНОВ: в этих городах они стоят по прежним ценам — двухместный 165, трёхместный 190, угловой 240, большой угловой 295 PLN (повышение цен диванов действует только во Вроцлаве и Смольце).
+🏙 ИСКЛЮЧЕНИЕ ПО ГОРОДАМ (важно!): В городах Świdnica, Legnica, Sobótka, Lubin, Oleśnica, Oława, Środa Śląska, Tyniec Mały — цены на ХИМЧИСТКУ МЕБЕЛИ, МАТРАСОВ и КОЖАНОЙ МЕБЕЛИ такие же, как во Вроцлаве (БЕЗ наценки 10%). Для остальных категорий (окна, озон и т.д.) наценка 10% сохраняется. ⚠️ Кроме ТКАНЕВОЙ МЕБЕЛИ и МАТРАСОВ: снижение цен на 15% (декабрь 2026) действует ТОЛЬКО во Вроцлаве и Смольце, в этих городах — прежние цены: пуф 45, стул 30, кресло 85, диван двухместный 165, трёхместный 190, угловой 240, большой угловой 295, матрас односпальный 150, двухспальный 230, матрас 2 стороны 230/345, изголовье/каркас 110 PLN. Кожаная мебель — как во Вроцлаве.
 
 🎁 АКЦИИ И СКИДКИ:
 • 🛋 НОВАЯ АКЦИЯ: Заказ ХИМЧИСТКИ МЕБЕЛИ через формуляр → −10% на химчистку мебели/матрасов/кожи (действует во всех городах, применяется автоматически в калькуляторе и форме заказа; НЕ суммируется с другими акциями)
@@ -283,18 +283,18 @@ Deep cleaning:
 • Pet litter box cleaning — ${CXP.petLitter.general} PLN
 
 🛋 FURNITURE:
-• Ottoman — 45 PLN
-• Chair (seat only) — 25 PLN
-• Chair with backrest — 30 PLN
-• Conference chair — 45 PLN
-• Swivel chair — 55 PLN
-• Chair — 30 PLN
-• Armchair — 85 PLN
+• Ottoman — 40 PLN
+• Chair (seat only) — 20 PLN
+• Chair with backrest — 25 PLN
+• Conference chair — 40 PLN
+• Swivel chair — 45 PLN
+• Chair — 25 PLN
+• Armchair — 70 PLN
 • Pillow — 15 PLN
-• 2-seater sofa — 190 PLN
-• 3-seater sofa — 220 PLN
-• Corner sofa — 280 PLN
-• Large corner sofa — 340 PLN
+• 2-seater sofa — 160 PLN
+• 3-seater sofa — 185 PLN
+• Corner sofa — 240 PLN
+• Large corner sofa — 290 PLN
 • Carpet — 20 PLN/m²
 • Flock furniture — +50% to regular price
 
@@ -322,12 +322,12 @@ Deep cleaning:
 • Van cabin cleaning — from 400 PLN
 
 🛏 MATTRESSES:
-• Double mattress — 230 PLN
-• Single mattress — 150 PLN
-• Bed headboard cleaning — 115 PLN
-• Bed frame cleaning — 115 PLN
-• Single mattress (2 sides) — 230 PLN
-• Double mattress (2 sides) — 345 PLN
+• Double mattress — 195 PLN
+• Single mattress — 130 PLN
+• Bed headboard cleaning — 95 PLN
+• Bed frame cleaning — 95 PLN
+• Single mattress (2 sides) — 195 PLN
+• Double mattress (2 sides) — 295 PLN
 
 💨 OZONATION:
 • 1-room apartment (20-40 m²) — 144 PLN
@@ -347,8 +347,8 @@ Deep cleaning:
 • Balustrade — 40 PLN
 
 ✨ ADDITIONAL:
-• Baby stroller — 100 PLN
-• Child car seat — 80 PLN
+• Baby stroller — 75 PLN
+• Child car seat — 60 PLN
 • Furniture drying — 60 PLN
 • Impregnation (1 year protection) — 80 PLN
 • Tile cleaning — 20 PLN/m²
@@ -472,7 +472,7 @@ Formula (if item not in table, except car cleaning): FULL_price (no promo) × 1.
 • "Premises cleaning" and "Handyman" available ONLY in Wrocław!
 • Other cities: upholstery, mattress, carpet, car cleaning, ozonation, window cleaning, impregnation
 
-🏙 CITY EXCEPTION (important!): In Świdnica, Legnica, Sobótka, Lubin, Oleśnica, Oława, Środa Śląska, Tyniec Mały — FURNITURE, MATTRESS and LEATHER FURNITURE cleaning prices are the SAME as in Wrocław (NO +10% surcharge). Other categories (windows, ozone, etc.) keep the +10% surcharge. ⚠️ Except FABRIC SOFAS: in these cities they keep the previous prices — 2-seater 165, 3-seater 190, corner 240, large corner 295 PLN (the sofa price increase applies only in Wrocław and Smolec).
+🏙 CITY EXCEPTION (important!): In Świdnica, Legnica, Sobótka, Lubin, Oleśnica, Oława, Środa Śląska, Tyniec Mały — FURNITURE, MATTRESS and LEATHER FURNITURE cleaning prices are the SAME as in Wrocław (NO +10% surcharge). Other categories (windows, ozone, etc.) keep the +10% surcharge. ⚠️ Except FABRIC FURNITURE and MATTRESSES: the 15% price cut (December 2026) applies ONLY in Wrocław and Smolec; these cities keep the previous prices — ottoman 45, chair 30, armchair 85, 2-seater sofa 165, 3-seater 190, corner 240, large corner 295, single mattress 150, double 230, mattress 2 sides 230/345, headboard/bed frame 110 PLN. Leather furniture — same as Wrocław.
 
 🎁 PROMOTIONS & DISCOUNTS:
 • 🛋 NEW PROMO: FURNITURE CLEANING order via form → −10% off furniture/mattress/leather cleaning (active in all cities, applied automatically in the calculator & order form; does NOT stack with other promos)
@@ -521,19 +521,19 @@ Sprzątanie generalne:
 • Sprzątanie kuwety — ${CXP.petLitter.general} PLN
 
 🛋 MEBLE:
-• Pufa — 45 PLN
-• Krzesło (siedzenie) — 25 PLN
-• Krzesło z oparciem — 30 PLN
-• Krzesło konferencyjne — 45 PLN
-• Krzesło obrotowe — 55 PLN
-• Krzesło — 30 PLN
-• Fotel — 85 PLN
+• Pufa — 40 PLN
+• Krzesło (siedzenie) — 20 PLN
+• Krzesło z oparciem — 25 PLN
+• Krzesło konferencyjne — 40 PLN
+• Krzesło obrotowe — 45 PLN
+• Krzesło — 25 PLN
+• Fotel — 70 PLN
 • Poduszka — 15 PLN
-• Sofa 2-osobowa — 190 PLN
-• Sofa 3-osobowa — 220 PLN
-• Sofa narożna — 280 PLN
-• Duża sofa narożna — 340 PLN
-• Narożnik kuchenny — 190 PLN
+• Sofa 2-osobowa — 160 PLN
+• Sofa 3-osobowa — 185 PLN
+• Sofa narożna — 240 PLN
+• Duża sofa narożna — 290 PLN
+• Narożnik kuchenny — 160 PLN
 • Dywan — 20 PLN/m²
 • Meble z floku — +50% do ceny zwykłej
 
@@ -561,12 +561,12 @@ Sprzątanie generalne:
 • Czyszczenie kabiny busa — od 400 PLN
 
 🛏 MATERACE:
-• Materac dwuosobowy — 230 PLN
-• Materac jednoosobowy — 150 PLN
-• Czyszczenie zagłówka łóżka — 115 PLN
-• Czyszczenie ramy łóżka — 115 PLN
-• Materac jednoosobowy (2 strony) — 230 PLN
-• Materac dwuosobowy (2 strony) — 345 PLN
+• Materac dwuosobowy — 195 PLN
+• Materac jednoosobowy — 130 PLN
+• Czyszczenie zagłówka łóżka — 95 PLN
+• Czyszczenie ramy łóżka — 95 PLN
+• Materac jednoosobowy (2 strony) — 195 PLN
+• Materac dwuosobowy (2 strony) — 295 PLN
 
 
 💨 OZONOWANIE:
@@ -587,8 +587,8 @@ Sprzątanie generalne:
 • Balustrada — 40 PLN
 
 ✨ DODATKOWO:
-• Wózek dziecięcy — 100 PLN
-• Fotelik samochodowy (dziecięcy) — 80 PLN
+• Wózek dziecięcy — 75 PLN
+• Fotelik samochodowy (dziecięcy) — 60 PLN
 • Suszenie mebli — 60 PLN
 • Impregnacja (ochrona na 1 rok) — 80 PLN
 • Czyszczenie płytek — 20 PLN/m²
@@ -712,7 +712,7 @@ Formuła (jeśli pozycji nie ma w tabeli, oprócz auta): PEŁNA_cena (bez promoc
 • „Sprzątanie pomieszczeń" i „Złota rączka" dostępne TYLKO we Wrocławiu!
 • Inne miasta: meble, materace, dywany, auto, ozonowanie, mycie okien, impregnacja
 
-🏙 WYJĄTEK MIASTOWY (ważne!): W miastach Świdnica, Legnica, Sobótka, Lubin, Oleśnica, Oława, Środa Śląska, Tyniec Mały — ceny PRANIA MEBLI, MATERACY i MEBLI SKÓRZANYCH są TAKIE SAME jak we Wrocławiu (BEZ dopłaty 10%). Inne kategorie (okna, ozon itd.) zachowują dopłatę +10%. ⚠️ Poza SOFAMI TAPICEROWANYMI: w tych miastach obowiązują dotychczasowe ceny — sofa 2-osobowa 165, 3-osobowa 190, narożna 240, duża narożna 295 PLN (podwyżka cen sof dotyczy tylko Wrocławia i Smolca).
+🏙 WYJĄTEK MIASTOWY (ważne!): W miastach Świdnica, Legnica, Sobótka, Lubin, Oleśnica, Oława, Środa Śląska, Tyniec Mały — ceny PRANIA MEBLI, MATERACY i MEBLI SKÓRZANYCH są TAKIE SAME jak we Wrocławiu (BEZ dopłaty 10%). Inne kategorie (okna, ozon itd.) zachowują dopłatę +10%. ⚠️ Poza MEBLAMI TAPICEROWANYMI i MATERACAMI: obniżka cen o 15% (grudzień 2026) dotyczy TYLKO Wrocławia i Smolca; w tych miastach obowiązują dotychczasowe ceny — pufa 45, krzesło 30, fotel 85, sofa 2-osobowa 165, 3-osobowa 190, narożna 240, duża narożna 295, materac jednoosobowy 150, dwuosobowy 230, materac 2 strony 230/345, zagłówek/rama łóżka 110 PLN. Meble skórzane — jak we Wrocławiu.
 
 🎁 PROMOCJE I RABATY:
 • 🛋 NOWA PROMOCJA: Zamówienie PRANIA MEBLI przez formularz → −10% na pranie mebli/materacy/skóry (działa we wszystkich miastach, naliczane automatycznie w kalkulatorze i formularzu; NIE łączy się z innymi promocjami)
@@ -761,18 +761,18 @@ Jeśli klient pyta tylko o pranie mebli — przypomnij o nowej promocji −10% p
 • Прибирання лотка для тварин — ${CXP.petLitter.general} PLN
 
 🛋 МЕБЛІ:
-• Пуф — 45 PLN
-• Стілець (сидіння) — 25 PLN
-• Стілець зі спинкою — 30 PLN
-• Конференц-стілець — 45 PLN
-• Обертовий стілець — 55 PLN
-• Стілець — 30 PLN
-• Крісло — 85 PLN
+• Пуф — 40 PLN
+• Стілець (сидіння) — 20 PLN
+• Стілець зі спинкою — 25 PLN
+• Конференц-стілець — 40 PLN
+• Обертовий стілець — 45 PLN
+• Стілець — 25 PLN
+• Крісло — 70 PLN
 • Подушка — 15 PLN
-• Диван двомісний — 190 PLN
-• Диван тримісний — 220 PLN
-• Диван кутовий — 280 PLN
-• Великий кутовий диван — 340 PLN
+• Диван двомісний — 160 PLN
+• Диван тримісний — 185 PLN
+• Диван кутовий — 240 PLN
+• Великий кутовий диван — 290 PLN
 • Килимове покриття — 20 PLN/м²
 • Меблі з флоку — +50% до звичайної ціни
 
@@ -800,12 +800,12 @@ Jeśli klient pyta tylko o pranie mebli — przypomnij o nowej promocji −10% p
 • Хімчистка кабіни буса — від 400 PLN
 
 🛏 МАТРАЦИ:
-• Матрац двоспальній — 230 PLN
-• Матрац односпальний — 150 PLN
-• Чистка узголів'я ліжка — 80 PLN
-• Чистка каркаса ліжка — 115 PLN
-• Матрац односпальний (2 сторони) — 230 PLN
-• Матрац двоспальній (2 сторони) — 345 PLN
+• Матрац двоспальній — 195 PLN
+• Матрац односпальний — 130 PLN
+• Чистка узголів'я ліжка — 95 PLN
+• Чистка каркаса ліжка — 95 PLN
+• Матрац односпальний (2 сторони) — 195 PLN
+• Матрац двоспальній (2 сторони) — 295 PLN
 
 💨 ОЗОНУВАННЯ:
 • 1-кімнатна квартира (20-40 м²) — 144 PLN
@@ -825,8 +825,8 @@ Jeśli klient pyta tylko o pranie mebli — przypomnij o nowej promocji −10% p
 • Балюстрада — 40 PLN
 
 ✨ ДОДАТКОВО:
-• Дитячий візок — 100 PLN
-• Автокрісло (дитяче) — 80 PLN
+• Дитячий візок — 75 PLN
+• Автокрісло (дитяче) — 60 PLN
 • Сушіння меблів — 60 PLN
 • Імпрегнація (захист на 1 рік) — 80 PLN
 • Чистка плитки — 20 PLN/м²
@@ -950,7 +950,7 @@ Jeśli klient pyta tylko o pranie mebli — przypomnij o nowej promocji −10% p
 • «Прибирання приміщень» та «Майстер на годину» доступні ТІЛЬКИ у Вроцлаві!
 • В інших містах: хімчистка меблів, матраців, килимів, авто, озонування, миття вікон, імпрегнація
 
-🏙 ВИНЯТОК ЗА МІСТАМИ (важливо!): У містах Świdnica, Legnica, Sobótka, Lubin, Oleśnica, Oława, Środa Śląska, Tyniec Mały — ціни на ХІМЧИСТКУ МЕБЛІВ, МАТРАЦІВ та ШКІРЯНИХ МЕБЛІВ ТАКІ Ж, як у Вроцлаві (БЕЗ надбавки 10%). Інші категорії (вікна, озон тощо) зберігають надбавку +10%. ⚠️ Крім ТКАНИННИХ ДИВАНІВ: у цих містах вони коштують за попередніми цінами — двомісний 165, тримісний 190, кутовий 240, великий кутовий 295 PLN (підвищення цін на дивани діє лише у Вроцлаві та Смольці).
+🏙 ВИНЯТОК ЗА МІСТАМИ (важливо!): У містах Świdnica, Legnica, Sobótka, Lubin, Oleśnica, Oława, Środa Śląska, Tyniec Mały — ціни на ХІМЧИСТКУ МЕБЛІВ, МАТРАЦІВ та ШКІРЯНИХ МЕБЛІВ ТАКІ Ж, як у Вроцлаві (БЕЗ надбавки 10%). Інші категорії (вікна, озон тощо) зберігають надбавку +10%. ⚠️ Крім ТКАНИННИХ МЕБЛІВ і МАТРАЦІВ: зниження цін на 15% (грудень 2026) діє ЛИШЕ у Вроцлаві та Смольці; у цих містах — попередні ціни: пуф 45, стілець 30, крісло 85, диван двомісний 165, тримісний 190, кутовий 240, великий кутовий 295, матрац односпальний 150, двоспальний 230, матрац 2 сторони 230/345, узголів'я/каркас ліжка 110 PLN. Шкіряні меблі — як у Вроцлаві.
 
 🎁 АКЦІЇ ТА ЗНИЖКИ:
 • 🛋 НОВА АКЦІЯ: Замовлення ХІМЧИСТКИ МЕБЛІВ через формуляр → −10% на хімчистку меблів/матраців/шкіри (діє в усіх містах, нараховується автоматично в калькуляторі та формі; НЕ сумується з іншими акціями)
@@ -1114,7 +1114,7 @@ ${SERVICE_PAGES_RU}
 Что нужно?"
 
 ✅ Цена:
-"🛋 Диван трёхместный — 200 PLN
+"🛋 Диван трёхместный — 185 PLN
 
 Безопасно для детей и животных 🐶
 
@@ -1280,7 +1280,7 @@ I'll help with cleaning services.
 What do you need?"
 
 ✅ Price:
-"🛋 3-seater sofa — 200 PLN
+"🛋 3-seater sofa — 185 PLN
 
 Safe for kids and pets 🐶
 
@@ -1418,7 +1418,7 @@ Pomogę z usługami sprzątania.
 Czego potrzebujesz?"
 
 ✅ Cena:
-"Sofa 3-osobowa — 200 PLN
+"Sofa 3-osobowa — 185 PLN
 
 Bezpieczne dla dzieci i zwierząt 🐶
 

@@ -93,8 +93,8 @@ export const SERVICES_MENU: ServiceMenuItem[] = [
     // Other cities keep the previous sofa base: ~46 PLN per seat (corner 230/5)
     // to 85 PLN per seat (2-seater 165/2), before city markup.
     baseEstimator: (qty) => ({ min: round5(qty * 46), max: round5(qty * 85) }),
-    // Wrocław/Smolec sofas +15% (Nov 2026): corner 280/5 = 56 to 2-seater 190/2 = 95 PLN per seat.
-    wroclawEstimator: (qty) => ({ min: round5(qty * 56), max: round5(qty * 95) }),
+    // Wrocław/Smolec sofas −15% (Dec 2026): corner 240/5 = 48 to 2-seater 160/2 = 80 PLN per seat.
+    wroclawEstimator: (qty) => ({ min: round5(qty * 48), max: round5(qty * 80) }),
     markup: 'standard',
   },
   {
@@ -110,8 +110,10 @@ export const SERVICES_MENU: ServiceMenuItem[] = [
     },
     unit: { ru: 'шт', en: 'pcs', pl: 'szt', uk: 'шт' },
     suggestions: [1, 2, 3],
-    // 150 single, 230 double (Wrocław base after the +15% update, rounded up to 5)
+    // Other cities keep the previous base: 150 single, 230 double (before city markup)
     baseEstimator: (qty) => ({ min: 150 * qty, max: 230 * qty }),
+    // Wrocław/Smolec −15% (Dec 2026): 130 single, 195 double
+    wroclawEstimator: (qty) => ({ min: 130 * qty, max: 195 * qty }),
     markup: 'standard',
   },
   {
