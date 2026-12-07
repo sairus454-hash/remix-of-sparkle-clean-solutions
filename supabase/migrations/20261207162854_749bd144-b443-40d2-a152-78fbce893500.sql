@@ -1,0 +1,1 @@
+DROP POLICY IF EXISTS "Anyone can view site content" ON public.site_content;
