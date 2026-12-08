@@ -40,3 +40,6 @@
 - [x] New Google Search campaign "Pranie wykładzin" (wall-to-wall carpet only, 50 zł/day, /floor-cleaning) created and enabled with call button.
 - [x] Paused "pranie wykladzin" in "Pranie tapicerki" after the wykładziny campaign launched (keyword moved, user 2026-12-03).
 - [x] Fabric furniture and mattress cleaning −15% in Wrocław/Smolec only (leather and other cities unchanged): prices, pages, chat-bot, Google Ads and Google page copies updated.
+
+- [x] Verify full sofa/mattress/floor content for AI crawlers in four languages and align company identity across the site and llms.txt: 24 browser pages, 48 real renderer responses and 74 tests passed.
+- [ ] Publish updated website middleware, contact copy and llms.txt — waits on owner publication; renderer is already deployed.

@@ -1,3 +1,5 @@
+import { AI_AGENTS, BOT_AGENTS } from './crawlerAgents.ts';
+import { BUSINESS_PHONE, BUSINESS_LOCATION, BUSINESS_AREA_SERVED } from './businessProfile.ts';
 import { AUTO_PAGE, AUTO_FAQ, renderAutoBody } from './autoPage.ts';
 import { HOME_META } from './homeMeta.ts';
 import { CONTACTS_META } from './contactsMeta.ts';
@@ -12,10 +14,8 @@ const corsHeaders = {
 
 const SITE_URL = 'https://masterclean1885.com';
 const DEFAULT_IMAGE = `${SITE_URL}/og-image.jpg`;
-const PHONE = '+48 575 211 401';
+const PHONE = BUSINESS_PHONE;
 
-// Bot user-agent patterns
-const BOT_AGENTS = /googlebot|bingbot|yandex|baiduspider|facebookexternalhit|facebookcatalog|meta-externalagent|meta-externalfetcher|facebot|twitterbot|discordbot|skypeuripreview|google-inspectiontool|rogerbot|linkedinbot|embedly|quora link preview|showyoubot|outbrain|pinterest|slackbot|vkShare|W3C_Validator|whatsapp|telegrambot|applebot|duckduckbot|semrushbot|ahrefsbot|mj12bot|petalbot|saitreport|screaming|sitebulb|seranking|serpstat/i;
 
 interface FaqEntry {
   q: string;
@@ -929,24 +929,11 @@ function buildHtml(path: string, meta: PageMeta, lang: string = 'pl'): string {
       '@type': 'PostalAddress',
       addressCountry: 'PL',
       addressRegion: 'dolnośląskie',
-      addressLocality: 'Wrocław',
-      streetAddress: 'ul. Jedności Narodowej 160',
-      postalCode: '50-302',
+      addressLocality: BUSINESS_LOCATION.city,
+      streetAddress: BUSINESS_LOCATION.streetAddress,
+      postalCode: BUSINESS_LOCATION.postalCode,
     },
-    areaServed: [
-      { '@type': 'City', name: 'Wrocław' },
-      { '@type': 'City', name: 'Opole' },
-      { '@type': 'City', name: 'Legnica' },
-      { '@type': 'City', name: 'Lubin' },
-      { '@type': 'City', name: 'Oława' },
-      { '@type': 'City', name: 'Kalisz' },
-      { '@type': 'City', name: 'Leszno' },
-      { '@type': 'City', name: 'Świdnica' },
-      { '@type': 'City', name: 'Wałbrzych' },
-      { '@type': 'City', name: 'Ostrów Wielkopolski' },
-      { '@type': 'City', name: 'Jelenia Góra' },
-      { '@type': 'City', name: 'Brzeg' },
-    ],
+    areaServed: BUSINESS_AREA_SERVED,
     openingHoursSpecification: {
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday','Sunday'],
@@ -1203,7 +1190,8 @@ Deno.serve(async (req: Request) => {
       headers: {
         ...corsHeaders,
         'Content-Type': 'text/html; charset=utf-8',
-        'Cache-Control': 'public, max-age=3600, s-maxage=86400',
+        'Cache-Control': AI_AGENTS.test(userAgent) ? 'no-store' : 'public, max-age=3600, s-maxage=86400',
+        'Vary': 'User-Agent',
         'X-Robots-Tag': 'index, follow',
       },
     });

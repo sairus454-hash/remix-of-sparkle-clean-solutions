@@ -1,3 +1,4 @@
+import { BUSINESS_SERVICE_AREA } from '@/lib/businessLocation';
 import { lazy, Suspense } from 'react';
 import SeoPageLongText from '@/components/SeoPageLongText';
 import { useSplash } from '@/hooks/useSplash';
@@ -35,7 +36,7 @@ const FAQS: Record<string, { q: string; a: string }[]> = {
     { q: 'Jakich środków używacie do czyszczenia?', a: 'Stosujemy profesjonalną chemię ekologiczną, bezpieczną dla dzieci, alergików i zwierząt. Posiadamy atesty producentów.' },
     { q: 'Ile trwa schnięcie kanapy lub dywanu po praniu?', a: 'Średnio 4–8 godzin. Dzięki ekstrakcji i mocnej turbinie wilgoć jest odciągana, więc materiał szybko wraca do użytku.' },
     { q: 'Czy dajecie gwarancję na wykonaną usługę?', a: 'Tak, udzielamy 7-dniowej gwarancji jakości — w razie zastrzeżeń wracamy i poprawiamy bezpłatnie.' },
-    { q: 'W jakich miastach pracujecie?', a: 'Wrocław i Smolec — bez dopłat. Obsługujemy też Opole, Poznań, Zieloną Górę i 30+ miejscowości w okolicy.' },
+    { q: 'W jakich miastach pracujecie?', a: BUSINESS_SERVICE_AREA.pl },
     { q: 'Jak mogę zamówić usługę?', a: 'Przez formularz na stronie, czat na żywo, telefonicznie pod +48 575 211 401 lub WhatsApp. Termin potwierdzamy w ciągu kilku minut.' },
   ],
   ru: [
@@ -44,7 +45,7 @@ const FAQS: Record<string, { q: string; a: string }[]> = {
     { q: 'Какие средства используете для чистки?', a: 'Профессиональную экологичную химию, безопасную для детей, аллергиков и животных. Все средства сертифицированы.' },
     { q: 'Сколько сохнет диван или ковёр после чистки?', a: 'В среднем 4–8 часов. Экстрактор с мощной турбиной вытягивает влагу, и мебель быстро возвращается в эксплуатацию.' },
     { q: 'Даёте ли гарантию на услугу?', a: 'Да, 7 дней гарантии качества — если что-то не устроит, бесплатно приедем и переделаем.' },
-    { q: 'В каких городах вы работаете?', a: 'Вроцлав и Смолец — без доплат. Также Ополе, Познань, Зелёная Гура и более 30 населённых пунктов рядом.' },
+    { q: 'В каких городах вы работаете?', a: BUSINESS_SERVICE_AREA.ru },
     { q: 'Как заказать услугу?', a: 'Через форму на сайте, онлайн-чат, по телефону +48 575 211 401 или WhatsApp. Подтверждаем заявку в течение нескольких минут.' },
   ],
   uk: [
@@ -53,7 +54,7 @@ const FAQS: Record<string, { q: string; a: string }[]> = {
     { q: 'Які засоби ви використовуєте?', a: 'Професійну екологічну хімію, безпечну для дітей, алергіків і тварин. Усі засоби сертифіковані.' },
     { q: 'Скільки сохне диван або килим після чистки?', a: 'У середньому 4–8 годин. Екстрактор з потужною турбіною витягує вологу, і меблі швидко повертаються в експлуатацію.' },
     { q: 'Чи даєте гарантію на послугу?', a: 'Так, 7 днів гарантії якості — якщо щось не влаштує, безкоштовно приїдемо і переробимо.' },
-    { q: 'У яких містах ви працюєте?', a: 'Вроцлав і Смолец — без доплат. Також Ополе, Познань, Зелена Гура і понад 30 населених пунктів поруч.' },
+    { q: 'У яких містах ви працюєте?', a: BUSINESS_SERVICE_AREA.uk },
     { q: 'Як замовити послугу?', a: 'Через форму на сайті, онлайн-чат, телефоном +48 575 211 401 або WhatsApp. Підтверджуємо замовлення за кілька хвилин.' },
   ],
   en: [
@@ -62,7 +63,7 @@ const FAQS: Record<string, { q: string; a: string }[]> = {
     { q: 'What products do you use?', a: 'Professional eco-friendly chemistry, safe for children, allergy sufferers and pets. All products are certified.' },
     { q: 'How long does a sofa or carpet take to dry?', a: 'On average 4–8 hours. A powerful extractor pulls out moisture, so the furniture is quickly ready for use again.' },
     { q: 'Do you offer a service guarantee?', a: 'Yes, a 7-day quality guarantee — if anything is not right, we come back and redo the work for free.' },
-    { q: 'Which cities do you cover?', a: 'Wrocław and Smolec with no extra charge. We also serve Opole, Poznań, Zielona Góra and 30+ nearby locations.' },
+    { q: 'Which cities do you cover?', a: BUSINESS_SERVICE_AREA.en },
     { q: 'How can I book a service?', a: 'Via the website form, live chat, phone +48 575 211 401 or WhatsApp. We confirm bookings within minutes.' },
   ],
 };

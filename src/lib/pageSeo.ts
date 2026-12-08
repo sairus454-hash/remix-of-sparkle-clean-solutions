@@ -1,3 +1,4 @@
+import { BUSINESS_SERVICE_AREA } from '@/lib/businessLocation';
 import { AUTO_PAGE, AUTO_FAQ } from '../../supabase/functions/seo-prerender/autoPage';
 import { CLEANING_PER_M2 } from '../../supabase/functions/_shared/cleaningPrices';
 import { CONTACTS_META } from '../../supabase/functions/seo-prerender/contactsMeta';
@@ -61,39 +62,39 @@ export const SEO_META: Record<PageKey, Record<Lang, SeoMeta>> = {
     },
     ru: {
       title: 'Озонирование квартир, офисов и авто — MasterClean',
-      description: 'Профессиональное озонирование помещений и автомобилей. Удаление запахов дыма, плесени, животных, после потопа и ремонта. По всей Польше.',
+      description: 'Профессиональное озонирование помещений и автомобилей. Удаление запахов дыма, плесени, животных, после потопа и ремонта. Выберите город.',
       keywords: 'озонирование, озонирование квартиры, озонирование офиса, озонирование авто, удаление запахов озоном, дезинфекция Польша',
     },
     uk: {
       title: 'Озонування квартир, офісів та авто — MasterClean',
-      description: 'Професійне озонування приміщень та автомобілів. Усунення запахів диму, плісняви, тварин, після затоплення та ремонту. По всій Польщі.',
+      description: 'Професійне озонування приміщень та автомобілів. Усунення запахів диму, плісняви, тварин, після затоплення та ремонту. Виберіть місто.',
       keywords: 'озонування, озонування квартири, озонування офісу, озонування авто, усунення запахів озоном, дезінфекція Польща',
     },
     en: {
       title: 'Ozone Treatment for Homes, Offices & Cars | MasterClean',
-      description: 'Professional ozone treatment for rooms and cars. Removes smoke, mould, pet and post-flood odours after renovation. Across Poland.',
+      description: 'Professional ozone treatment for rooms and cars. Removes smoke, mould, pet and post-flood odours after renovation. Select your city.',
       keywords: 'ozone treatment, ozone for apartments, ozone for offices, car ozone, odour removal, ozone disinfection Poland',
     },
   },
   prices: {
     pl: {
       title: 'Cennik MasterClean — pranie tapicerki, sprzątanie, okna',
-      description: 'Aktualny cennik prania tapicerki, czyszczenia dywanów, materacy, ozonowania, sprzątania i mycia okien. Kalkulator kosztów. Cała Polska.',
+      description: 'Aktualny cennik prania tapicerki, czyszczenia dywanów, materacy, ozonowania, sprzątania i mycia okien. Kalkulator kosztów. Wybierz miasto.',
       keywords: 'cennik prania tapicerki, cennik czyszczenia mebli, cennik ozonowania, cennik sprzątania, cennik mycia okien, ile kosztuje pranie kanapy Polska',
     },
     ru: {
       title: 'Цены MasterClean — химчистка, уборка, мойка окон',
-      description: 'Актуальные цены на химчистку мебели, ковров, матрасов, озонирование, уборку и мойку окон. Калькулятор стоимости. По всей Польше.',
+      description: 'Актуальные цены на химчистку мебели, ковров, матрасов, озонирование, уборку и мойку окон. Калькулятор стоимости. Выберите город.',
       keywords: 'цены химчистка мебели, цена чистки дивана, цена озонирования, цена уборки, цена мойки окон, сколько стоит химчистка дивана Польша',
     },
     uk: {
       title: 'Ціни MasterClean — хімчистка, прибирання, миття вікон',
-      description: 'Актуальні ціни на хімчистку меблів, килимів, матраців, озонування, прибирання та миття вікон. Калькулятор вартості. По всій Польщі.',
+      description: 'Актуальні ціни на хімчистку меблів, килимів, матраців, озонування, прибирання та миття вікон. Калькулятор вартості. Виберіть місто.',
       keywords: 'ціни хімчистка меблів, ціна чистки дивана, ціна озонування, ціна прибирання, ціна миття вікон, скільки коштує хімчистка дивана Польща',
     },
     en: {
       title: 'MasterClean Pricing — Upholstery, Cleaning, Windows',
-      description: 'Up-to-date prices for upholstery, carpet and mattress cleaning, ozone treatment, housekeeping and window washing. Online calculator. Across Poland.',
+      description: 'Up-to-date prices for upholstery, carpet and mattress cleaning, ozone treatment, housekeeping and window washing. Online calculator. Select your city.',
       keywords: 'upholstery cleaning prices, sofa cleaning cost, ozone treatment cost, cleaning prices Poland, window washing prices Poland',
     },
   },
@@ -214,28 +215,28 @@ export const FAQS: Record<FaqPageKey, Record<Lang, Faq[]>> = {
     pl: [
       { q: 'Jak szybko odpowiadacie na zapytanie?', a: 'Średni czas odpowiedzi to kilka minut w godzinach 8–22, maksymalnie do 1 godziny.' },
       { q: 'Czy pracujecie w weekendy i święta?', a: 'Tak, pracujemy 7 dni w tygodniu, również w weekendy i święta — bez dopłat.' },
-      { q: 'W jakich miastach świadczycie usługi?', a: 'Działamy na terenie całej Polski — Opole, Poznań, Zielona Góra, Legnica, Kalisz, Dolny Śląsk i 30+ innych miast.' },
+      { q: 'W jakich miastach świadczycie usługi?', a: BUSINESS_SERVICE_AREA.pl },
       { q: 'Jak najszybciej zarezerwować termin?', a: 'Najszybciej przez WhatsApp lub telefon +48 575 211 401. Termin potwierdzamy w ciągu kilku minut.' },
       { q: 'Czy mogę zamówić wycenę online?', a: 'Tak, użyj kalkulatora na stronie cennika lub wyślij zdjęcia mebli przez WhatsApp — wycenę otrzymasz tego samego dnia.' },
     ],
     ru: [
       { q: 'Как быстро вы отвечаете на заявку?', a: 'В среднем отвечаем в течение нескольких минут с 8 до 22, максимум — в течение 1 часа.' },
       { q: 'Работаете ли в выходные и праздники?', a: 'Да, работаем 7 дней в неделю, в том числе в выходные и праздники — без доплат.' },
-      { q: 'В каких городах оказываете услуги?', a: 'Работаем по всей Польше — Ополе, Познань, Зелёна Гура, Легница, Калиш, Долносленское воеводство и более 30 городов.' },
+      { q: 'В каких городах оказываете услуги?', a: BUSINESS_SERVICE_AREA.ru },
       { q: 'Как быстрее всего забронировать время?', a: 'Быстрее всего через WhatsApp или по телефону +48 575 211 401. Подтверждаем в течение нескольких минут.' },
       { q: 'Можно ли получить расчёт онлайн?', a: 'Да, используйте калькулятор на странице цен или пришлите фото мебели через WhatsApp — расчёт пришлём в тот же день.' },
     ],
     uk: [
       { q: 'Як швидко ви відповідаєте на заявку?', a: 'У середньому відповідаємо протягом кількох хвилин з 8 до 22, максимум — протягом 1 години.' },
       { q: 'Чи працюєте у вихідні та свята?', a: 'Так, працюємо 7 днів на тиждень, у тому числі у вихідні та свята — без доплат.' },
-      { q: 'У яких містах ви надаєте послуги?', a: 'Працюємо по всій Польщі — Ополе, Познань, Зелена Гура, Легниця, Каліш, Долносленське воєводство і понад 30 міст.' },
+      { q: 'У яких містах ви надаєте послуги?', a: BUSINESS_SERVICE_AREA.uk },
       { q: 'Як найшвидше забронювати час?', a: 'Найшвидше — через WhatsApp або телефоном +48 575 211 401. Підтверджуємо протягом кількох хвилин.' },
       { q: 'Чи можна отримати розрахунок онлайн?', a: 'Так, скористайтеся калькулятором на сторінці цін або надішліть фото меблів через WhatsApp — розрахунок надішлемо того ж дня.' },
     ],
     en: [
       { q: 'How fast do you reply to enquiries?', a: 'On average within a few minutes between 8 a.m. and 10 p.m., at most within 1 hour.' },
       { q: 'Do you work on weekends and holidays?', a: 'Yes, we work 7 days a week, including weekends and holidays — no surcharge.' },
-      { q: 'Which cities do you serve?', a: 'We work across Poland — Opole, Poznań, Zielona Góra, Legnica, Kalisz, Lower Silesia and 30+ more cities.' },
+      { q: 'Which cities do you serve?', a: BUSINESS_SERVICE_AREA.en },
       { q: 'What is the fastest way to book?', a: 'The fastest way is via WhatsApp or phone +48 575 211 401. We confirm within minutes.' },
       { q: 'Can I get a quote online?', a: 'Yes, use the calculator on the pricing page or send photos via WhatsApp — we send the quote the same day.' },
     ],

@@ -236,7 +236,7 @@ const Reviews = () => {
   return <>
       <SEO
         title="Opinie o praniu tapicerki — Recenzje MasterClean"
-        description="Opinie klientów o praniu tapicerki meblowej, czyszczeniu dywanów i samochodów w MasterClean. Sprawdź recenzje i zostaw swoją opinię. Cała Polska."
+        description="Opinie klientów o praniu tapicerki meblowej, czyszczeniu dywanów i samochodów w MasterClean. Sprawdź recenzje i zostaw swoją opinię. Wybierz miasto."
         keywords="opinie MasterClean, opinie pranie tapicerki, recenzje czyszczenie mebli, opinie czyszczenie mebli, opinie czyszczenie dywanów, opinie czyszczenie samochodów, opinie sprzątanie Polska, opinie ozonowanie, customer reviews cleaning Poland"
         canonical="/reviews"
         image="https://masterclean1885.com/og-reviews.jpg"

@@ -1,4 +1,4 @@
-const BOT_AGENTS = /googlebot|bingbot|yandex|baiduspider|facebookexternalhit|facebookcatalog|meta-externalagent|meta-externalfetcher|facebot|twitterbot|discordbot|skypeuripreview|google-inspectiontool|rogerbot|linkedinbot|embedly|quora link preview|showyoubot|outbrain|pinterest|slackbot|vkShare|W3C_Validator|whatsapp|telegrambot|applebot|duckduckbot|semrushbot|ahrefsbot|mj12bot|petalbot|saitreport|screaming|sitebulb|seranking|serpstat/i;
+import { AI_AGENTS, BOT_AGENTS } from './supabase/functions/seo-prerender/crawlerAgents.ts';
 
 const PRERENDER_URL = 'https://iycukvmyvphufsdhlzmj.supabase.co/functions/v1/seo-prerender';
 
@@ -6,6 +6,10 @@ export default async function middleware(request: Request) {
   const userAgent = request.headers.get('user-agent') || '';
   const url = new URL(request.url);
   const pathname = url.pathname;
+  const isAI = AI_AGENTS.test(userAgent);
+  const unavailable = () => new Response('Page content temporarily unavailable. Please retry.', {
+    status: 503, headers: { 'retry-after': '60', 'cache-control': 'no-store' },
+  });
 
   // Skip static assets
   if (
@@ -35,22 +39,24 @@ export default async function middleware(request: Request) {
           'accept': 'text/html',
         },
         redirect: 'manual',
+        cache: isAI ? 'no-store' : 'default',
         signal: AbortSignal.timeout(8000),
       });
     } catch {
-      // Prerender timed out / unreachable — serve the SPA shell (200) instead of a 5xx.
-      return;
+      // AI must retry rather than index a blank shell; preserve the existing Google fallback.
+      return isAI ? unavailable() : undefined;
     }
     // Redirects or server errors from the prerender function: fall through to
     // the SPA shell so Googlebot never sees a 5xx caused by the prerenderer.
     if (response.status >= 300 && response.status !== 404) {
-      return;
+      return isAI ? unavailable() : undefined;
     }
     return new Response(response.body, {
       status: response.status,
       headers: {
         'content-type': response.headers.get('content-type') || 'text/html; charset=utf-8',
-        'cache-control': 'public, max-age=3600',
+        'cache-control': isAI ? 'no-store' : 'public, max-age=3600',
+        'vary': 'User-Agent',
         'x-prerendered': '1',
       },
     });

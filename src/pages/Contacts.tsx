@@ -14,7 +14,7 @@ import { MapPin, Phone, Mail, Clock, MessageCircle, Navigation } from 'lucide-re
 import { CalculatorItem } from '@/types/calculator';
 import PageFaqSection from '@/components/PageFaqSection';
 import { getSeoMeta, buildFaqJsonLd } from '@/lib/pageSeo';
-import { BUSINESS_ADDRESS, BUSINESS_LOCATION, BUSINESS_MAP_URL } from '@/lib/businessLocation';
+import { BUSINESS_ADDRESS, BUSINESS_LOCATION, BUSINESS_MAP_URL, BUSINESS_PHONE, BUSINESS_PHONE_E164, BUSINESS_AREA_SERVED } from '@/lib/businessLocation';
 
 interface LocationState {
   calculatorItems?: CalculatorItem[];
@@ -49,11 +49,11 @@ const Contacts = () => {
     external?: boolean;
     onClick?: () => void;
   }> = [
-    { icon: Phone, label: t.contacts.phone, value: t.contacts.phoneValue, href: 'tel:+48575211401' },
+    { icon: Phone, label: t.contacts.phone, value: BUSINESS_PHONE, href: `tel:${BUSINESS_PHONE_E164}` },
     {
       icon: MessageCircle,
       label: t.contacts.whatsapp,
-      value: t.contacts.phoneValue,
+      value: BUSINESS_PHONE,
       href: 'https://wa.me/48575211401',
       external: true,
       onClick: () => { import('@/lib/gtm').then((m) => m.gtmEvents.whatsappClick('contacts_page')); },
@@ -85,7 +85,7 @@ const Contacts = () => {
               name: 'MasterClean 1885',
               image: 'https://masterclean1885.com/og-contacts.jpg',
               url: 'https://masterclean1885.com/contacts',
-              telephone: '+48575211401',
+              telephone: BUSINESS_PHONE_E164,
               email: 'sairus454@gmail.com',
               priceRange: '160-2000 PLN',
               address: {
@@ -108,12 +108,7 @@ const Contacts = () => {
                 opens: '00:00',
                 closes: '23:59',
               },
-              areaServed: [
-                { '@type': 'City', name: 'Wrocław' },
-                { '@type': 'City', name: 'Opole' },
-                { '@type': 'City', name: 'Poznań' },
-                { '@type': 'City', name: 'Zielona Góra' },
-              ],
+              areaServed: BUSINESS_AREA_SERVED,
             },
           },
           buildFaqJsonLd('contacts', language),

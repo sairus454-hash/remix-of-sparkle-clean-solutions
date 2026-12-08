@@ -1,3 +1,4 @@
+import { BUSINESS_SERVICE_AREA } from '@/lib/businessLocation';
 // Auto-split from translations.ts — pl only
 const plTranslations = {
     nav: {
@@ -44,11 +45,11 @@ const plTranslations = {
     },
     hero: {
       title: 'Profesjonalne pranie kanapy, materaca i narożnika — Dolny Śląsk i inne regiony Polski',
-      subtitle: 'Profesjonalne pranie kanap, dywanów, materacy i tapicerki samochodowej w Polsce — to najlepszy sposób, by szybko przywrócić meblom i wnętrzu samochodu czystość, świeżość i zadbany wygląd. Oferujemy wysokiej jakości czyszczenie z użyciem nowoczesnego sprzętu i bezpiecznych środków, które skutecznie usuwają plamy, zapachy, kurz i alergeny. Nasza usługa prania kanap, dywanów, materacy i aut w Polsce sprawdza się zarówno w domu, jak i w biurze czy samochodzie, zapewniając głębokie czyszczenie bez uszkodzenia tkaniny.',
-      subtitleShort: 'Pranie kanap, dywanów, materacy i aut na terenie Polski. Usuwamy plamy, zapachy i alergeny nowoczesnym sprzętem.',
+      subtitle: 'Profesjonalne pranie kanap, dywanów, materacy i tapicerki samochodowej we Wrocławiu i obsługiwanych miejscowościach — to najlepszy sposób, by szybko przywrócić meblom i wnętrzu samochodu czystość, świeżość i zadbany wygląd. Oferujemy wysokiej jakości czyszczenie z użyciem nowoczesnego sprzętu i bezpiecznych środków, które skutecznie usuwają plamy, zapachy, kurz i alergeny. Nasza usługa prania kanap, dywanów, materacy i aut we Wrocławiu i obsługiwanych miejscowościach sprawdza się zarówno w domu, jak i w biurze czy samochodzie, zapewniając głębokie czyszczenie bez uszkodzenia tkaniny.',
+      subtitleShort: 'Pranie kanap, dywanów, materacy i aut we Wrocławiu i obsługiwanych miejscowościach. Usuwamy plamy, zapachy i alergeny nowoczesnym sprzętem.',
       cta: 'Zamów pranie tapicerki',
       secondary: 'O naszej firmie',
-      marquee: 'Profesjonalne pranie tapicerki i czyszczenie mebli z dojazdem — działamy w 4 województwach',
+      marquee: BUSINESS_SERVICE_AREA.pl,
       aiService: 'Usługi prania tapicerki z konsultantem AI',
       aiServiceDesc: 'Inteligentny asystent 24/7 do wyceny prania tapicerki i składania zamówień',
       bannerTag: '⚡ Takiego jeszcze nie było!',
@@ -83,7 +84,7 @@ const plTranslations = {
       subtitle: 'MasterClean to profesjonalna firma sprzątająca oferująca pranie tapicerki meblowej i samochodowej, ozonowanie pomieszczeń, mycie okien i czyszczenie dywanów. Używamy nowoczesnego sprzętu i bezpiecznych środków, aby przywrócić czystość, świeżość i komfort w Twoim domu lub samochodzie.',
       subtitleShort: 'MasterClean — pranie tapicerki, ozonowanie, mycie okien, czyszczenie dywanów. Nowoczesny sprzęt i bezpieczne środki.',
       description: 'Nasza firma MasterClean specjalizuje się w profesjonalnym praniu tapicerki meblowej, czyszczeniu dywanów i materacy. Używamy wyłącznie ekologicznych środków i profesjonalnego sprzętu europejskiej jakości — Kärcher, Santoemma, Mytee.',
-      regions: 'Świadczymy usługi prania tapicerki z dojazdem w 4 województwach: opolskim, dolnośląskim, wielkopolskim i lubuskim.',
+      regions: BUSINESS_SERVICE_AREA.pl,
       power: 'Pracujemy bez prądu u klienta — własna elektrownia pozwala nam prać tapicerkę nawet tam, gdzie nie ma dostępu do prądu.',
       experience: 'Lat doświadczenia',
       clients: 'Zadowolonych klientów',
@@ -369,11 +370,11 @@ const plTranslations = {
       hours: 'Godziny pracy',
       hoursValue: '24/7',
       pageTitle: 'Kontakt MasterClean we Wrocławiu',
-      pageSubtitle: 'Zadzwoń lub napisz na WhatsApp, wyślij e-mail albo formularz — odbieramy 24/7. Dojeżdżamy we Wrocławiu, na Dolnym Śląsku i do 30+ miast w Polsce.',
+      pageSubtitle: `Zadzwoń lub napisz na WhatsApp, wyślij e-mail albo formularz — odbieramy 24/7. ${BUSINESS_SERVICE_AREA.pl}`,
       methodsTitle: 'Jak się z nami skontaktować',
       whatsapp: 'WhatsApp',
       area: 'Obszar działania',
-      areaValue: 'Wrocław, Smolec, Dolny Śląsk i 30+ miast w Polsce',
+      areaValue: BUSINESS_SERVICE_AREA.pl,
     },
     form: {
       title: 'Złóż zapytanie',

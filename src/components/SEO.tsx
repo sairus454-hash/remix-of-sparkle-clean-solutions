@@ -1,3 +1,4 @@
+import { BUSINESS_LOCATION, BUSINESS_PHONE_E164, BUSINESS_AREA_SERVED } from '@/lib/businessLocation';
 import { Helmet } from 'react-helmet-async';
 import { useLanguage } from '@/i18n/LanguageContext';
 
@@ -134,11 +135,6 @@ const SEO = ({
   };
 
   const services = serviceCatalog[language] || serviceCatalog.pl;
-  const areaServedCities = [
-    'Wrocław','Opole','Legnica','Lubin','Oława','Kalisz','Leszno','Świdnica',
-    'Wałbrzych','Ostrów Wielkopolski','Jelenia Góra','Brzeg','Jelcz-Laskowice',
-    'Strzegom','Sobótka','Kłodzko','Kiełczów','Dzierżoniów',
-  ];
 
   const defaultJsonLd = {
     '@context': 'https://schema.org',
@@ -147,7 +143,7 @@ const SEO = ({
     name: 'MasterClean',
     description,
     url: canonicalUrl,
-    telephone: '+48575211401',
+    telephone: BUSINESS_PHONE_E164,
     email: 'sairus454@gmail.com',
     image: DEFAULT_IMAGE,
     logo: {
@@ -160,11 +156,11 @@ const SEO = ({
       '@type': 'PostalAddress',
       addressCountry: 'PL',
       addressRegion: 'dolnośląskie',
-      addressLocality: 'Wrocław',
-      streetAddress: 'ul. Jedności Narodowej 160',
-      postalCode: '50-302',
+      addressLocality: BUSINESS_LOCATION.city,
+      streetAddress: BUSINESS_LOCATION.streetAddress,
+      postalCode: BUSINESS_LOCATION.postalCode,
     },
-    areaServed: areaServedCities.map((name) => ({ '@type': 'City', name })),
+    areaServed: BUSINESS_AREA_SERVED,
     sameAs: [
       'https://www.google.com/maps/place/MasterClean/@51.953761,19.1343692,6z',
     ],

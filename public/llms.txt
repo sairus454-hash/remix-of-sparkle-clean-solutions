@@ -1,31 +1,67 @@
-# MasterClean — Profesjonalne usługi sprzątania i prania
+# MasterClean
 
-> MasterClean to profesjonalna firma sprzątająca działająca na terenie całej Polski, oferująca czyszczenie mebli, tapicerki samochodowej, czyszczenie dywanów, mycie okien, ozonowanie pomieszczeń oraz usługi typu "złoty rączka". Działamy na terenie całej Polski.
+> Pranie kanap, materacy i wykładzin oraz usługi czyszczenia z dojazdem. Siedziba we Wrocławiu.
 
-## Strona główna
-- [Strona główna](https://masterclean1885.com/)
+Telefon i WhatsApp: +48 575 211 401. Adres: ul. Jedności Narodowej 160, 50-302 Wrocław.
 
-## Usługi
-- [Pranie mebli](https://masterclean1885.com/services): Profesjonalna pranie tapicerki meblowej i skórzanej, pranie ekstrakcyjne, usuwanie plam i zapachów.
-- [Pranie salonu samochodowego](https://masterclean1885.com/auto): Czyszczenie tapicerki samochodowej, pranie foteli, czyszczenie skóry, ozonowanie wnętrza auta.
-- [Sprzątanie i porządki](https://masterclean1885.com/cleaning): Generalne sprzątanie mieszkań i domów, sprzątanie po remoncie i budowie, regularna obsługa.
-- [Ozonowanie pomieszczeń](https://masterclean1885.com/ozone): Dezynfekcja ozonem, usuwanie zapachów, bakterii i grzybów z pomieszczeń.
-- [Mycie okien](https://masterclean1885.com/windows): Profesjonalne mycie okien, ram i parapetów w mieszkaniach i biurach.
-- [Impregnacja tkanin](https://masterclean1885.com/impregnation): Ochronna impregnacja mebli tapicerowanych i tekstyliów.
-- [Mастер на час](https://masterclean1885.com/handyman): Montaż, naprawy domowe, podłączenie sprzętu AGD, drobne prace remontowe.
+Siedziba we Wrocławiu. Obsługujemy 31 miejscowości wymienionych na stronie, w tym Wrocław i Smolec. Wybierz miasto, aby sprawdzić dostępność usług i ceny. Nie wszystkie usługi są dostępne w każdym mieście. Ceny i warunki sprawdzaj na odpowiedniej stronie usługi i po wybraniu miasta.
 
-## Informacje
-- [O nas](https://masterclean1885.com/about): Historia firmy, doświadczenie, podejście do pracy.
-- [Cennik](https://masterclean1885.com/prices): Aktualne ceny wszystkich usług z kalkulatorem kosztów.
-- [Opinie klientów](https://masterclean1885.com/reviews): Realne recenzje i oceny klientów.
-- [Blog](https://masterclean1885.com/blog): Artykuły o czyszczeniu, pielęgnacji mebli i poradniki.
-- [Sprzęt](https://masterclean1885.com/equipment): Profesjonalne urządzenia i środki, których używamy.
-- [Kontakt](https://masterclean1885.com/contacts): Dane kontaktowe, formularz zgłoszeniowy.
+## Strony i usługi
 
-## Kontakt
-- Telefon: +48 883 700 681
-- Strona: https://masterclean1885.com
-- Lokalizacja: Polska — działamy na terenie całego kraju (Dolny Śląsk, Wielkopolska, Opolskie, Lubuskie i inne regiony)
+- [Strona główna](https://masterclean1885.com/): Pranie tapicerki i usługi czyszczenia z siedzibą we Wrocławiu.
+- [Pranie kanap](https://masterclean1885.com/pranie-kanap): Czyszczenie sof i narożników: zakres usługi, ceny, FAQ i zamówienie.
+- [Pranie materacy](https://masterclean1885.com/pranie-materacy): Czyszczenie materacy: ceny, metody, suszenie i FAQ.
+- [Pranie wykładzin](https://masterclean1885.com/floor-cleaning): Czyszczenie wykładzin podłogowych w domach, biurach i lokalach.
+- [Cennik](https://masterclean1885.com/prices): Aktualne ceny; dostępność i stawki zależą od wybranego miasta.
+- [Usługi](https://masterclean1885.com/services): Katalog usług czyszczenia i prania tapicerki.
+- [Pranie tapicerki samochodowej](https://masterclean1885.com/auto): Czyszczenie foteli i tapicerki samochodowej.
+- [Sprzątanie](https://masterclean1885.com/cleaning): Sprzątanie mieszkań, domów i biur.
+- [Ozonowanie](https://masterclean1885.com/ozone): Ozonowanie pomieszczeń i informacje o warunkach usługi.
+- [Mycie okien](https://masterclean1885.com/windows): Mycie szyb, ram i parapetów.
+- [Impregnacja](https://masterclean1885.com/impregnation): Ochrona tapicerki i tekstyliów.
+- [Złota rączka](https://masterclean1885.com/handyman): Drobne naprawy i prace montażowe.
+- [Kontakt](https://masterclean1885.com/contacts): Telefon, WhatsApp, adres i formularz kontaktowy.
+- [O nas](https://masterclean1885.com/about): Informacje o MasterClean i sposobie pracy.
+- [Opinie](https://masterclean1885.com/reviews): Opinie klientów.
+- [Blog](https://masterclean1885.com/blog): Poradniki dotyczące czyszczenia i pielęgnacji.
+
+## Obszar obsługi
+
+- [Wrocław](https://masterclean1885.com/city/wroclaw): Informacje o usługach w miejscowości Wrocław.
+- [Opole](https://masterclean1885.com/city/opole): Informacje o usługach w miejscowości Opole.
+- [Legnica](https://masterclean1885.com/city/legnica): Informacje o usługach w miejscowości Legnica.
+- [Oława](https://masterclean1885.com/city/olawa): Informacje o usługach w miejscowości Oława.
+- [Kalisz](https://masterclean1885.com/city/kalisz): Informacje o usługach w miejscowości Kalisz.
+- [Leszno](https://masterclean1885.com/city/leszno): Informacje o usługach w miejscowości Leszno.
+- [Świdnica](https://masterclean1885.com/city/swidnica): Informacje o usługach w miejscowości Świdnica.
+- [Wałbrzych](https://masterclean1885.com/city/walbrzych): Informacje o usługach w miejscowości Wałbrzych.
+- [Ostrów Wielkopolski](https://masterclean1885.com/city/ostrow-wielkopolski): Informacje o usługach w miejscowości Ostrów Wielkopolski.
+- [Jelenia Góra](https://masterclean1885.com/city/jelenia-gora): Informacje o usługach w miejscowości Jelenia Góra.
+- [Brzeg](https://masterclean1885.com/city/brzeg): Informacje o usługach w miejscowości Brzeg.
+- [Lubin](https://masterclean1885.com/city/lubin): Informacje o usługach w miejscowości Lubin.
+- [Jelcz-Laskowice](https://masterclean1885.com/city/jelcz-laskowice): Informacje o usługach w miejscowości Jelcz-Laskowice.
+- [Strzegom](https://masterclean1885.com/city/strzegom): Informacje o usługach w miejscowości Strzegom.
+- [Sobótka](https://masterclean1885.com/city/sobotka): Informacje o usługach w miejscowości Sobótka.
+- [Kłodzko](https://masterclean1885.com/city/klodzko): Informacje o usługach w miejscowości Kłodzko.
+- [Kiełczów](https://masterclean1885.com/city/kielczow): Informacje o usługach w miejscowości Kiełczów.
+- [Dzierżoniów](https://masterclean1885.com/city/dzierzoniow): Informacje o usługach w miejscowości Dzierżoniów.
+- [Nysa](https://masterclean1885.com/city/nysa): Informacje o usługach w miejscowości Nysa.
+- [Brzeg Dolny](https://masterclean1885.com/city/brzeg-dolny): Informacje o usługach w miejscowości Brzeg Dolny.
+- [Środa Śląska](https://masterclean1885.com/city/sroda-slaska): Informacje o usługach w miejscowości Środa Śląska.
+- [Głogów](https://masterclean1885.com/city/glogow): Informacje o usługach w miejscowości Głogów.
+- [Oleśnica](https://masterclean1885.com/city/olesnica): Informacje o usługach w miejscowości Oleśnica.
+- [Namysłów](https://masterclean1885.com/city/namyslow): Informacje o usługach w miejscowości Namysłów.
+- [Polkowice](https://masterclean1885.com/city/polkowice): Informacje o usługach w miejscowości Polkowice.
+- [Smolec](https://masterclean1885.com/city/smolec): Informacje o usługach w miejscowości Smolec.
+- [Kąty Wrocławskie](https://masterclean1885.com/city/katy-wroclawskie): Informacje o usługach w miejscowości Kąty Wrocławskie.
+- [Siechnice](https://masterclean1885.com/city/siechnice): Informacje o usługach w miejscowości Siechnice.
+- [Tyniec Mały](https://masterclean1885.com/city/tyniec-maly): Informacje o usługach w miejscowości Tyniec Mały.
+- [Żmigród](https://masterclean1885.com/city/zmigrod): Informacje o usługach w miejscowości Żmigród.
+- [Bielany Wrocławskie](https://masterclean1885.com/city/bielany-wroclawskie): Informacje o usługach w miejscowości Bielany Wrocławskie.
 
 ## Języki
-Strona dostępna w 4 językach: polski, angielski, ukraiński, rosyjski.
+
+- [Polski](https://masterclean1885.com/): Wersja polska.
+- [English](https://masterclean1885.com/en): English version.
+- [Русский](https://masterclean1885.com/ru): Русская версия.
+- [Українська](https://masterclean1885.com/uk): Українська версія.

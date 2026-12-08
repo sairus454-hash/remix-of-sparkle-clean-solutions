@@ -1,3 +1,4 @@
+import { BUSINESS_SERVICE_AREA } from '@/lib/businessLocation';
 // Auto-split from translations.ts — en only
 const enTranslations = {
     nav: {
@@ -44,11 +45,11 @@ const enTranslations = {
     },
     hero: {
       title: 'Professional Sofa, Mattress & Corner Sofa Cleaning — Poland & Lower Silesia',
-      subtitle: 'Professional sofa, carpet, mattress and car cleaning across Poland is the best way to quickly restore cleanliness, freshness and a well-maintained look to your furniture and car interior. We offer high-quality cleaning using modern equipment and safe products that effectively remove stains, odours, dust and allergens. Our sofa, carpet, mattress and car cleaning service across Poland is suitable for homes, offices and cars, providing deep cleaning without damaging the fabric.',
-      subtitleShort: 'Sofa, carpet, mattress and car cleaning across Poland. We remove stains, odours and allergens with modern equipment.',
+      subtitle: 'Professional sofa, carpet, mattress and car cleaning in Wrocław and the locations listed on our website is the best way to quickly restore cleanliness, freshness and a well-maintained look to your furniture and car interior. We offer high-quality cleaning using modern equipment and safe products that effectively remove stains, odours, dust and allergens. Our sofa, carpet, mattress and car cleaning service in Wrocław and the locations listed on our website is suitable for homes, offices and cars, providing deep cleaning without damaging the fabric.',
+      subtitleShort: 'Sofa, carpet, mattress and car cleaning in Wrocław and the locations listed on our website. We remove stains, odours and allergens with modern equipment.',
       cta: 'Get a Quote',
       secondary: 'About Our Company',
-      marquee: 'We operate across Poland — Lower Silesia, Opole, Greater Poland and Lubusz voivodeships',
+      marquee: BUSINESS_SERVICE_AREA.en,
       aiService: 'Home Services with AI Consultant',
       aiServiceDesc: 'Smart assistant 24/7 for cost calculation and order placement',
       bannerTag: '⚡ This has never happened before!',
@@ -83,7 +84,7 @@ const enTranslations = {
       subtitle: 'MasterClean is a professional cleaning company offering furniture and car interior dry cleaning, ozone treatment, window washing, and carpet cleaning. We use modern equipment and safe products to restore cleanliness, freshness, and comfort to your home or car.',
       subtitleShort: 'MasterClean — furniture & car cleaning, ozone treatment, window washing, carpet cleaning. Modern equipment, safe products.',
       description: 'Our company specializes in professional dry cleaning of all types of textiles. We use only eco-friendly products and modern European-quality equipment.',
-      regions: 'We operate in 4 voivodeships: Opole, Lower Silesian, Greater Poland, and Lubusz.',
+      regions: BUSINESS_SERVICE_AREA.en,
       power: 'We work without your electricity — our own power station lets us clean upholstery even where there is no socket.',
       experience: 'Years of Experience',
       clients: 'Happy Clients',
@@ -368,11 +369,11 @@ const enTranslations = {
       hours: 'Working Hours',
       hoursValue: '24/7',
       pageTitle: 'Contact MasterClean in Wrocław',
-      pageSubtitle: 'Call or message us on WhatsApp, send an email or the booking form — we answer 24/7. We travel across Wrocław, Lower Silesia and 30+ cities in Poland.',
+      pageSubtitle: `Call or message us on WhatsApp, send an email or the booking form — we answer 24/7. ${BUSINESS_SERVICE_AREA.en}`,
       methodsTitle: 'How to reach us',
       whatsapp: 'WhatsApp',
       area: 'Service area',
-      areaValue: 'Wrocław, Smolec, Lower Silesia and 30+ cities in Poland',
+      areaValue: BUSINESS_SERVICE_AREA.en,
     },
     form: {
       title: 'Request a Quote',

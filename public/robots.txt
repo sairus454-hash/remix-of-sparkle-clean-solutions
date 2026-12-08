@@ -39,7 +39,14 @@ Disallow: /admin
 Disallow: /admin/
 Disallow: /admin/login
 
-# AI / LLM crawlers — allow (see /llms.txt)
+# AI search crawlers — allow public content; llms.txt support varies
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /admin
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /admin
 User-agent: GPTBot
 Allow: /
 

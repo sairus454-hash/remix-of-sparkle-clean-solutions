@@ -15,3 +15,6 @@
 - Share contact-page title/description between React and the crawler renderer through `seo-prerender/contactsMeta`, so the search snippet cannot diverge from what visitors see.
 - Keep apartment/house cleaning and cleaning add-on prices in `supabase/functions/_shared/cleaningPrices`; website price lists, calculators, FAQ and the chat-bot read it so cleaning prices cannot diverge.
 - Outside the Wrocław group, fabric furniture and mattress items take their pre-markup base from `REGIONAL_BASE_PRICES` via `useCity().itemBase`, so Wrocław-only price changes cannot leak into other cities' prices.
+
+- Share crawler user-agent recognition through seo-prerender/crawlerAgents; AI requests must not silently receive the SPA shell or cached responses.
+- Share business contacts and listed service cities through seo-prerender/businessProfile; generate public/llms.txt with scripts/generate-llms.ts to prevent identity drift.
