@@ -43,7 +43,7 @@ EN: Based in Wrocław. We serve 31 locations listed on the website, including Wr
 - Ceny: Ceny bazowe (cennik wrocławski), minimalne zamówienie 200 zł. Dokładne ceny po wybraniu miasta: https://masterclean1885.com/prices
 - Kontakt: +48 575 211 401, ul. Jedności Narodowej 160, 50-302 Wrocław
 
-Stolica Dolnego Śląska — obsługujemy cały Wrocław i okolice. Wrocław to nasze główne miasto operacyjne. Oferujemy pełen zakres usług czyszczenia tapicerki meblowej, prania dywanów, czyszczenia materacy, ozonowania pomieszczeń i samochodów oraz profesjonalnego sprzątania. Dojazd na terenie Wrocławia gratis przy zamówieniu od 180 PLN. Obsługujemy wszystkie dzielnice: Krzyki, Fabryczna, Psie Pole, Śródmieście i Stare Miasto.
+Stolica Dolnego Śląska — obsługujemy cały Wrocław i okolice. Wrocław to nasze główne miasto operacyjne. Oferujemy pełen zakres usług czyszczenia tapicerki meblowej, prania dywanów, czyszczenia materacy, ozonowania pomieszczeń i samochodów oraz profesjonalnego sprzątania. Dojazd na terenie Wrocławia gratis przy zamówieniu od 200 PLN. Obsługujemy wszystkie dzielnice: Krzyki, Fabryczna, Psie Pole, Śródmieście i Stare Miasto.
 
 Mieszkańcy Wrocław mogą liczyć na nasz serwis o dowolnej porze tygodnia, również w weekendy. Dostępne są wszystkie nasze usługi specjalistyczne — od ozonowania po impregnację tkanin. Z Wrocław przy okazji obsługujemy także: Smolec, Bielany Wrocławskie, Siechnice. Dla większych zleceń w Wrocław oferujemy indywidualne rabaty i dogodne formy płatności.
 
@@ -51,7 +51,7 @@ Mieszkańcy Wrocław mogą liczyć na nasz serwis o dowolnej porze tygodnia, ró
 
 **Czy wszystkie usługi z cennika są dostępne w Wrocław?** W Wrocław dostępne są wszystkie nasze usługi czyszczenia tapicerki, dywanów, materacy, ozonowania i mycia okien. Sprzątanie domów i usługi złotej rączki realizujemy wyłącznie we Wrocławiu i okolicach.
 
-EN: Wrocław is our main operational city. We offer a full range of upholstery cleaning, carpet cleaning, mattress cleaning, ozone treatment and professional house cleaning. Free travel within Wrocław for orders from 180 PLN. We cover all districts. Residents of Wrocław can rely on our service any day of the week, weekends included. All specialized services are available — from ozone treatment to fabric impregnation. From Wrocław we additionally serve: Smolec, Bielany Wrocławskie, Siechnice. For larger orders in Wrocław we offer custom discounts and flexible payment options.
+EN: Wrocław is our main operational city. We offer a full range of upholstery cleaning, carpet cleaning, mattress cleaning, ozone treatment and professional house cleaning. Free travel within Wrocław for orders from 200 PLN. We cover all districts. Residents of Wrocław can rely on our service any day of the week, weekends included. All specialized services are available — from ozone treatment to fabric impregnation. From Wrocław we additionally serve: Smolec, Bielany Wrocławskie, Siechnice. For larger orders in Wrocław we offer custom discounts and flexible payment options.
 
 ### Opole (opolskie)
 
@@ -493,7 +493,7 @@ EN: Polkowice is a modern and dynamically developing city in the heart of the Co
 - Ceny: Ceny bazowe (cennik wrocławski), minimalne zamówienie 200 zł. Dokładne ceny po wybraniu miasta: https://masterclean1885.com/prices
 - Kontakt: +48 575 211 401, ul. Jedności Narodowej 160, 50-302 Wrocław
 
-Tuż przy Wrocławiu — ceny miejskie, dojazd gratis. Smolec to dynamicznie rozwijająca się miejscowość bezpośrednio przy Wrocławiu. Oferujemy pełen zakres usług: pranie tapicerki meblowej i samochodowej, czyszczenie materacy, dywanów, ozonowanie, mycie okien, sprzątanie i usługi złotej rączki — w cenach wrocławskich. Dojazd gratis przy zamówieniu od 180 PLN.
+Tuż przy Wrocławiu — ceny miejskie, dojazd gratis. Smolec to dynamicznie rozwijająca się miejscowość bezpośrednio przy Wrocławiu. Oferujemy pełen zakres usług: pranie tapicerki meblowej i samochodowej, czyszczenie materacy, dywanów, ozonowanie, mycie okien, sprzątanie i usługi złotej rączki — w cenach wrocławskich. Dojazd gratis przy zamówieniu od 200 PLN.
 
 W Smolec świadczymy usługi z zachowaniem tych samych standardów jakości jak we Wrocławiu. Sąsiedztwo Wrocławia sprawia, że naszych klientów z Smolec traktujemy niemal jak wrocławskich — z porównywalną szybkością reakcji. Z Smolec przy okazji obsługujemy także: Wrocław, Kąty Wrocławskie. Pamiętaj, że minimalna wartość zamówienia poza Wrocławiem wynosi 200 PLN.
 
@@ -501,7 +501,7 @@ W Smolec świadczymy usługi z zachowaniem tych samych standardów jakości jak 
 
 **Czy w Smolec obowiązuje minimalna kwota zamówienia?** Tak — minimalna wartość zamówienia w Smolec wynosi 200 PLN. Można ją łatwo osiągnąć łącząc np. czyszczenie kanapy i materaca.
 
-EN: Smolec is a dynamically growing suburb right next to Wrocław. We offer the full range of services: upholstery and car cleaning, mattress and carpet cleaning, ozone treatment, window cleaning, house cleaning and handyman — at Wrocław prices. Free travel for orders from 180 PLN. In Smolec we maintain the same quality standards as in Wrocław. Being right next to Wrocław means we treat customers from Smolec almost like locals — with comparable response time. From Smolec we additionally serve: Wrocław, Kąty Wrocławskie. Note: the minimum order outside Wrocław is 200 PLN.
+EN: Smolec is a dynamically growing suburb right next to Wrocław. We offer the full range of services: upholstery and car cleaning, mattress and carpet cleaning, ozone treatment, window cleaning, house cleaning and handyman — at Wrocław prices. Free travel for orders from 200 PLN. In Smolec we maintain the same quality standards as in Wrocław. Being right next to Wrocław means we treat customers from Smolec almost like locals — with comparable response time. From Smolec we additionally serve: Wrocław, Kąty Wrocławskie. Note: the minimum order outside Wrocław is 200 PLN.
 
 ### Kąty Wrocławskie (dolnośląskie)
 
@@ -583,7 +583,7 @@ EN: Żmigród is a picturesque town in the Barycz Valley. We regularly handle up
 - Ceny: Ceny bazowe (cennik wrocławski), minimalne zamówienie 200 zł. Dokładne ceny po wybraniu miasta: https://masterclean1885.com/prices
 - Kontakt: +48 575 211 401, ul. Jedności Narodowej 160, 50-302 Wrocław
 
-Tuż przy Wrocławiu — ceny miejskie, dojazd gratis. Bielany Wrocławskie to prężnie rozwijająca się miejscowość w bezpośrednim sąsiedztwie Wrocławia. Oferujemy pełen zakres usług: pranie tapicerki meblowej i samochodowej, czyszczenie materacy, dywanów, ozonowanie, mycie okien, sprzątanie i usługi złotej rączki — w cenach wrocławskich. Dojazd gratis przy zamówieniu od 180 PLN.
+Tuż przy Wrocławiu — ceny miejskie, dojazd gratis. Bielany Wrocławskie to prężnie rozwijająca się miejscowość w bezpośrednim sąsiedztwie Wrocławia. Oferujemy pełen zakres usług: pranie tapicerki meblowej i samochodowej, czyszczenie materacy, dywanów, ozonowanie, mycie okien, sprzątanie i usługi złotej rączki — w cenach wrocławskich. Dojazd gratis przy zamówieniu od 200 PLN.
 
 Klienci z Bielany Wrocławskie cenią nas za punktualność i dokładność wykonanej pracy. W Bielany Wrocławskie pracujemy często, dzięki czemu znamy okoliczne osiedla, dojazdy i preferencje mieszkańców. Z Bielany Wrocławskie przy okazji obsługujemy także: Wrocław, Kobierzyce. Skontaktuj się telefonicznie lub przez formularz, by ustalić dogodny termin w Bielany Wrocławskie.
 
@@ -591,4 +591,4 @@ Klienci z Bielany Wrocławskie cenią nas za punktualność i dokładność wyko
 
 **Czy w Bielany Wrocławskie obowiązuje minimalna kwota zamówienia?** Tak — minimalna wartość zamówienia w Bielany Wrocławskie wynosi 200 PLN. Można ją łatwo osiągnąć łącząc np. czyszczenie kanapy i materaca.
 
-EN: Bielany Wrocławskie is a dynamically growing suburb right next to Wrocław. We offer the full range of services: upholstery and car cleaning, mattress and carpet cleaning, ozone treatment, window cleaning, house cleaning and handyman — at Wrocław prices. Free travel for orders from 180 PLN. Customers from Bielany Wrocławskie value us for punctuality and thoroughness. We work in Bielany Wrocławskie often and know the local estates, access routes and tenants' preferences. From Bielany Wrocławskie we additionally serve: Wrocław, Kobierzyce. Contact us by phone or via the form to schedule a convenient slot in Bielany Wrocławskie.
+EN: Bielany Wrocławskie is a dynamically growing suburb right next to Wrocław. We offer the full range of services: upholstery and car cleaning, mattress and carpet cleaning, ozone treatment, window cleaning, house cleaning and handyman — at Wrocław prices. Free travel for orders from 200 PLN. Customers from Bielany Wrocławskie value us for punctuality and thoroughness. We work in Bielany Wrocławskie often and know the local estates, access routes and tenants' preferences. From Bielany Wrocławskie we additionally serve: Wrocław, Kobierzyce. Contact us by phone or via the form to schedule a convenient slot in Bielany Wrocławskie.

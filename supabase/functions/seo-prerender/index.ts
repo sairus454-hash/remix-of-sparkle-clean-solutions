@@ -56,7 +56,7 @@ const staticPages: Record<string, PageMeta> = {
   },
   '/prices': {
     title: 'Cennik prania tapicerki i sprzątania — MasterClean',
-    description: 'Aktualny cennik prania tapicerki, czyszczenia dywanów, materacy, ozonowania i sprzątania. Kalkulator kosztów online. Dojazd gratis od 180 PLN.',
+    description: 'Aktualny cennik prania tapicerki, czyszczenia dywanów, materacy, ozonowania i sprzątania. Kalkulator kosztów online. Dojazd gratis od 200 PLN.',
     keywords: 'cennik prania tapicerki, ile kosztuje czyszczenie dywanu, cena ozonowania',
     image: `${SITE_URL}/og-prices.jpg`,
   },
@@ -343,7 +343,7 @@ const staticPagesI18n: Record<Exclude<Lang, 'pl'>, Record<string, PageMeta>> = {
     },
     '/prices': {
       title: 'Цены на химчистку мебели и уборку — MasterClean',
-      description: 'Актуальные цены на химчистку мебели, чистку ковров, матрасов, озонирование и уборку. Онлайн-калькулятор. Бесплатный выезд от 180 PLN.',
+      description: 'Актуальные цены на химчистку мебели, чистку ковров, матрасов, озонирование и уборку. Онлайн-калькулятор. Бесплатный выезд от 200 PLN.',
       keywords: 'цены химчистка мебели, сколько стоит чистка дивана, цена озонирования',
       image: `${SITE_URL}/og-prices.jpg`,
     },
@@ -431,7 +431,7 @@ const staticPagesI18n: Record<Exclude<Lang, 'pl'>, Record<string, PageMeta>> = {
     },
     '/prices': {
       title: 'Cleaning prices — Upholstery, carpets, ozone | MasterClean',
-      description: 'Up-to-date prices for upholstery cleaning, carpets, mattresses, ozone and home cleaning. Online calculator. Free travel from 180 PLN.',
+      description: 'Up-to-date prices for upholstery cleaning, carpets, mattresses, ozone and home cleaning. Online calculator. Free travel from 200 PLN.',
       keywords: 'upholstery cleaning price, carpet cleaning cost, ozone treatment price',
       image: `${SITE_URL}/og-prices.jpg`,
     },
@@ -519,7 +519,7 @@ const staticPagesI18n: Record<Exclude<Lang, 'pl'>, Record<string, PageMeta>> = {
     },
     '/prices': {
       title: 'Ціни на хімчистку меблів і прибирання — MasterClean',
-      description: 'Актуальні ціни на хімчистку меблів, чищення килимів, матраців, озонування та прибирання. Онлайн-калькулятор. Безкоштовний виїзд від 180 PLN.',
+      description: 'Актуальні ціни на хімчистку меблів, чищення килимів, матраців, озонування та прибирання. Онлайн-калькулятор. Безкоштовний виїзд від 200 PLN.',
       keywords: 'ціни хімчистка меблів, скільки коштує чищення дивана, ціна озонування',
       image: `${SITE_URL}/og-prices.jpg`,
     },
@@ -1016,7 +1016,7 @@ ${path === '/auto' ? renderAutoBody(htmlLang as Lang, escapeHtml) : localCityBod
   <section>
     <h2>O firmie MasterClean</h2>
     <p>MasterClean to profesjonalna firma czyszcząca działająca od 2021 roku we Wrocławiu i okolicach. Specjalizujemy się w praniu tapicerki meblowej i samochodowej, czyszczeniu dywanów, materacy, foteli, kanap oraz narożników. Wykonujemy również ozonowanie pomieszczeń i samochodów, mycie okien, sprzątanie mieszkań, domów i biur, a także drobne naprawy domowe (złota rączka).</p>
-    <p>Pracujemy 24 godziny na dobę, 7 dni w tygodniu, w tym w weekendy i święta. Stosujemy nowoczesny sprzęt marek Kärcher Puzzi i SantoEmma oraz ekologiczne, bezpieczne dla dzieci i zwierząt środki czyszczące. Każde zlecenie wykonujemy z dojazdem do klienta, a dla zamówień powyżej 180 PLN dojazd jest bezpłatny.</p>
+    <p>Pracujemy 24 godziny na dobę, 7 dni w tygodniu, w tym w weekendy i święta. Stosujemy nowoczesny sprzęt marek Kärcher Puzzi i SantoEmma oraz ekologiczne, bezpieczne dla dzieci i zwierząt środki czyszczące. Każde zlecenie wykonujemy z dojazdem do klienta, a dla zamówień powyżej 200 PLN dojazd jest bezpłatny.</p>
   </section>
 
   <section>
@@ -1055,7 +1055,7 @@ ${path === '/auto' ? renderAutoBody(htmlLang as Lang, escapeHtml) : localCityBod
       <li>Ozonowanie mieszkania — od 200 PLN</li>
       <li>Mycie okien — od 12 PLN/m²</li>
     </ul>
-    <p>Minimalna wartość zamówienia: 200 PLN we Wrocławiu i Smolcu, 200 PLN w pozostałych miastach. Dojazd gratis od 180 PLN.</p>
+    <p>Minimalna wartość zamówienia: 200 PLN we Wrocławiu i Smolcu, 200 PLN w pozostałych miastach. Dojazd gratis od 200 PLN.</p>
   </section>
 
   <section>
@@ -1090,7 +1090,7 @@ ${path === '/auto' ? renderAutoBody(htmlLang as Lang, escapeHtml) : localCityBod
     <h3>Czy stosowane środki są bezpieczne dla dzieci i zwierząt?</h3>
     <p>Tak, używamy wyłącznie ekologicznych, hipoalergicznych preparatów certyfikowanych do stosowania w obecności dzieci, alergików i zwierząt.</p>
     <h3>Czy dojeżdżacie do klienta?</h3>
-    <p>Tak, wszystkie usługi prania tapicerki, dywanów i materacy wykonujemy z dojazdem do klienta. Dojazd jest bezpłatny dla zamówień powyżej 180 PLN.</p>
+    <p>Tak, wszystkie usługi prania tapicerki, dywanów i materacy wykonujemy z dojazdem do klienta. Dojazd jest bezpłatny dla zamówień powyżej 200 PLN.</p>
     <h3>Jakie formy płatności akceptujecie?</h3>
     <p>Akceptujemy płatność gotówką, kartą, BLIK-iem, przelewem oraz fakturą VAT dla firm.</p>
   </section>
