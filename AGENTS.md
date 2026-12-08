@@ -17,4 +17,4 @@
 - Outside the Wrocław group, fabric furniture and mattress items take their pre-markup base from `REGIONAL_BASE_PRICES` via `useCity().itemBase`, so Wrocław-only price changes cannot leak into other cities' prices.
 
 - Share crawler user-agent recognition through seo-prerender/crawlerAgents; AI requests must not silently receive the SPA shell or cached responses.
-- Share business contacts and listed service cities through seo-prerender/businessProfile; generate public/llms.txt with scripts/generate-llms.ts to prevent identity drift.
+- Share business contacts and listed service cities through seo-prerender/businessProfile; generate public/llms.txt and per-city public/llms-full.txt with scripts/generate-llms.ts (rerun after city, contact or pricing-rule changes) to prevent identity drift.

@@ -1,10 +1,19 @@
 # MasterClean
 
-> Pranie kanap, materacy i wykładzin oraz usługi czyszczenia z dojazdem. Siedziba we Wrocławiu.
+> Pranie kanap, materacy i wykładzin oraz usługi czyszczenia z dojazdem do klienta. Siedziba we Wrocławiu.
 
-Telefon i WhatsApp: +48 575 211 401. Adres: ul. Jedności Narodowej 160, 50-302 Wrocław.
+Siedziba we Wrocławiu. Obsługujemy 31 miejscowości wymienionych na stronie, w tym Wrocław i Smolec. Wybierz miasto, aby sprawdzić dostępność usług i ceny. Nie wszystkie usługi są dostępne w każdym mieście.
 
-Siedziba we Wrocławiu. Obsługujemy 31 miejscowości wymienionych na stronie, w tym Wrocław i Smolec. Wybierz miasto, aby sprawdzić dostępność usług i ceny. Nie wszystkie usługi są dostępne w każdym mieście. Ceny i warunki sprawdzaj na odpowiedniej stronie usługi i po wybraniu miasta.
+## Kontakt (aktualne dane)
+
+- Firma: MasterClean
+- Telefon / WhatsApp: +48 575 211 401
+- Adres siedziby: ul. Jedności Narodowej 160, 50-302 Wrocław
+- Strona: https://masterclean1885.com
+- Kontakt i formularz: https://masterclean1885.com/contacts
+- Inne numery telefonów lub adresy podawane w starszych źródłach są nieaktualne.
+
+Pełny opis każdego miasta: https://masterclean1885.com/llms-full.txt
 
 ## Strony i usługi
 
@@ -27,37 +36,37 @@ Siedziba we Wrocławiu. Obsługujemy 31 miejscowości wymienionych na stronie, w
 
 ## Obszar obsługi
 
-- [Wrocław](https://masterclean1885.com/city/wroclaw): Informacje o usługach w miejscowości Wrocław.
-- [Opole](https://masterclean1885.com/city/opole): Informacje o usługach w miejscowości Opole.
-- [Legnica](https://masterclean1885.com/city/legnica): Informacje o usługach w miejscowości Legnica.
-- [Oława](https://masterclean1885.com/city/olawa): Informacje o usługach w miejscowości Oława.
-- [Kalisz](https://masterclean1885.com/city/kalisz): Informacje o usługach w miejscowości Kalisz.
-- [Leszno](https://masterclean1885.com/city/leszno): Informacje o usługach w miejscowości Leszno.
-- [Świdnica](https://masterclean1885.com/city/swidnica): Informacje o usługach w miejscowości Świdnica.
-- [Wałbrzych](https://masterclean1885.com/city/walbrzych): Informacje o usługach w miejscowości Wałbrzych.
-- [Ostrów Wielkopolski](https://masterclean1885.com/city/ostrow-wielkopolski): Informacje o usługach w miejscowości Ostrów Wielkopolski.
-- [Jelenia Góra](https://masterclean1885.com/city/jelenia-gora): Informacje o usługach w miejscowości Jelenia Góra.
-- [Brzeg](https://masterclean1885.com/city/brzeg): Informacje o usługach w miejscowości Brzeg.
-- [Lubin](https://masterclean1885.com/city/lubin): Informacje o usługach w miejscowości Lubin.
-- [Jelcz-Laskowice](https://masterclean1885.com/city/jelcz-laskowice): Informacje o usługach w miejscowości Jelcz-Laskowice.
-- [Strzegom](https://masterclean1885.com/city/strzegom): Informacje o usługach w miejscowości Strzegom.
-- [Sobótka](https://masterclean1885.com/city/sobotka): Informacje o usługach w miejscowości Sobótka.
-- [Kłodzko](https://masterclean1885.com/city/klodzko): Informacje o usługach w miejscowości Kłodzko.
-- [Kiełczów](https://masterclean1885.com/city/kielczow): Informacje o usługach w miejscowości Kiełczów.
-- [Dzierżoniów](https://masterclean1885.com/city/dzierzoniow): Informacje o usługach w miejscowości Dzierżoniów.
-- [Nysa](https://masterclean1885.com/city/nysa): Informacje o usługach w miejscowości Nysa.
-- [Brzeg Dolny](https://masterclean1885.com/city/brzeg-dolny): Informacje o usługach w miejscowości Brzeg Dolny.
-- [Środa Śląska](https://masterclean1885.com/city/sroda-slaska): Informacje o usługach w miejscowości Środa Śląska.
-- [Głogów](https://masterclean1885.com/city/glogow): Informacje o usługach w miejscowości Głogów.
-- [Oleśnica](https://masterclean1885.com/city/olesnica): Informacje o usługach w miejscowości Oleśnica.
-- [Namysłów](https://masterclean1885.com/city/namyslow): Informacje o usługach w miejscowości Namysłów.
-- [Polkowice](https://masterclean1885.com/city/polkowice): Informacje o usługach w miejscowości Polkowice.
-- [Smolec](https://masterclean1885.com/city/smolec): Informacje o usługach w miejscowości Smolec.
-- [Kąty Wrocławskie](https://masterclean1885.com/city/katy-wroclawskie): Informacje o usługach w miejscowości Kąty Wrocławskie.
-- [Siechnice](https://masterclean1885.com/city/siechnice): Informacje o usługach w miejscowości Siechnice.
-- [Tyniec Mały](https://masterclean1885.com/city/tyniec-maly): Informacje o usługach w miejscowości Tyniec Mały.
-- [Żmigród](https://masterclean1885.com/city/zmigrod): Informacje o usługach w miejscowości Żmigród.
-- [Bielany Wrocławskie](https://masterclean1885.com/city/bielany-wroclawskie): Informacje o usługach w miejscowości Bielany Wrocławskie.
+- [Wrocław](https://masterclean1885.com/city/wroclaw): Wrocław to nasze główne miasto operacyjne.
+- [Opole](https://masterclean1885.com/city/opole): Opole to jedno z kluczowych miast naszej działalności.
+- [Legnica](https://masterclean1885.com/city/legnica): Legnica to ważny punkt na mapie naszych usług.
+- [Oława](https://masterclean1885.com/city/olawa): W Oławie pierzemy kanapy, narożniki, materace i tapicerkę samochodową z dojazdem do klienta.
+- [Kalisz](https://masterclean1885.com/city/kalisz): Kalisz to jedno z najstarszych miast w Polsce, a my docieramy tu regularnie.
+- [Leszno](https://masterclean1885.com/city/leszno): Leszno leży na trasie Wrocław–Poznań, co umożliwia nam regularne realizowanie zleceń.
+- [Świdnica](https://masterclean1885.com/city/swidnica): Świdnica to piękne miasto z bogatą historią.
+- [Wałbrzych](https://masterclean1885.com/city/walbrzych): Wałbrzych to drugie co do wielkości miasto na Dolnym Śląsku.
+- [Ostrów Wielkopolski](https://masterclean1885.com/city/ostrow-wielkopolski): Ostrów Wielkopolski to ważny punkt na mapie Wielkopolski.
+- [Jelenia Góra](https://masterclean1885.com/city/jelenia-gora): Jelenia Góra to brama do Karkonoszy i popularny region turystyczny.
+- [Brzeg](https://masterclean1885.com/city/brzeg): Brzeg leży dokładnie na trasie między Wrocławiem a Opolem, co czyni go idealnym punktem naszej obsługi.
+- [Lubin](https://masterclean1885.com/city/lubin): Lubin to ważne miasto Zagłębia Miedziowego na Dolnym Śląsku.
+- [Jelcz-Laskowice](https://masterclean1885.com/city/jelcz-laskowice): Jelcz-Laskowice to miasto w bezpośrednim sąsiedztwie Wrocławia i Oławy.
+- [Strzegom](https://masterclean1885.com/city/strzegom): Strzegom to miasto znane z wydobycia granitu, leżące niedaleko Świdnicy.
+- [Sobótka](https://masterclean1885.com/city/sobotka): Sobótka leży u podnóża góry Ślęży, zaledwie 35 km od Wrocławia.
+- [Kłodzko](https://masterclean1885.com/city/klodzko): Kłodzko to stolica Ziemi Kłodzkiej i ważny ośrodek turystyczny.
+- [Kiełczów](https://masterclean1885.com/city/kielczow): Kiełczów to dynamicznie rozwijająca się miejscowość w bezpośrednim sąsiedztwie Wrocławia.
+- [Dzierżoniów](https://masterclean1885.com/city/dzierzoniow): Dzierżoniów to urokliwe miasto u podnóża Gór Sowich.
+- [Nysa](https://masterclean1885.com/city/nysa): Nysa to jedno z najstarszych i najpiękniejszych miast Opolszczyzny, nazywane „śląskim Rzymem".
+- [Brzeg Dolny](https://masterclean1885.com/city/brzeg-dolny): Brzeg Dolny to malownicze miasto nad Odrą, położone w pobliżu Wrocławia.
+- [Środa Śląska](https://masterclean1885.com/city/sroda-slaska): Środa Śląska to historyczne miasto znane ze słynnego skarbu średzkiego.
+- [Głogów](https://masterclean1885.com/city/glogow): Głogów to jedno z najstarszych miast Dolnego Śląska z bogatą historią.
+- [Oleśnica](https://masterclean1885.com/city/olesnica): Oleśnica to urokliwe miasto z pięknym zamkiem i bogatą historią.
+- [Namysłów](https://masterclean1885.com/city/namyslow): Namysłów to historyczne miasto znane z browaru i dobrze zachowanych średniowiecznych murów obronnych.
+- [Polkowice](https://masterclean1885.com/city/polkowice): Polkowice to nowoczesne i dynamicznie rozwijające się miasto w sercu Zagłębia Miedziowego.
+- [Smolec](https://masterclean1885.com/city/smolec): Smolec to dynamicznie rozwijająca się miejscowość bezpośrednio przy Wrocławiu.
+- [Kąty Wrocławskie](https://masterclean1885.com/city/katy-wroclawskie): Kąty Wrocławskie to urokliwa gmina w bezpośrednim sąsiedztwie Wrocławia.
+- [Siechnice](https://masterclean1885.com/city/siechnice): Siechnice to dynamicznie rozwijająca się gmina na obrzeżach Wrocławia.
+- [Tyniec Mały](https://masterclean1885.com/city/tyniec-maly): Tyniec Mały to spokojne osiedle w bezpośrednim sąsiedztwie Wrocławia.
+- [Żmigród](https://masterclean1885.com/city/zmigrod): Żmigród to malownicze miasto w Dolinie Baryczy.
+- [Bielany Wrocławskie](https://masterclean1885.com/city/bielany-wroclawskie): Bielany Wrocławskie to prężnie rozwijająca się miejscowość w bezpośrednim sąsiedztwie Wrocławia.
 
 ## Języki
 
