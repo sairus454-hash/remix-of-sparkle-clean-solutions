@@ -117,8 +117,8 @@ const CarpetCtaBlock = () => {
 
   const areaNum = parseInt(area, 10);
   const hasArea = !isNaN(areaNum) && areaNum > 0;
-  const estimateMin = hasArea ? Math.max(160, areaNum * PRICE_MIN) : 0;
-  const estimateMax = hasArea ? Math.max(160, areaNum * PRICE_MAX) : 0;
+  const estimateMin = hasArea ? Math.max(200, areaNum * PRICE_MIN) : 0;
+  const estimateMax = hasArea ? Math.max(200, areaNum * PRICE_MAX) : 0;
   const estimateLabel = hasArea ? `~${estimateMin}–${estimateMax} zł` : '';
 
   const onSubmit = async (e: React.FormEvent) => {

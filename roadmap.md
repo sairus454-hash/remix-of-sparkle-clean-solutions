@@ -43,3 +43,4 @@
 
 - [x] Verify full sofa/mattress/floor content for AI crawlers in four languages and align company identity across the site and llms.txt: 24 browser pages, 48 real renderer responses and 74 tests passed.
 - [ ] Publish updated website middleware, contact copy and llms.txt — waits on owner publication; renderer is already deployed.
+- [x] Minimum order set to 200 PLN in every city (was 160 PLN Wrocław/Smolec, 220 PLN other cities): prices, calculators, FAQ, city pages, SEO texts, chatbot, llms files; crawler snapshots refreshed.

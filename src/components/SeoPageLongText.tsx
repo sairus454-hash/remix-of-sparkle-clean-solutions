@@ -58,28 +58,28 @@ const CONTENT: Record<SeoVariant, Record<Lang, Block>> = {
       title: 'Usługi sprzątające we Wrocławiu — pełen zakres',
       paragraphs: [
         'Oferujemy pełen zakres usług sprzątających we Wrocławiu: <strong>pranie kanap Wrocław</strong> i narożników metodą ekstrakcyjną, <strong>czyszczenie tapicerki Wrocław</strong> w tym materacy, krzeseł i foteli biurowych, <strong>mycie okien Wrocław</strong> z wodą demineralizowaną oraz <strong>sprzątanie mieszkań Wrocław</strong> — standardowe, generalne i po remoncie. Dodatkowo: ozonowanie pomieszczeń, impregnacja tkanin oraz usługa „złota rączka”.',
-        'Każda usługa jest realizowana profesjonalnym sprzętem (Karcher, Pro-Team) i hipoalergiczną chemią. Dojazd na terenie Wrocławia i Smolca jest bezpłatny. Przy zamówieniu od 4 sztuk obowiązuje rabat 10%, a od 6 sztuk — 15%. Minimalna wartość zamówienia w Wrocławiu i Smolcu to 160 PLN, w pozostałych miastach 220 PLN.',
+        'Każda usługa jest realizowana profesjonalnym sprzętem (Karcher, Pro-Team) i hipoalergiczną chemią. Dojazd na terenie Wrocławia i Smolca jest bezpłatny. Przy zamówieniu od 4 sztuk obowiązuje rabat 10%, a od 6 sztuk — 15%. Minimalna wartość zamówienia w Wrocławiu i Smolcu to 200 PLN, w pozostałych miastach 200 PLN.',
       ],
     },
     en: {
       title: 'Cleaning services in Wrocław — full scope',
       paragraphs: [
         'We offer the full scope of cleaning services in Wrocław: <strong>sofa cleaning Wrocław</strong> and corner sofas via hot-water extraction, <strong>upholstery cleaning Wrocław</strong> including mattresses, chairs and office armchairs, <strong>window cleaning Wrocław</strong> with demineralized water, and <strong>apartment cleaning Wrocław</strong> — standard, deep and post-renovation. We also do ozone treatment, fabric impregnation and a “handyman” service.',
-        'Every service is delivered with professional equipment (Karcher, Pro-Team) and hypoallergenic chemistry. Travel within Wrocław and Smolec is free. Orders of 4+ items get a 10% discount, 6+ items get 15%. Minimum order value in Wrocław and Smolec is 160 PLN, in other cities 220 PLN.',
+        'Every service is delivered with professional equipment (Karcher, Pro-Team) and hypoallergenic chemistry. Travel within Wrocław and Smolec is free. Orders of 4+ items get a 10% discount, 6+ items get 15%. Minimum order value in Wrocław and Smolec is 200 PLN, in other cities 200 PLN.',
       ],
     },
     ru: {
       title: 'Клининговые услуги во Вроцлаве — полный спектр',
       paragraphs: [
         'Предлагаем полный спектр клининговых услуг во Вроцлаве: <strong>химчистка диванов Вроцлав</strong> и угловых диванов методом экстракции, <strong>чистка обивки Вроцлав</strong> включая матрасы, стулья и офисные кресла, <strong>мытьё окон Вроцлав</strong> с деминерализованной водой и <strong>уборка квартир Вроцлав</strong> — стандартная, генеральная и после ремонта. Также: озонирование помещений, импрегнация тканей и услуга «муж на час».',
-        'Каждая услуга выполняется профессиональным оборудованием (Karcher, Pro-Team) и гипоаллергенной химией. Выезд по Вроцлаву и Смольцу бесплатный. От 4 позиций — скидка 10%, от 6 — 15%. Минимальный заказ во Вроцлаве и Смольце — 160 PLN, в остальных городах — 220 PLN.',
+        'Каждая услуга выполняется профессиональным оборудованием (Karcher, Pro-Team) и гипоаллергенной химией. Выезд по Вроцлаву и Смольцу бесплатный. От 4 позиций — скидка 10%, от 6 — 15%. Минимальный заказ во Вроцлаве и Смольце — 200 PLN, в остальных городах — 200 PLN.',
       ],
     },
     uk: {
       title: 'Клінінгові послуги у Вроцлаві — повний спектр',
       paragraphs: [
         'Пропонуємо повний спектр клінінгових послуг у Вроцлаві: <strong>хімчистка диванів Вроцлав</strong> і кутових диванів методом екстракції, <strong>чистка оббивки Вроцлав</strong>, включно з матрацами, стільцями й офісними кріслами, <strong>миття вікон Вроцлав</strong> із демінералізованою водою та <strong>прибирання квартир Вроцлав</strong> — стандартне, генеральне й після ремонту. Також: озонування приміщень, імпрегнація тканин і послуга «чоловік на годину».',
-        'Кожна послуга виконується професійним обладнанням (Karcher, Pro-Team) і гіпоалергенною хімією. Виїзд по Вроцлаву і Смольцю безкоштовний. Від 4 позицій — знижка 10%, від 6 — 15%. Мінімальне замовлення у Вроцлаві й Смольці — 160 PLN, в інших містах — 220 PLN.',
+        'Кожна послуга виконується професійним обладнанням (Karcher, Pro-Team) і гіпоалергенною хімією. Виїзд по Вроцлаву і Смольцю безкоштовний. Від 4 позицій — знижка 10%, від 6 — 15%. Мінімальне замовлення у Вроцлаві й Смольці — 200 PLN, в інших містах — 200 PLN.',
       ],
     },
   },
@@ -88,28 +88,28 @@ const CONTENT: Record<SeoVariant, Record<Lang, Block>> = {
       title: 'Cennik usług sprzątających Wrocław — przejrzyste stawki',
       paragraphs: [
         'Cennik MasterClean obejmuje wszystkie usługi: <strong>pranie kanap Wrocław</strong> już od 100 PLN za sofę dwuosobową, <strong>czyszczenie tapicerki Wrocław</strong> od 70 PLN za fotel lub materac, <strong>mycie okien Wrocław</strong> od 40 PLN za okno oraz <strong>sprzątanie mieszkań Wrocław</strong> wyceniane indywidualnie według metrażu i zakresu prac. Wszystkie ceny są ostateczne — bez ukrytych kosztów ani dopłat za dojazd w obrębie Wrocławia i Smolca.',
-        'Przy większych zamówieniach naliczamy automatyczne rabaty: 10% od 4 pozycji, 15% od 6 pozycji. Minimalna wartość zamówienia we Wrocławiu i Smolcu wynosi 160 PLN, w pozostałych miastach 220 PLN. Płatność: gotówka, BLIK, karta lub przelew. Firmom wystawiamy fakturę VAT.',
+        'Przy większych zamówieniach naliczamy automatyczne rabaty: 10% od 4 pozycji, 15% od 6 pozycji. Minimalna wartość zamówienia we Wrocławiu i Smolcu wynosi 200 PLN, w pozostałych miastach 200 PLN. Płatność: gotówka, BLIK, karta lub przelew. Firmom wystawiamy fakturę VAT.',
       ],
     },
     en: {
       title: 'Cleaning price list Wrocław — transparent rates',
       paragraphs: [
         'The MasterClean price list covers every service: <strong>sofa cleaning Wrocław</strong> from 100 PLN for a two-seater, <strong>upholstery cleaning Wrocław</strong> from 70 PLN per armchair or mattress, <strong>window cleaning Wrocław</strong> from 40 PLN per window, and <strong>apartment cleaning Wrocław</strong> priced individually based on floor area and scope. All prices are final — no hidden costs and no travel fees within Wrocław and Smolec.',
-        'Larger orders get automatic discounts: 10% off 4+ items, 15% off 6+. Minimum order value in Wrocław and Smolec is 160 PLN, in other cities 220 PLN. Payment: cash, BLIK, card or bank transfer. We issue VAT invoices for businesses.',
+        'Larger orders get automatic discounts: 10% off 4+ items, 15% off 6+. Minimum order value in Wrocław and Smolec is 200 PLN, in other cities 200 PLN. Payment: cash, BLIK, card or bank transfer. We issue VAT invoices for businesses.',
       ],
     },
     ru: {
       title: 'Прайс на клининг во Вроцлаве — прозрачные ставки',
       paragraphs: [
         'Прайс MasterClean охватывает все услуги: <strong>химчистка диванов Вроцлав</strong> от 100 PLN за двухместный, <strong>чистка обивки Вроцлав</strong> от 70 PLN за кресло или матрас, <strong>мытьё окон Вроцлав</strong> от 40 PLN за окно и <strong>уборка квартир Вроцлав</strong> — индивидуально по метражу и объёму работ. Все цены окончательные — без скрытых платежей и доплат за выезд по Вроцлаву и Смольцу.',
-        'При больших заказах действуют автоматические скидки: 10% от 4 позиций, 15% от 6. Минимальный заказ во Вроцлаве и Смольце — 160 PLN, в других городах — 220 PLN. Оплата: наличные, BLIK, карта или перевод. Компаниям выставляем счёт VAT.',
+        'При больших заказах действуют автоматические скидки: 10% от 4 позиций, 15% от 6. Минимальный заказ во Вроцлаве и Смольце — 200 PLN, в других городах — 200 PLN. Оплата: наличные, BLIK, карта или перевод. Компаниям выставляем счёт VAT.',
       ],
     },
     uk: {
       title: 'Прайс на клінінг у Вроцлаві — прозорі ставки',
       paragraphs: [
         'Прайс MasterClean охоплює всі послуги: <strong>хімчистка диванів Вроцлав</strong> від 100 PLN за двомісний, <strong>чистка оббивки Вроцлав</strong> від 70 PLN за крісло чи матрац, <strong>миття вікон Вроцлав</strong> від 40 PLN за вікно і <strong>прибирання квартир Вроцлав</strong> — індивідуально за метражем і обсягом робіт. Усі ціни остаточні — без прихованих платежів і доплат за виїзд по Вроцлаву і Смольцю.',
-        'Для великих замовлень діють автоматичні знижки: 10% від 4 позицій, 15% від 6. Мінімальне замовлення у Вроцлаві й Смольці — 160 PLN, в інших містах — 220 PLN. Оплата: готівка, BLIK, картка або переказ. Компаніям виставляємо рахунок VAT.',
+        'Для великих замовлень діють автоматичні знижки: 10% від 4 позицій, 15% від 6. Мінімальне замовлення у Вроцлаві й Смольці — 200 PLN, в інших містах — 200 PLN. Оплата: готівка, BLIK, картка або переказ. Компаніям виставляємо рахунок VAT.',
       ],
     },
   },

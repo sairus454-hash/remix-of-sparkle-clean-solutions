@@ -193,25 +193,25 @@ const CLOSINGS: Record<Lang, string[]> = {
     'Skontaktuj się telefonicznie lub przez formularz, by ustalić dogodny termin w {city}.',
     'Wycenę dla {city} przygotujemy w kilka minut — wystarczy podać liczbę mebli i metraż.',
     'Dla większych zleceń w {city} oferujemy indywidualne rabaty i dogodne formy płatności.',
-    'Pamiętaj, że minimalna wartość zamówienia poza Wrocławiem wynosi 220 PLN.',
+    'Pamiętaj, że minimalna wartość zamówienia poza Wrocławiem wynosi 200 PLN.',
   ],
   ru: [
     'Свяжитесь с нами по телефону или через форму, чтобы согласовать удобное время в {city}.',
     'Расчёт для {city} мы подготовим за пару минут — достаточно указать количество мебели и метраж.',
     'Для крупных заказов в {city} предлагаем индивидуальные скидки и удобные формы оплаты.',
-    'Помните: минимальная сумма заказа за пределами Вроцлава — 220 PLN.',
+    'Помните: минимальная сумма заказа за пределами Вроцлава — 200 PLN.',
   ],
   en: [
     'Contact us by phone or via the form to schedule a convenient slot in {city}.',
     'A quote for {city} takes a couple of minutes — just tell us the number of items and floor area.',
     'For larger orders in {city} we offer custom discounts and flexible payment options.',
-    'Note: the minimum order outside Wrocław is 220 PLN.',
+    'Note: the minimum order outside Wrocław is 200 PLN.',
   ],
   uk: [
     'Зв\'яжіться з нами по телефону або через форму, щоб узгодити зручний час у {city}.',
     'Розрахунок для {city} підготуємо за пару хвилин — достатньо вказати кількість меблів і метраж.',
     'Для великих замовлень у {city} пропонуємо індивідуальні знижки та зручні способи оплати.',
-    'Пам\'ятайте: мінімальна сума замовлення поза Вроцлавом — 220 PLN.',
+    'Пам\'ятайте: мінімальна сума замовлення поза Вроцлавом — 200 PLN.',
   ],
 };
 
@@ -360,7 +360,7 @@ function generateFaqs(
   };
 
   const isWroclawBase = profile.type === 'wroclaw-base';
-  const minOrder = isWroclawBase ? '160 PLN' : '220 PLN';
+  const minOrder = '200 PLN';
 
   const A2_BY_EMPHASIS: Record<string, Record<Lang, string>> = {
     speed: {

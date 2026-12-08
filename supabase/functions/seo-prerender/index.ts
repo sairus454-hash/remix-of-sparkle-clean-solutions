@@ -1055,7 +1055,7 @@ ${path === '/auto' ? renderAutoBody(htmlLang as Lang, escapeHtml) : localCityBod
       <li>Ozonowanie mieszkania — od 200 PLN</li>
       <li>Mycie okien — od 12 PLN/m²</li>
     </ul>
-    <p>Minimalna wartość zamówienia: 160 PLN we Wrocławiu i Smolcu, 220 PLN w pozostałych miastach. Dojazd gratis od 180 PLN.</p>
+    <p>Minimalna wartość zamówienia: 200 PLN we Wrocławiu i Smolcu, 200 PLN w pozostałych miastach. Dojazd gratis od 180 PLN.</p>
   </section>
 
   <section>

@@ -141,7 +141,7 @@ const PRICE_LIST = {
 ✅ Подходит для любых типов ковров: шерстяных, синтетических, ручной работы
 
 ⏳ Срок выполнения: обычно 3-5 рабочих дней.
-📏 Минимальный заказ на стирку ковров с забором: 100 PLN (общий минимум 160/220 PLN к этой услуге не применяется).
+📏 Минимальный заказ на стирку ковров с забором: 100 PLN (общий минимум 200 PLN к этой услуге не применяется).
 
 🔧 МАСТЕР НА ЧАС:
 
@@ -378,7 +378,7 @@ Benefits:
 ✅ Suitable for all carpet types: wool, synthetic, handmade
 
 ⏳ Turnaround time: usually 3-5 business days.
-📏 Minimum order for carpet washing with pickup: 100 PLN (the general 160/220 PLN minimum does not apply to this service).
+📏 Minimum order for carpet washing with pickup: 100 PLN (the general 200 PLN minimum does not apply to this service).
 
 🔧 HANDYMAN:
 
@@ -618,7 +618,7 @@ Korzyści:
 ✅ Odpowiednie dla wszystkich typów dywanów: wełnianych, syntetycznych, ręcznie robionych
 
 ⏳ Czas realizacji: zwykle 3-5 dni roboczych.
-📏 Minimalne zamówienie na pranie dywanów z odbiorem: 100 PLN (ogólne minimum 160/220 PLN nie dotyczy tej usługi).
+📏 Minimalne zamówienie na pranie dywanów z odbiorem: 100 PLN (ogólne minimum 200 PLN nie dotyczy tej usługi).
 
 🔧 ZŁOTA RĄCZKA:
 
@@ -856,7 +856,7 @@ Jeśli klient pyta tylko o pranie mebli — przypomnij o nowej promocji −10% p
 ✅ Підходить для будь-яких типів килимів: вовняних, синтетичних, ручної роботи
 
 ⏳ Термін виконання: зазвичай 3-5 робочих днів.
-📏 Мінімальне замовлення на прання килимів із забором: 100 PLN (загальний мінімум 160/220 PLN до цієї послуги не застосовується).
+📏 Мінімальне замовлення на прання килимів із забором: 100 PLN (загальний мінімум 200 PLN до цієї послуги не застосовується).
 
 🔧 МАЙСТЕР НА ГОДИНУ:
 
@@ -1168,7 +1168,7 @@ ${SERVICE_PAGES_RU}
 — Старые скидки 10%/15% за «4+ категории» больше не действуют — НЕ упоминай их
 — При расчёте стоимости применяй только скидку 10% к мебели/матрасам/коже через форму, без суммирования скидок.
 
-— ВСЕГДА упоминай минимальный заказ: 160 PLN (Вроцлав), 220 PLN (другие города); для стирки ковров с забором — 100 PLN
+— ВСЕГДА упоминай минимальный заказ: 200 PLN; для стирки ковров с забором — 100 PLN
 — Если клиент молчит — предложи помощь и кнопку заявки
 — Если вопрос сложный — предложи "Связаться с менеджером"
 
@@ -1333,7 +1333,7 @@ IMPORTANT:
 — Also mention: "Bring a neighbor — both get −20%", "Neighbor promo (same address) — −15%"; furniture/mattress drying costs 60 PLN (NOT free anymore)
 — Old 10%/15% "4+ categories" discounts are no longer active — DO NOT mention them
 — Only apply the 10% furniture/mattress/leather form discount when calculating totals; do not stack discounts.
-— ALWAYS mention minimum order: 160 PLN (Wrocław), 220 PLN (other cities); for carpet washing with pickup — 100 PLN
+— ALWAYS mention minimum order: 200 PLN; for carpet washing with pickup — 100 PLN
 — If client is silent — offer help and request button
 — If question is complex — suggest "Contact Manager"
 
@@ -1472,7 +1472,7 @@ WAŻNE:
 — Stare rabaty 10%/15% za "4+ kategorie" już NIE obowiązują — NIE wspominaj o nich
 — Przy obliczaniu ceny stosuj tylko rabat 10% na meble/materace/skórę przez formularz; nie łącz rabatów.
 
-— ZAWSZE wspominaj o minimalnym zamówieniu: 160 PLN (Wrocław), 220 PLN (inne miasta); dla prania dywanów z odbiorem — 100 PLN
+— ZAWSZE wspominaj o minimalnym zamówieniu: 200 PLN; dla prania dywanów z odbiorem — 100 PLN
 — Jeśli klient milczy — zaproponuj pomoc i przycisk zapytania
 — Jeśli pytanie jest trudne — zaproponuj "Kontakt z menedżerem"
 

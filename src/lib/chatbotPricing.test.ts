@@ -18,8 +18,8 @@ describe('chat quick estimate — carpet washing with pickup', () => {
     expect(r.belowMin).toBe(false);
   });
 
-  it('keeps the general 160 PLN minimum for other services in Wrocław', () => {
-    expect(computeEstimate(furniture, 2, 'Wrocław').minOrder).toBe(160);
+  it('keeps the general 200 PLN minimum for other services in Wrocław', () => {
+    expect(computeEstimate(furniture, 2, 'Wrocław').minOrder).toBe(200);
   });
 });
 

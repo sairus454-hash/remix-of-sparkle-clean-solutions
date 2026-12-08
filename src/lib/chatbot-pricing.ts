@@ -34,7 +34,7 @@ export interface ServiceMenuItem {
   markup: 'standard' | 'gardening' | 'none';
   /** Suggested quantity chips */
   suggestions: number[];
-  /** Service-specific minimum order that replaces the general 160/220 PLN minimum */
+  /** Service-specific minimum order that replaces the general 200 PLN minimum */
   minOrder?: number;
 }
 
@@ -50,8 +50,8 @@ export const FURNITURE_MATTRESS_BASE_CITY_SLUGS = [
 ];
 
 export const MIN_ORDER = {
-  base: 160,
-  other: 220,
+  base: 200,
+  other: 200,
 };
 
 export const SERVICES_MENU: ServiceMenuItem[] = [

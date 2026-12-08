@@ -46,10 +46,10 @@ const citySection = (city: (typeof cities)[number]) => {
   const en = generateCityContent(city.name, city.slug, 'en', profile);
   const fullRange = !!profile.fullServiceCity;
   const pricing = fullRange
-    ? 'Ceny bazowe (cennik wrocławski), minimalne zamówienie 160 zł.'
+    ? 'Ceny bazowe (cennik wrocławski), minimalne zamówienie 200 zł.'
     : furnitureBaseCities.includes(city.slug)
-      ? 'Pranie mebli tapicerowanych, materacy i skóry według cen bazowych; pozostałe usługi +10% (ogrodnik +5%). Minimalne zamówienie 220 zł.'
-      : 'Ceny bazowe +10% (ogrodnik +5%), zaokrąglone w górę do 5 zł. Minimalne zamówienie 220 zł.';
+      ? 'Pranie mebli tapicerowanych, materacy i skóry według cen bazowych; pozostałe usługi +10% (ogrodnik +5%). Minimalne zamówienie 200 zł.'
+      : 'Ceny bazowe +10% (ogrodnik +5%), zaokrąglone w górę do 5 zł. Minimalne zamówienie 200 zł.';
   const services = fullRange
     ? 'Pełen zakres: pranie kanap, narożników i foteli, materacy, wykładzin, tapicerki samochodowej, ozonowanie, impregnacja, mycie okien, sprzątanie, złota rączka.'
     : 'Pranie kanap, narożników i foteli, materacy, wykładzin, tapicerki samochodowej, ozonowanie, impregnacja, mycie okien. Sprzątanie i złota rączka (poza ogrodnikiem) tylko we Wrocławiu, Smolcu i Bielanach Wrocławskich.';
