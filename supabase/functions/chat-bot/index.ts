@@ -113,6 +113,8 @@ const PRICE_LIST = {
 • Детская коляска — 75 PLN
 • Автокресло (детское) — 60 PLN
 • Сушка мебели — 60 PLN
+• Озонирование дивана (дополнение к химчистке) — 100 PLN
+• Озонирование матраса (дополнение к химчистке) — 100 PLN
 • Импрегнация (защита на 1 год) — 80 PLN
 • Чистка плитки — 20 PLN/м²
 • Импрегнация ковра — 5 PLN/м²
@@ -350,6 +352,8 @@ Deep cleaning:
 • Baby stroller — 75 PLN
 • Child car seat — 60 PLN
 • Furniture drying — 60 PLN
+• Sofa ozonation (add-on to cleaning) — 100 PLN
+• Mattress ozonation (add-on to cleaning) — 100 PLN
 • Impregnation (1 year protection) — 80 PLN
 • Tile cleaning — 20 PLN/m²
 • Carpet impregnation — 5 PLN/m²
@@ -590,6 +594,8 @@ Sprzątanie generalne:
 • Wózek dziecięcy — 75 PLN
 • Fotelik samochodowy (dziecięcy) — 60 PLN
 • Suszenie mebli — 60 PLN
+• Ozonowanie kanapy (dodatek do prania) — 100 PLN
+• Ozonowanie materaca (dodatek do prania) — 100 PLN
 • Impregnacja (ochrona na 1 rok) — 80 PLN
 • Czyszczenie płytek — 20 PLN/m²
 • Impregnacja dywanu — 5 PLN/m²

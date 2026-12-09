@@ -81,6 +81,7 @@ const COPY: Record<Lang, {
     faqTitle: 'Najczęściej zadawane pytania',
     faqs: [
       { q: 'Ile kosztuje pranie materaca?', a: 'Materac jednoosobowy — 130 zł (jedna strona) lub 195 zł (dwie strony). Materac dwuosobowy — 195 zł (jedna strona) lub 295 zł (dwie strony). Zamówienie przez formularz — automatyczny rabat −10%.' },
+      { q: 'Czy można zamówić ozonowanie materaca?', a: 'Tak — ozonowanie materaca wykonujemy jako dodatek do prania, podczas tej samej wizyty. Kosztuje 100 zł i neutralizuje zapachy potu, moczu i wilgoci.' },
       { q: 'Ile schnie materac po praniu ekstrakcyjnym?', a: 'Zazwyczaj 2-4 godziny przy dobrej wentylacji. Maszyna Santoemma odsysa większość wilgoci w trakcie prania, więc materac jest jedynie lekko wilgotny. W chłodne dni schnięcie może potrwać 6-8 godzin.' },
       { q: 'Czy pranie usuwa roztocza z materaca?', a: 'Tak. Kombinacja gorącej wody (60–70°C), enzymatycznej chemii i głębokiej ekstrakcji usuwa roztocza i ich odchody z warstwy tapicerskiej. Efekt widoczny jest już po jednym zabiegu.' },
       { q: 'Czy usuwacie plamy z moczu i krwi?', a: 'Tak — specjalizujemy się w usuwaniu plam organicznych metodą enzymatyczną. Preparaty rozkładają białka i neutralizują zapach u źródła, nie tylko maskują go.' },
@@ -131,6 +132,7 @@ const COPY: Record<Lang, {
     faqTitle: 'Часто задаваемые вопросы',
     faqs: [
       { q: 'Сколько стоит химчистка матраса?', a: 'Односпальный матрас — 130 zł (одна сторона) или 195 zł (две стороны). Двуспальный — 195 zł (одна сторона) или 295 zł (две стороны). Заказ через форму — автоматическая скидка −10%.' },
+      { q: 'Можно ли заказать озонирование матраса?', a: 'Да — озонирование матраса делаем как дополнение к химчистке, в тот же визит. Стоит 100 zł и нейтрализует запахи пота, мочи и сырости.' },
       { q: 'Сколько сохнет матрас после экстракторной чистки?', a: 'Обычно 2-4 часа при хорошей вентиляции. Машина Santoemma вытягивает большую часть влаги в процессе стирки, поэтому матрас остаётся лишь слегка влажным. В прохладные дни сушка может занять 6-8 часов.' },
       { q: 'Удаляет ли чистка клещей из матраса?', a: 'Да. Сочетание горячей воды (60–70°C), энзимной химии и глубокой экстракции удаляет клещей и их продукты жизнедеятельности из тапицерского слоя. Эффект заметен уже после одной процедуры.' },
       { q: 'Удаляете ли пятна от мочи и крови?', a: 'Да — мы специализируемся на органических пятнах, используя энзимный метод. Препараты расщепляют белки и нейтрализуют запах у источника, а не маскируют его.' },
@@ -181,6 +183,7 @@ const COPY: Record<Lang, {
     faqTitle: 'Frequently asked questions',
     faqs: [
       { q: 'How much does mattress cleaning cost?', a: 'Single mattress — 130 zł (one side) or 195 zł (both sides). Double mattress — 195 zł (one side) or 295 zł (both sides). Order via the form — automatic 10% discount.' },
+      { q: 'Can I order mattress ozonation?', a: 'Yes — mattress ozonation is an add-on to cleaning, done during the same visit. It costs 100 zł and neutralises sweat, urine and damp odours.' },
       { q: 'How long does a mattress dry after extraction cleaning?', a: 'Usually 2-4 hours with good ventilation. The Santoemma machine recovers most moisture during cleaning so the mattress is only slightly damp. On cool days drying can take 6-8 hours.' },
       { q: 'Does cleaning remove dust mites?', a: 'Yes. The combination of hot water (60–70°C), enzymatic chemistry and deep extraction removes mites and their droppings from the upholstery layer. Result visible after a single treatment.' },
       { q: 'Do you remove urine and blood stains?', a: 'Yes — we specialise in organic stains using the enzymatic method. Products break down proteins and neutralise the odor at the source, not merely masking it.' },
@@ -231,6 +234,7 @@ const COPY: Record<Lang, {
     faqTitle: 'Часті запитання',
     faqs: [
       { q: 'Скільки коштує хімчистка матраца?', a: 'Односпальний матрац — 130 zł (одна сторона) або 195 zł (дві сторони). Двоспальний — 195 zł (одна сторона) або 295 zł (дві сторони). Замовлення через форму — автоматична знижка −10%.' },
+      { q: 'Чи можна замовити озонування матраца?', a: 'Так — озонування матраца робимо як доповнення до хімчистки, під час того ж візиту. Коштує 100 zł і нейтралізує запахи поту, сечі та вологи.' },
       { q: 'Скільки сохне матрац після екстракторної чистки?', a: 'Зазвичай 2-4 години при добрій вентиляції. Машина Santoemma витягує більшу частину вологи в процесі прання, тож матрац лише злегка вологий. У прохолодні дні сушіння може зайняти 6-8 годин.' },
       { q: 'Чи видаляє чистка кліщів із матраца?', a: 'Так. Поєднання гарячої води (60–70°C), ензимної хімії та глибокої екстракції видаляє кліщів та їхні продукти життєдіяльності з оббивного шару. Ефект помітний уже після однієї процедури.' },
       { q: 'Чи видаляєте плями від сечі та крові?', a: 'Так — ми спеціалізуємося на органічних плямах, використовуючи ензимний метод. Препарати розщеплюють білки й нейтралізують запах біля джерела, а не маскують його.' },

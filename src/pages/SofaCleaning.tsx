@@ -90,6 +90,7 @@ const COPY: Record<Lang, Copy> = {
     faqTitle: 'Najczęściej zadawane pytania',
     faqs: [
       { q: 'Ile kosztuje pranie kanapy we Wrocławiu?', a: 'We Wrocławiu i Smolcu: kanapa 2-osobowa 160 zł, 3-osobowa 185 zł, narożnik 240 zł, duży narożnik 290 zł, fotel 70 zł. W innych miastach cena może się różnić — aktualny cennik dla Twojego miasta widzisz powyżej. Zamówienie przez formularz — rabat −10%.' },
+      { q: 'Czy można zamówić ozonowanie kanapy?', a: 'Tak — ozonowanie kanapy wykonujemy jako dodatek do prania, podczas tej samej wizyty. Kosztuje 100 zł i neutralizuje zapachy dymu, zwierząt i wilgoci w tapicerce.' },
       { q: 'Ile schnie kanapa po praniu?', a: 'Maszyna odsysa większość wody już w trakcie prania. Czas schnięcia zależy od tkaniny, temperatury i wentylacji — przewietrzenie pomieszczenia wyraźnie go skraca.' },
       { q: 'Czy usuniecie każdą plamę?', a: 'Większość plam z kawy, wina, tłuszczu czy moczu udaje się usunąć lub wyraźnie rozjaśnić. Stare plamy, przebarwienia i uszkodzenia włókien mogą jednak pozostać — ocenimy to na miejscu przed praniem.' },
       { q: 'Czy środki są bezpieczne dla dzieci i zwierząt?', a: 'Tak. Używamy hipoalergicznych preparatów. Po wyschnięciu kanapa jest gotowa do normalnego użytku.' },
@@ -148,6 +149,7 @@ const COPY: Record<Lang, Copy> = {
     faqTitle: 'Часто задаваемые вопросы',
     faqs: [
       { q: 'Сколько стоит химчистка дивана во Вроцлаве?', a: 'Во Вроцлаве и Смольце: диван на 2 места 160 zł, на 3 места 185 zł, угловой 240 zł, большой угловой 290 zł, кресло 70 zł. В других городах цена может отличаться — актуальный прайс для вашего города показан выше. Заказ через форму — скидка −10%.' },
+      { q: 'Можно ли заказать озонирование дивана?', a: 'Да — озонирование дивана делаем как дополнение к химчистке, в тот же визит. Стоит 100 zł и нейтрализует запахи дыма, животных и сырости в обивке.' },
       { q: 'Сколько сохнет диван после чистки?', a: 'Машина вытягивает большую часть воды уже во время чистки. Время высыхания зависит от ткани, температуры и вентиляции — проветривание заметно его сокращает.' },
       { q: 'Вы удалите любое пятно?', a: 'Большинство пятен от кофе, вина, жира или мочи удаётся удалить или заметно осветлить. Старые пятна, выцветание и повреждения волокон могут остаться — оценим это на месте до начала работы.' },
       { q: 'Средства безопасны для детей и животных?', a: 'Да. Мы используем гипоаллергенные препараты. После высыхания диваном можно пользоваться как обычно.' },
@@ -206,6 +208,7 @@ const COPY: Record<Lang, Copy> = {
     faqTitle: 'Frequently asked questions',
     faqs: [
       { q: 'How much does sofa cleaning cost in Wrocław?', a: 'In Wrocław and Smolec: 2-seater sofa 160 zł, 3-seater 185 zł, corner sofa 240 zł, large corner sofa 290 zł, armchair 70 zł. Prices may differ in other cities — the current price list for your city is shown above. Booking via the form — 10% discount.' },
+      { q: 'Can I order sofa ozonation?', a: 'Yes — sofa ozonation is an add-on to cleaning, done during the same visit. It costs 100 zł and neutralises smoke, pet and damp odours in the upholstery.' },
       { q: 'How long does a sofa take to dry?', a: 'The machine removes most of the water during cleaning. Drying time depends on the fabric, temperature and ventilation — airing the room shortens it noticeably.' },
       { q: 'Will you remove every stain?', a: 'Most coffee, wine, grease or urine stains can be removed or clearly lightened. Old stains, discolouration and damaged fibres may remain — we assess this on site before cleaning.' },
       { q: 'Are the products safe for children and pets?', a: 'Yes. We use hypoallergenic products. Once dry, the sofa is ready for normal use.' },
@@ -264,6 +267,7 @@ const COPY: Record<Lang, Copy> = {
     faqTitle: 'Часті запитання',
     faqs: [
       { q: 'Скільки коштує хімчистка дивана у Вроцлаві?', a: 'У Вроцлаві та Смольці: диван на 2 місця 160 zł, на 3 місця 185 zł, кутовий 240 zł, великий кутовий 290 zł, крісло 70 zł. В інших містах ціна може відрізнятися — актуальний прайс для вашого міста показано вище. Замовлення через форму — знижка −10%.' },
+      { q: 'Чи можна замовити озонування дивана?', a: 'Так — озонування дивана робимо як доповнення до хімчистки, під час того ж візиту. Коштує 100 zł і нейтралізує запахи диму, тварин і вологи в оббивці.' },
       { q: 'Скільки сохне диван після чистки?', a: 'Машина витягує більшу частину води вже під час чистки. Час висихання залежить від тканини, температури й вентиляції — провітрювання помітно його скорочує.' },
       { q: 'Ви видалите будь-яку пляму?', a: 'Більшість плям від кави, вина, жиру чи сечі вдається видалити або помітно освітлити. Старі плями, вицвітання й пошкодження волокон можуть залишитися — оцінимо це на місці до початку роботи.' },
       { q: 'Чи безпечні засоби для дітей і тварин?', a: 'Так. Ми використовуємо гіпоалергенні препарати. Після висихання диваном можна користуватися як звичайно.' },

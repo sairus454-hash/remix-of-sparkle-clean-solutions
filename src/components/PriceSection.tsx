@@ -89,6 +89,8 @@ import calcCarpetLarge from '@/assets/calc-carpet-large.jpg';
 import calcStroller from '@/assets/calc-stroller.jpg';
 import calcCarseat from '@/assets/calc-carseat.jpg';
 import calcDrying from '@/assets/calc-drying.jpg';
+import calcOzoneSofa from '@/assets/ozone-room.jpg';
+import calcOzoneMattress from '@/assets/mattress-ozonation-blog.jpg';
 import calcImpregnation from '@/assets/calc-impregnation.jpg';
 import calcTileCleaning from '@/assets/calc-tile-cleaning.jpg';
 import calcWoodFloorCleaning from '@/assets/calc-wood-floor-cleaning.jpg';
@@ -310,6 +312,8 @@ const PriceSection = ({ defaultAllOpen = false, showFilters = false, excludeCate
         { id: 'stroller', name: t.prices.items.stroller, price: servicePrice('stroller'), image: calcStroller },
         { id: 'carseat', name: t.prices.items.carseat, price: servicePrice('carseat'), image: calcCarseat },
         { id: 'drying', name: t.prices.items.drying, price: 60, image: calcDrying },
+        { id: 'ozoneSofa', name: t.prices.items.ozoneSofa, price: 100, image: calcOzoneSofa },
+        { id: 'ozoneMattress', name: t.prices.items.ozoneMattress, price: 100, image: calcOzoneMattress },
         { id: 'impregnation', name: t.prices.items.impregnation, price: 80, image: calcImpregnation },
       ],
     },

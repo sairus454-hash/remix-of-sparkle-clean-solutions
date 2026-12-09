@@ -182,6 +182,8 @@ const enTranslations = {
          stroller: 'Baby Stroller',
          carseat: 'Car Seat',
          drying: 'Furniture Drying',
+         ozoneSofa: 'Sofa ozonation',
+         ozoneMattress: 'Mattress ozonation',
          impregnation: '1 Year Impregnation',
          carpetImpregnation: 'Carpet Impregnation',
          carpetCoveringImpregnation: 'Carpet Covering Impregnation with Pickup',

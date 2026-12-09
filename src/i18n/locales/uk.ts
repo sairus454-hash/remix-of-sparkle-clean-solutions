@@ -182,6 +182,8 @@ const ukTranslations = {
          stroller: 'Дитячий візок',
          carseat: 'Автокрісло',
          drying: 'Сушка меблів',
+         ozoneSofa: 'Озонування дивана',
+         ozoneMattress: 'Озонування матраца',
          impregnation: 'Імпрегнація на 1 рік',
          carpetImpregnation: 'Імпрегнація килима',
          carpetCoveringImpregnation: 'Імпрегнація коврового покриття з забором',

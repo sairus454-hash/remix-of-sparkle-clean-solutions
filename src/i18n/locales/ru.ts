@@ -182,6 +182,8 @@ const ruTranslations = {
          stroller: 'Детская коляска',
          carseat: 'Автокресло',
          drying: 'Сушка мебели',
+         ozoneSofa: 'Озонирование дивана',
+         ozoneMattress: 'Озонирование матраса',
          impregnation: 'Импрегнация на 1 год',
          carpetImpregnation: 'Импрегнация ковра',
          carpetCoveringImpregnation: 'Импрегнация коврового покрытия с забором',

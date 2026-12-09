@@ -182,6 +182,8 @@ const plTranslations = {
          stroller: 'Wózek dziecięcy',
          carseat: 'Fotelik samochodowy',
          drying: 'Suszenie mebli',
+         ozoneSofa: 'Ozonowanie kanapy',
+         ozoneMattress: 'Ozonowanie materaca',
          impregnation: 'Impregnacja na 1 rok',
          carpetImpregnation: 'Impregnacja dywanu',
          carpetCoveringImpregnation: 'Impregnacja wykładziny dywanowej z odbiorem',
