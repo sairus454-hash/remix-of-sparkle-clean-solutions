@@ -14,6 +14,14 @@ export const AUTO_PAGE = {
       { h: 'Jak zamówić czyszczenie auta', p: 'Wybierz elementy w kalkulatorze na tej stronie i prześlij je do formularza. Podaj adres, rodzaj samochodu i dogodny termin. Kompleksowe czyszczenie wnętrza zwykle trwa 2–4 godziny; czas schnięcia zależy od materiału i warunków. Przed sprzedażą zaplanuj czas na wyschnięcie tapicerki.' },
     ],
     power: { h: 'BEZ PRĄDU. BEZ WODY. BEZ PROBLEMU!', p: 'Nie potrzebujemy prądu z Państwa gniazdka — jeździmy z własną elektrownią. Wyczyścimy tapicerkę auta nawet tam, gdzie nie ma prądu i wody.', alt: 'Własna elektrownia MasterClean — pranie tapicerki bez prądu u klienta' },
+    parking: {
+      h: 'Czyszczenie auta u nas na parkingu',
+      p: 'Auto możesz przywieźć do nas na parking. Czyścimy tam tak samo jak u klienta — w tych samych cenach. Termin wizyty uzgadniamy przy zamówieniu.',
+      mobileH: 'Z dojazdem pod adres',
+      mobileP: 'Przyjeżdżamy do klienta z własnym sprzętem i prądem.',
+      parkingH: 'U nas na parkingu',
+      parkingP: 'Przywozisz auto do nas — ceny takie same jak przy dojeździe.',
+    },
     contact: 'Zamów czyszczenie auta',
   },
   ru: {
@@ -29,6 +37,14 @@ export const AUTO_PAGE = {
       { h: 'Как заказать чистку автомобиля', p: 'Выберите элементы в калькуляторе на этой странице и отправьте их в форму. Укажите адрес, тип автомобиля и удобное время. Комплексная чистка обычно занимает 2–4 часа; высыхание зависит от материала и условий. Перед продажей оставьте время для высыхания обивки.' },
     ],
     power: { h: 'BEZ PRĄDU. BEZ WODY. BEZ PROBLEMU!', p: 'Нам не нужна ваша розетка — возим с собой собственную электростанцию. Вычистим обивку авто даже там, где нет электричества и воды.', alt: 'Собственная электростанция MasterClean — химчистка авто без электричества' },
+    parking: {
+      h: 'Химчистка авто у нас на паркинге',
+      p: 'Автомобиль можно привезти к нам на паркинг. Чистим там так же, как с выездом, — по тем же ценам. Время визита согласовываем при заказе.',
+      mobileH: 'С выездом по адресу',
+      mobileP: 'Приезжаем к клиенту со своим оборудованием и электропитанием.',
+      parkingH: 'У нас на паркинге',
+      parkingP: 'Привозите авто к нам — цены такие же, как при выезде.',
+    },
     contact: 'Заказать химчистку авто',
   },
   en: {
@@ -44,6 +60,14 @@ export const AUTO_PAGE = {
       { h: 'Book your car interior cleaning', p: 'Select items in the calculator on this page and send them to the booking form. Enter your address, vehicle type and preferred time. Complete interior cleaning usually takes 2–4 hours; drying depends on materials and conditions. Allow upholstery to dry before showing a car for sale.' },
     ],
     power: { h: 'BEZ PRĄDU. BEZ WODY. BEZ PROBLEMU!', p: 'We do not need a socket — we bring our own power station and can clean car upholstery even where there is no electricity or water.', alt: 'Our own power station — car upholstery cleaning without electricity' },
+    parking: {
+      h: 'Car cleaning at our parking',
+      p: 'You can bring your car to our parking. We clean there exactly as at your address, at the same prices. We agree on the visit time when booking.',
+      mobileH: 'At your address',
+      mobileP: 'We come to you with our own equipment and power source.',
+      parkingH: 'At our parking',
+      parkingP: 'Bring the car to us — the same prices as for mobile service.',
+    },
     contact: 'Book car cleaning',
   },
   uk: {
@@ -59,17 +83,26 @@ export const AUTO_PAGE = {
       { h: 'Як замовити чистку автомобіля', p: 'Виберіть елементи в калькуляторі на цій сторінці та надішліть їх у форму. Вкажіть адресу, тип автомобіля та зручний час. Комплексна чистка зазвичай триває 2–4 години; висихання залежить від матеріалу й умов. Перед продажем залиште час для висихання оббивки.' },
     ],
     power: { h: 'BEZ PRĄDU. BEZ WODY. BEZ PROBLEMU!', p: 'Нам не потрібна ваша розетка — возимо з собою власну електростанцію. Вичистимо оббивку авто навіть там, де немає електрики та води.', alt: 'Власна електростанція MasterClean — хімчистка авто без електрики' },
+    parking: {
+      h: 'Хімчистка авто у нас на паркінгу',
+      p: 'Автомобіль можна привезти до нас на паркінг. Чистимо там так само, як із виїздом, — за тими самими цінами. Час візиту погоджуємо під час замовлення.',
+      mobileH: 'З виїздом за адресою',
+      mobileP: 'Виїжджаємо до клієнта зі своїм обладнанням і живленням.',
+      parkingH: 'У нас на паркінгу',
+      parkingP: 'Привозіть авто до нас — ціни такі самі, як із виїздом.',
+    },
     contact: 'Замовити хімчистку авто',
   },
 } as const;
 
-export function renderAutoBody(lang: AutoLang, escape: (text: string) => string): string {
+export function renderAutoBody(lang: AutoLang, escape: (text: string) => string, address: string, mapUrl: string): string {
   const page = AUTO_PAGE[lang];
   const prefix = lang === 'pl' ? '' : `/${lang}`;
   return `<main>
     <img src="https://masterclean1885.com/og-auto.jpg" alt="${escape(page.imageAlt)}" width="1129" height="630" fetchpriority="high">
     ${page.sections.map(section => `<section><h2>${escape(section.h)}</h2><p>${escape(section.p)}</p></section>`).join('\n')}
     <section><h2>${escape(page.power.h)}</h2><p>${escape(page.power.p)}</p><img src="https://masterclean1885.com/power-station.jpg" alt="${escape(page.power.alt)}" width="680" height="990" loading="lazy"></section>
+    <section><h2>${escape(page.parking.h)}</h2><p>${escape(page.parking.p)}</p><h3>${escape(page.parking.mobileH)}</h3><p>${escape(page.parking.mobileP)}</p><h3>${escape(page.parking.parkingH)}</h3><p>${escape(page.parking.parkingP)} ${escape(address)}</p><p><a href="${mapUrl}">${escape(address)}</a></p></section>
     <p><a href="https://masterclean1885.com${prefix}/contacts">${escape(page.contact)}</a></p>
   </main>`;
 }
@@ -77,6 +110,7 @@ export function renderAutoBody(lang: AutoLang, escape: (text: string) => string)
 export const AUTO_FAQ = {
     pl: [
       { q: 'Czy pierzecie tapicerkę auta z dojazdem?', a: 'Tak, dojeżdżamy do klienta z własnym sprzętem i prądem. Wystarczy miejsce parkingowe.' },
+      { q: 'Czy można przywieźć auto do was na parking?', a: 'Tak, czyścimy też u nas na parkingu we Wrocławiu. Ceny są takie same jak przy dojeździe do klienta.' },
       { q: 'Ile trwa pranie tapicerki samochodu?', a: 'Kompleksowe pranie wnętrza zajmuje 2–4 godziny w zależności od stanu auta i wybranego pakietu.' },
       { q: 'Czy czyścicie kabiny TIR i busy?', a: 'Tak, mamy doświadczenie z kabinami ciężarówek (TIR) oraz busów dostawczych i pasażerskich.' },
       { q: 'Czy usuwacie nieprzyjemne zapachy z auta?', a: 'Tak, łączymy pranie tapicerki z ozonowaniem, co skutecznie usuwa zapachy dymu, jedzenia i zwierząt.' },
@@ -84,6 +118,7 @@ export const AUTO_FAQ = {
     ],
     ru: [
       { q: 'Делаете химчистку авто с выездом?', a: 'Да, выезжаем к клиенту со своим оборудованием и электропитанием. Нужно лишь место для парковки.' },
+      { q: 'Можно ли привезти авто к вам на паркинг?', a: 'Да, мы чистим и у себя на паркинге во Вроцлаве. Цены такие же, как при выезде к клиенту.' },
       { q: 'Сколько длится химчистка салона?', a: 'Комплексная химчистка занимает 2–4 часа в зависимости от состояния авто и пакета.' },
       { q: 'Чистите ли кабины TIR и бусы?', a: 'Да, у нас есть опыт с кабинами грузовиков (TIR), грузовыми и пассажирскими бусами.' },
       { q: 'Удаляете ли неприятные запахи из салона?', a: 'Да, сочетаем химчистку с озонированием — это эффективно убирает запахи дыма, еды и животных.' },
@@ -91,6 +126,7 @@ export const AUTO_FAQ = {
     ],
     uk: [
       { q: 'Робите хімчистку авто з виїздом?', a: 'Так, виїжджаємо до клієнта зі своїм обладнанням і живленням. Потрібне лише місце для паркування.' },
+      { q: 'Чи можна привезти авто до вас на паркінг?', a: 'Так, чистимо також у себе на паркінгу у Вроцлаві. Ціни такі самі, як із виїздом до клієнта.' },
       { q: 'Скільки триває хімчистка салону?', a: 'Комплексна хімчистка триває 2–4 години залежно від стану авто й пакету.' },
       { q: 'Чи чистите кабіни TIR та буси?', a: 'Так, маємо досвід із кабінами вантажівок (TIR), вантажними й пасажирськими бусами.' },
       { q: 'Чи прибираєте неприємні запахи з авто?', a: 'Так, поєднуємо хімчистку з озонуванням — це ефективно усуває запахи диму, їжі й тварин.' },
@@ -98,6 +134,7 @@ export const AUTO_FAQ = {
     ],
     en: [
       { q: 'Do you offer mobile car interior cleaning?', a: 'Yes, we come to the client with our own equipment and power source. We only need a parking spot.' },
+      { q: 'Can I bring my car to your parking?', a: 'Yes, we also clean at our parking in Wrocław. Prices are the same as for mobile service.' },
       { q: 'How long does interior cleaning take?', a: 'A complete interior detail takes 2–4 hours depending on the condition of the car and the chosen package.' },
       { q: 'Do you clean TIR cabins and vans?', a: 'Yes, we have experience with truck (TIR) cabins as well as cargo and passenger vans.' },
       { q: 'Can you remove bad odours from the car?', a: 'Yes, we combine upholstery cleaning with ozone treatment, which effectively removes smoke, food and pet odours.' },
