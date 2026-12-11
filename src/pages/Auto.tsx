@@ -15,6 +15,7 @@ import CircularRevealCard from '@/components/CircularRevealCard';
 import Auto3DCarousel from '@/components/Auto3DCarousel';
 import CardServiceCalculator from '@/components/CardServiceCalculator';
 import { Car, Armchair, Layers, Sparkles, ArrowRight, Truck, MapPin, Wind, Wallet } from 'lucide-react';
+import { BUSINESS_ADDRESS, BUSINESS_MAP_URL } from '@/lib/businessLocation';
 import { Link } from 'react-router-dom';
 import { useLocalizedNavigate } from '@/i18n/LocalizedLink';
 import PromotionsSection from '@/components/PromotionsSection';
@@ -193,6 +194,24 @@ const Auto = () => {
                   loading="lazy"
                   className="w-52 h-52 sm:w-72 sm:h-72 object-cover rounded-3xl shadow-glow border-4 border-primary-foreground/20"
                 />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="container mx-auto px-4 pt-10 sm:pt-14">
+          <div className="max-w-4xl mx-auto text-center">
+            <h2 className="font-serif text-2xl md:text-3xl font-bold text-foreground mb-3">{autoPage.parking.h}</h2>
+            <p className="text-muted-foreground mb-6">{autoPage.parking.p}</p>
+            <div className="grid gap-4 sm:grid-cols-2 text-left">
+              <div className="rounded-xl border border-border p-5">
+                <div className="flex items-center gap-2 mb-2"><Truck className="w-5 h-5 text-primary" aria-hidden="true" /><h3 className="font-semibold text-foreground">{autoPage.parking.mobileH}</h3></div>
+                <p className="text-sm text-muted-foreground">{autoPage.parking.mobileP}</p>
+              </div>
+              <div className="rounded-xl border-2 border-primary/40 bg-primary/5 p-5">
+                <div className="flex items-center gap-2 mb-2"><MapPin className="w-5 h-5 text-primary" aria-hidden="true" /><h3 className="font-semibold text-foreground">{autoPage.parking.parkingH}</h3></div>
+                <p className="text-sm text-muted-foreground mb-2">{autoPage.parking.parkingP}</p>
+                <a href={BUSINESS_MAP_URL} target="_blank" rel="noopener noreferrer" className="text-sm font-medium text-primary underline">{BUSINESS_ADDRESS}</a>
               </div>
             </div>
           </div>

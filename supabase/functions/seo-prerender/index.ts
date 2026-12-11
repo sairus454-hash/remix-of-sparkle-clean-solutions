@@ -1,5 +1,5 @@
 import { AI_AGENTS, BOT_AGENTS } from './crawlerAgents.ts';
-import { BUSINESS_PHONE, BUSINESS_LOCATION, BUSINESS_AREA_SERVED } from './businessProfile.ts';
+import { BUSINESS_PHONE, BUSINESS_LOCATION, BUSINESS_AREA_SERVED, BUSINESS_ADDRESS, BUSINESS_MAP_URL } from './businessProfile.ts';
 import { AUTO_PAGE, AUTO_FAQ, renderAutoBody } from './autoPage.ts';
 import { HOME_META } from './homeMeta.ts';
 import { CONTACTS_META } from './contactsMeta.ts';
@@ -1012,7 +1012,7 @@ ${meta.faq && meta.faq.length > 0 ? `
     ${meta.faq.map((item) => `<h3>${escapeHtml(item.q)}</h3>\n    <p>${escapeHtml(item.a)}</p>`).join('\n    ')}
   </section>` : ''}
 
-${path === '/auto' ? renderAutoBody(htmlLang as Lang, escapeHtml) : localCityBody || `
+${path === '/auto' ? renderAutoBody(htmlLang as Lang, escapeHtml, BUSINESS_ADDRESS, BUSINESS_MAP_URL) : localCityBody || `
   <section>
     <h2>O firmie MasterClean</h2>
     <p>MasterClean to profesjonalna firma czyszcząca działająca od 2021 roku we Wrocławiu i okolicach. Specjalizujemy się w praniu tapicerki meblowej i samochodowej, czyszczeniu dywanów, materacy, foteli, kanap oraz narożników. Wykonujemy również ozonowanie pomieszczeń i samochodów, mycie okien, sprzątanie mieszkań, domów i biur, a także drobne naprawy domowe (złota rączka).</p>

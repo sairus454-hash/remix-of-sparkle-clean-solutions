@@ -82,6 +82,7 @@ const PRICE_LIST = {
 • Комплексная чистка авто (кожа) — 550 PLN
 • Химчистка кабины тягача — от 650 PLN
 • Химчистка кабины буса — от 400 PLN
+📍 Чистим по адресу клиента ИЛИ клиент может привезти авто к нам на паркинг (ul. Jedności Narodowej 160, Wrocław) — цены такие же.
 
 🛏 МАТРАСЫ:
 • Матрас двухспальный — 195 PLN
@@ -322,6 +323,7 @@ Deep cleaning:
 • Full car cleaning (leather) — 550 PLN
 • Truck cabin cleaning — from 650 PLN
 • Van cabin cleaning — from 400 PLN
+📍 We clean at the client's address OR the customer can bring the car to our parking (ul. Jedności Narodowej 160, Wrocław) — same prices.
 
 🛏 MATTRESSES:
 • Double mattress — 195 PLN
@@ -563,6 +565,7 @@ Sprzątanie generalne:
 • Kompleksowe czyszczenie auta (skóra) — 550 PLN
 • Czyszczenie kabiny ciągnika — od 650 PLN
 • Czyszczenie kabiny busa — od 400 PLN
+📍 Czyścimy pod adresem klienta LUB klient może przywieźć auto do nas na parking (ul. Jedności Narodowej 160, Wrocław) — ceny takie same.
 
 🛏 MATERACE:
 • Materac dwuosobowy — 195 PLN
@@ -804,6 +807,7 @@ Jeśli klient pyta tylko o pranie mebli — przypomnij o nowej promocji −10% p
 • Комплексна чистка авто (шкіра) — 550 PLN
 • Хімчистка кабіни тягача — від 650 PLN
 • Хімчистка кабіни буса — від 400 PLN
+📍 Чистимо за адресою клієнта АБО клієнт може привезти авто до нас на паркінг (ul. Jedności Narodowej 160, Wrocław) — ціни такі самі.
 
 🛏 МАТРАЦИ:
 • Матрац двоспальній — 195 PLN
